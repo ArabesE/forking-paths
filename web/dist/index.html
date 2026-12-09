@@ -180,16 +180,26 @@
 
   </style>
 
+<link rel="stylesheet" href="folio-boot.css">
 </head>
 
-<body>
+<body class="folio-loading">
   <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex=-1></canvas>
   <div id="overlayDiv"></div>
 
   <img id="presplash" src="game/art/folio.webp">
 
+  <section id="folio-entry" aria-label="游戏加载">
+    <div class="folio-entry-copy">
+      <h1>小径分岔的花园</h1>
+      <p id="folio-entry-state" role="status">正在打开作品…</p>
+      <progress id="folio-entry-progress" aria-label="当前载入进度"></progress>
+      <button id="folio-entry-retry" type="button" hidden>重新载入</button>
+    </div>
+  </section>
+
   <div id="ContextContainer">
-    <a id="ContextButton">&#8801;</a><br />
+    <button id="ContextButton" type="button" aria-label="网页存档工具" title="网页存档工具（Shift+F10）" aria-keyshortcuts="Shift+F10" aria-controls="ContextMenu" aria-expanded="false">≡</button>
     <div id="ContextMenu" style="display: none;">
       <input id="ID_SavegamesImport" type="file" onchange="onSavegamesImport(this)" accept="application/zip"
         style=display:none></input>
@@ -199,7 +209,7 @@
       <a href="https://www.renpy.org/" target="_blank">
           使用 Ren’Py 制作
       </a>
-      </span>
+
     </div>
   </div>
 
@@ -226,8 +236,8 @@
           }
       }
   </script>
-  <script src="renpy-pre.js"></script>
-  <script async type="text/javascript" src="renpy.js"></script>
+  
+  <script src="folio-boot.js"></script>
 </body>
 
 </html>

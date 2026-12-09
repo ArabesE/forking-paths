@@ -1,0 +1,3007 @@
+{
+  "content_sha256": "19cf94a962fa800cdfb9ded244e3615ad584b8184a069d9c9bc966e617169e29",
+  "virtual_target": "Ren'Py Web + Chromium/SwiftShader",
+  "targets": {
+    "phone-portrait": {
+      "viewport_css": [
+        390,
+        844
+      ],
+      "touch": true,
+      "passed": true,
+      "full": false,
+      "pages": [
+        {
+          "line": "p01_00",
+          "track": null,
+          "history": 1
+        },
+        {
+          "line": "p02_00",
+          "track": null,
+          "history": 2
+        },
+        {
+          "line": "p03_00",
+          "track": null,
+          "history": 3
+        },
+        {
+          "line": "p03_01",
+          "track": null,
+          "history": 4
+        },
+        {
+          "line": "p03_02",
+          "track": null,
+          "history": 5
+        },
+        {
+          "line": "p03_03",
+          "track": null,
+          "history": 6
+        },
+        {
+          "line": "p04_00",
+          "track": null,
+          "history": 7
+        },
+        {
+          "line": "p04_01",
+          "track": null,
+          "history": 8
+        },
+        {
+          "line": "p04_02",
+          "track": null,
+          "history": 9
+        },
+        {
+          "line": "p04_03",
+          "track": null,
+          "history": 10
+        }
+      ],
+      "actions": [
+        {
+          "action": "开始阅读",
+          "line": null,
+          "screen": [
+            "main_menu"
+          ],
+          "css_position": [
+            95.08,
+            724.78
+          ]
+        },
+        {
+          "action": "菜单",
+          "line": "p01_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            44.59,
+            817.93
+          ]
+        },
+        {
+          "action": "设置",
+          "line": null,
+          "screen": [
+            "folio_pocket_menu"
+          ],
+          "css_position": [
+            280.76,
+            144.53
+          ]
+        },
+        {
+          "action": "整页",
+          "line": null,
+          "screen": [
+            "preferences"
+          ],
+          "css_position": [
+            52.73,
+            183.42
+          ]
+        },
+        {
+          "action": "大字",
+          "line": null,
+          "screen": [
+            "preferences"
+          ],
+          "css_position": [
+            125.97,
+            110.17
+          ]
+        },
+        {
+          "action": "返回阅读",
+          "line": null,
+          "screen": [
+            "preferences"
+          ],
+          "css_position": [
+            340.29,
+            29.69
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p01_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "查看原注",
+          "line": "p02_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            116.63,
+            817.93
+          ]
+        },
+        {
+          "action": "合上注页",
+          "line": "p02_00",
+          "screen": [
+            "say",
+            "folio_note_sheet"
+          ],
+          "css_position": [
+            72.02,
+            496.6
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p02_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "查看原注",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            116.63,
+            817.93
+          ]
+        },
+        {
+          "action": "合上注页",
+          "line": "p04_01",
+          "screen": [
+            "say",
+            "folio_note_sheet"
+          ],
+          "css_position": [
+            72.02,
+            509.87
+          ]
+        },
+        {
+          "action": "菜单",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            44.59,
+            817.93
+          ]
+        },
+        {
+          "action": "存档",
+          "line": null,
+          "screen": [
+            "folio_pocket_menu"
+          ],
+          "css_position": [
+            280.76,
+            93.59
+          ]
+        },
+        {
+          "action": "书签 01",
+          "line": null,
+          "screen": [
+            "save"
+          ],
+          "css_position": [
+            189.72,
+            151.17
+          ]
+        },
+        {
+          "action": "返回阅读",
+          "line": null,
+          "screen": [
+            "save"
+          ],
+          "css_position": [
+            340.29,
+            29.69
+          ]
+        },
+        {
+          "action": "读档",
+          "line": null,
+          "screen": [
+            "main_menu"
+          ],
+          "css_position": [
+            58.75,
+            783.26
+          ]
+        },
+        {
+          "action": "书签 01",
+          "line": null,
+          "screen": [
+            "load"
+          ],
+          "css_position": [
+            189.72,
+            151.17
+          ]
+        },
+        {
+          "action": "菜单",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            44.59,
+            817.93
+          ]
+        },
+        {
+          "action": "回顾",
+          "line": null,
+          "screen": [
+            "folio_pocket_menu"
+          ],
+          "css_position": [
+            103.82,
+            93.59
+          ]
+        },
+        {
+          "action": "原编者注",
+          "line": null,
+          "screen": [
+            "history"
+          ],
+          "css_position": [
+            125.97,
+            85.15
+          ]
+        },
+        {
+          "action": "合上注页",
+          "line": null,
+          "screen": [
+            "history",
+            "folio_note_sheet"
+          ],
+          "css_position": [
+            72.02,
+            509.87
+          ]
+        },
+        {
+          "action": "返回阅读",
+          "line": null,
+          "screen": [
+            "history"
+          ],
+          "css_position": [
+            340.29,
+            29.69
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            329.29,
+            817.93
+          ]
+        }
+      ],
+      "browser_errors": [],
+      "launches": [
+        {
+          "refresh": false,
+          "seconds_to_title": 46.35
+        },
+        {
+          "refresh": true,
+          "seconds_to_title": 13.95
+        }
+      ],
+      "last_state": {
+        "width": 1280,
+        "height": 2800,
+        "line": "p04_03",
+        "screens": [
+          "say"
+        ],
+        "focus": [
+          [
+            "菜单",
+            [
+              28,
+              2640,
+              226,
+              147
+            ]
+          ],
+          [
+            "回退",
+            [
+              267,
+              2640,
+              226,
+              147
+            ]
+          ],
+          [
+            "下一段　›",
+            [
+              919,
+              2640,
+              333,
+              147
+            ]
+          ]
+        ],
+        "cps": 0,
+        "large": true,
+        "slots": [
+          "1-1",
+          "auto-1"
+        ],
+        "note": 0,
+        "comparison": false,
+        "track": null,
+        "history": 10
+      }
+    },
+    "desktop": {
+      "viewport_css": [
+        1280,
+        800
+      ],
+      "touch": false,
+      "passed": true,
+      "full": true,
+      "pages": [
+        {
+          "line": "p01_00",
+          "track": null,
+          "history": 1
+        },
+        {
+          "line": "p02_00",
+          "track": null,
+          "history": 2
+        },
+        {
+          "line": "p03_00",
+          "track": null,
+          "history": 3
+        },
+        {
+          "line": "p03_01",
+          "track": null,
+          "history": 4
+        },
+        {
+          "line": "p03_02",
+          "track": null,
+          "history": 5
+        },
+        {
+          "line": "p03_03",
+          "track": null,
+          "history": 6
+        },
+        {
+          "line": "p04_00",
+          "track": null,
+          "history": 7
+        },
+        {
+          "line": "p04_01",
+          "track": null,
+          "history": 8
+        },
+        {
+          "line": "p04_02",
+          "track": null,
+          "history": 9
+        },
+        {
+          "line": "p04_03",
+          "track": null,
+          "history": 10
+        },
+        {
+          "line": "p04_04",
+          "track": null,
+          "history": 11
+        },
+        {
+          "line": "p04_05",
+          "track": null,
+          "history": 12
+        },
+        {
+          "line": "p04_06",
+          "track": null,
+          "history": 13
+        },
+        {
+          "line": "p04_07",
+          "track": null,
+          "history": 14
+        },
+        {
+          "line": "p04_08",
+          "track": null,
+          "history": 15
+        },
+        {
+          "line": "p04_09",
+          "track": null,
+          "history": 16
+        },
+        {
+          "line": "p04_10",
+          "track": null,
+          "history": 17
+        },
+        {
+          "line": "p04_11",
+          "track": null,
+          "history": 18
+        },
+        {
+          "line": "p04_12",
+          "track": null,
+          "history": 19
+        },
+        {
+          "line": "p04_13",
+          "track": null,
+          "history": 20
+        },
+        {
+          "line": "p04_14",
+          "track": null,
+          "history": 21
+        },
+        {
+          "line": "p04_15",
+          "track": null,
+          "history": 22
+        },
+        {
+          "line": "p05_00",
+          "track": null,
+          "history": 23
+        },
+        {
+          "line": "p05_01",
+          "track": null,
+          "history": 24
+        },
+        {
+          "line": "p05_02",
+          "track": null,
+          "history": 25
+        },
+        {
+          "line": "p05_03",
+          "track": null,
+          "history": 26
+        },
+        {
+          "line": "p05_04",
+          "track": null,
+          "history": 27
+        },
+        {
+          "line": "p05_05",
+          "track": null,
+          "history": 28
+        },
+        {
+          "line": "p05_06",
+          "track": null,
+          "history": 29
+        },
+        {
+          "line": "p05_07",
+          "track": null,
+          "history": 30
+        },
+        {
+          "line": "p05_08",
+          "track": null,
+          "history": 31
+        },
+        {
+          "line": "p05_09",
+          "track": "audio/room_rail.ogg",
+          "history": 32
+        },
+        {
+          "line": "p05_10",
+          "track": "audio/room_rail.ogg",
+          "history": 33
+        },
+        {
+          "line": "p06_00",
+          "track": "audio/room_rail.ogg",
+          "history": 34
+        },
+        {
+          "line": "p06_01",
+          "track": "audio/room_rail.ogg",
+          "history": 35
+        },
+        {
+          "line": "p06_02",
+          "track": "audio/room_rail.ogg",
+          "history": 36
+        },
+        {
+          "line": "p06_03",
+          "track": "audio/room_rail.ogg",
+          "history": 37
+        },
+        {
+          "line": "p06_04",
+          "track": "audio/room_rail.ogg",
+          "history": 38
+        },
+        {
+          "line": "p06_05",
+          "track": "audio/room_rail.ogg",
+          "history": 39
+        },
+        {
+          "line": "p06_06",
+          "track": "audio/room_rail.ogg",
+          "history": 40
+        },
+        {
+          "line": "p06_07",
+          "track": null,
+          "history": 41
+        },
+        {
+          "line": "p07_00",
+          "track": null,
+          "history": 42
+        },
+        {
+          "line": "p07_01",
+          "track": null,
+          "history": 43
+        },
+        {
+          "line": "p07_02",
+          "track": "audio/air_lane.ogg",
+          "history": 44
+        },
+        {
+          "line": "p08_00",
+          "track": "audio/air_lane.ogg",
+          "history": 45
+        },
+        {
+          "line": "p08_01",
+          "track": "audio/air_lane.ogg",
+          "history": 46
+        },
+        {
+          "line": "p08_02",
+          "track": "audio/air_lane.ogg",
+          "history": 47
+        },
+        {
+          "line": "p08_03",
+          "track": "audio/air_lane.ogg",
+          "history": 48
+        },
+        {
+          "line": "p08_04",
+          "track": "audio/air_lane.ogg",
+          "history": 49
+        },
+        {
+          "line": "p08_05",
+          "track": "audio/air_lane.ogg",
+          "history": 50
+        },
+        {
+          "line": "p08_06",
+          "track": "audio/air_lane.ogg",
+          "history": 51
+        },
+        {
+          "line": "p08_07",
+          "track": "audio/air_lane.ogg",
+          "history": 52
+        },
+        {
+          "line": "p08_08",
+          "track": "audio/disc_far.ogg",
+          "history": 53
+        },
+        {
+          "line": "p08_09",
+          "track": "audio/disc_far.ogg",
+          "history": 54
+        },
+        {
+          "line": "p08_10",
+          "track": "audio/disc_far.ogg",
+          "history": 55
+        },
+        {
+          "line": "p08_11",
+          "track": "audio/disc_far.ogg",
+          "history": 56
+        },
+        {
+          "line": "p09_00",
+          "track": "audio/disc_far.ogg",
+          "history": 57
+        },
+        {
+          "line": "p10_00",
+          "track": "audio/disc_far.ogg",
+          "history": 58
+        },
+        {
+          "line": "p11_00",
+          "track": "audio/disc_far.ogg",
+          "history": 59
+        },
+        {
+          "line": "p12_00",
+          "track": "audio/disc_far.ogg",
+          "history": 60
+        },
+        {
+          "line": "p13_00",
+          "track": "audio/disc_far.ogg",
+          "history": 61
+        },
+        {
+          "line": "p14_00",
+          "track": "audio/disc_far.ogg",
+          "history": 62
+        },
+        {
+          "line": "p15_00",
+          "track": "audio/disc_far.ogg",
+          "history": 63
+        },
+        {
+          "line": "p16_00",
+          "track": "audio/disc_far.ogg",
+          "history": 64
+        },
+        {
+          "line": "p17_00",
+          "track": "audio/disc_far.ogg",
+          "history": 65
+        },
+        {
+          "line": "p17_01",
+          "track": "<from 16.320 loop 0>audio/disc_near.ogg",
+          "history": 66
+        },
+        {
+          "line": "p18_00",
+          "track": "<from 16.320 loop 0>audio/disc_near.ogg",
+          "history": 67
+        },
+        {
+          "line": "p18_01",
+          "track": "<from 16.320 loop 0>audio/disc_near.ogg",
+          "history": 68
+        },
+        {
+          "line": "p19_00",
+          "track": "<from 16.320 loop 0>audio/disc_near.ogg",
+          "history": 69
+        },
+        {
+          "line": "p19_01",
+          "track": "<from 16.320 loop 0>audio/disc_near.ogg",
+          "history": 70
+        },
+        {
+          "line": "p19_02",
+          "track": "<from 16.320 loop 0>audio/disc_near.ogg",
+          "history": 71
+        },
+        {
+          "line": "p20_00",
+          "track": "audio/room_study.ogg",
+          "history": 72
+        },
+        {
+          "line": "p20_01",
+          "track": "audio/room_study.ogg",
+          "history": 73
+        },
+        {
+          "line": "p20_02",
+          "track": "audio/room_study.ogg",
+          "history": 74
+        },
+        {
+          "line": "p21_00",
+          "track": "audio/room_study.ogg",
+          "history": 75
+        },
+        {
+          "line": "p21_01",
+          "track": "audio/room_study.ogg",
+          "history": 76
+        },
+        {
+          "line": "p22_00",
+          "track": "audio/room_study.ogg",
+          "history": 77
+        },
+        {
+          "line": "p23_00",
+          "track": "audio/room_study.ogg",
+          "history": 78
+        },
+        {
+          "line": "p24_00",
+          "track": "audio/room_study.ogg",
+          "history": 79
+        },
+        {
+          "line": "p24_01",
+          "track": "audio/room_study.ogg",
+          "history": 80
+        },
+        {
+          "line": "p24_02",
+          "track": "audio/room_study.ogg",
+          "history": 81
+        },
+        {
+          "line": "p24_03",
+          "track": "audio/room_study.ogg",
+          "history": 82
+        },
+        {
+          "line": "p24_04",
+          "track": "audio/room_study.ogg",
+          "history": 83
+        },
+        {
+          "line": "p25_00",
+          "track": "audio/room_study.ogg",
+          "history": 84
+        },
+        {
+          "line": "p25_01",
+          "track": "audio/room_study.ogg",
+          "history": 85
+        },
+        {
+          "line": "p25_02",
+          "track": "audio/room_study.ogg",
+          "history": 86
+        },
+        {
+          "line": "p25_03",
+          "track": "audio/room_study.ogg",
+          "history": 87
+        },
+        {
+          "line": "p26_00",
+          "track": "audio/room_study.ogg",
+          "history": 88
+        },
+        {
+          "line": "p26_01",
+          "track": "audio/room_study.ogg",
+          "history": 89
+        },
+        {
+          "line": "p26_02",
+          "track": "audio/room_study.ogg",
+          "history": 90
+        },
+        {
+          "line": "p26_03",
+          "track": "audio/room_study.ogg",
+          "history": 91
+        },
+        {
+          "line": "p26_04",
+          "track": "audio/room_study.ogg",
+          "history": 92
+        },
+        {
+          "line": "p26_05",
+          "track": "audio/room_study.ogg",
+          "history": 93
+        },
+        {
+          "line": "p26_06",
+          "track": "audio/room_study.ogg",
+          "history": 94
+        },
+        {
+          "line": "p26_07",
+          "track": "audio/room_study.ogg",
+          "history": 95
+        },
+        {
+          "line": "p26_08",
+          "track": "audio/room_study.ogg",
+          "history": 96
+        },
+        {
+          "line": "p26_09",
+          "track": "audio/room_study.ogg",
+          "history": 97
+        },
+        {
+          "line": "p26_10",
+          "track": "audio/room_study.ogg",
+          "history": 98
+        },
+        {
+          "line": "p27_00",
+          "track": "audio/room_study.ogg",
+          "history": 99
+        },
+        {
+          "line": "p27_01",
+          "track": "audio/room_study.ogg",
+          "history": 100
+        },
+        {
+          "line": "p27_02",
+          "track": "audio/room_study.ogg",
+          "history": 101
+        },
+        {
+          "line": "p27_03",
+          "track": "audio/room_study.ogg",
+          "history": 102
+        },
+        {
+          "line": "p27_04",
+          "track": "audio/room_study.ogg",
+          "history": 103
+        },
+        {
+          "line": "p27_05",
+          "track": "audio/room_study.ogg",
+          "history": 104
+        },
+        {
+          "line": "p28_00",
+          "track": "audio/room_study.ogg",
+          "history": 105
+        },
+        {
+          "line": "p28_01",
+          "track": "audio/room_study.ogg",
+          "history": 106
+        },
+        {
+          "line": "p29_00",
+          "track": "audio/room_study.ogg",
+          "history": 107
+        },
+        {
+          "line": "p29_01",
+          "track": "audio/room_study.ogg",
+          "history": 108
+        },
+        {
+          "line": "p29_02",
+          "track": "audio/room_study.ogg",
+          "history": 109
+        },
+        {
+          "line": "p29_03",
+          "track": "audio/room_study.ogg",
+          "history": 110
+        },
+        {
+          "line": "p30_00",
+          "track": "audio/room_study.ogg",
+          "history": 111
+        },
+        {
+          "line": "p31_00",
+          "track": "audio/room_study.ogg",
+          "history": 112
+        },
+        {
+          "line": "p32_00",
+          "track": "audio/room_study.ogg",
+          "history": 113
+        },
+        {
+          "line": "p33_00",
+          "track": "audio/room_study.ogg",
+          "history": 114
+        },
+        {
+          "line": "p34_00",
+          "track": "audio/room_study.ogg",
+          "history": 115
+        },
+        {
+          "line": "p34_01",
+          "track": "audio/room_study.ogg",
+          "history": 116
+        },
+        {
+          "line": "p34_02",
+          "track": "audio/room_study.ogg",
+          "history": 117
+        },
+        {
+          "line": "p34_03",
+          "track": "audio/room_study.ogg",
+          "history": 118
+        },
+        {
+          "line": "p34_04",
+          "track": "audio/room_study.ogg",
+          "history": 119
+        },
+        {
+          "line": "p34_05",
+          "track": "audio/room_study.ogg",
+          "history": 120
+        },
+        {
+          "line": "p34_06",
+          "track": "audio/room_study.ogg",
+          "history": 121
+        },
+        {
+          "line": "p35_00",
+          "track": "audio/room_study.ogg",
+          "history": 122
+        },
+        {
+          "line": "p36_00",
+          "track": "audio/room_study.ogg",
+          "history": 123
+        },
+        {
+          "line": "p37_00",
+          "track": "audio/room_study.ogg",
+          "history": 124
+        },
+        {
+          "line": "p37_01",
+          "track": null,
+          "history": 125
+        },
+        {
+          "line": "p37_02",
+          "track": null,
+          "history": 126
+        },
+        {
+          "line": "p38_00",
+          "track": null,
+          "history": 127
+        },
+        {
+          "line": "p39_00",
+          "track": null,
+          "history": 128
+        },
+        {
+          "line": "p39_01",
+          "track": null,
+          "history": 129
+        },
+        {
+          "line": "p39_02",
+          "track": null,
+          "history": 130
+        },
+        {
+          "line": "p39_03",
+          "track": null,
+          "history": 131
+        },
+        {
+          "line": "p40_00",
+          "track": null,
+          "history": 132
+        },
+        {
+          "line": "p40_01",
+          "track": null,
+          "history": 133
+        },
+        {
+          "line": "p40_02",
+          "track": null,
+          "history": 134
+        },
+        {
+          "line": "p40_03",
+          "track": null,
+          "history": 135
+        },
+        {
+          "line": "p40_04",
+          "track": null,
+          "history": 136
+        }
+      ],
+      "actions": [
+        {
+          "action": "开始阅读",
+          "line": null,
+          "screen": [
+            "main_menu"
+          ],
+          "css_position": [
+            169.0,
+            522.0
+          ]
+        },
+        {
+          "action": "设置",
+          "line": "p01_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            469.0,
+            733.5
+          ]
+        },
+        {
+          "action": "整页",
+          "line": null,
+          "screen": [
+            "preferences"
+          ],
+          "css_position": [
+            526.0,
+            272.0
+          ]
+        },
+        {
+          "action": "大字",
+          "line": null,
+          "screen": [
+            "preferences"
+          ],
+          "css_position": [
+            592.0,
+            216.0
+          ]
+        },
+        {
+          "action": "返回阅读",
+          "line": null,
+          "screen": [
+            "preferences"
+          ],
+          "css_position": [
+            82.0,
+            692.0
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p01_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "查看原注",
+          "line": "p02_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            799.0,
+            565.0
+          ]
+        },
+        {
+          "action": "合上注页",
+          "line": "p02_00",
+          "screen": [
+            "say",
+            "folio_note_sheet"
+          ],
+          "css_position": [
+            961.0,
+            530.0
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p02_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p03_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "查看原注",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1164.0,
+            437.0
+          ]
+        },
+        {
+          "action": "合上注页",
+          "line": "p04_01",
+          "screen": [
+            "say",
+            "folio_note_sheet"
+          ],
+          "css_position": [
+            961.0,
+            556.0
+          ]
+        },
+        {
+          "action": "存档",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            217.0,
+            733.5
+          ]
+        },
+        {
+          "action": "书签 01",
+          "line": null,
+          "screen": [
+            "save"
+          ],
+          "css_position": [
+            544.0,
+            315.0
+          ]
+        },
+        {
+          "action": "返回阅读",
+          "line": null,
+          "screen": [
+            "save"
+          ],
+          "css_position": [
+            82.0,
+            692.0
+          ]
+        },
+        {
+          "action": "读档",
+          "line": null,
+          "screen": [
+            "main_menu"
+          ],
+          "css_position": [
+            102.0,
+            627.0
+          ]
+        },
+        {
+          "action": "书签 01",
+          "line": null,
+          "screen": [
+            "load"
+          ],
+          "css_position": [
+            544.0,
+            315.0
+          ]
+        },
+        {
+          "action": "回顾",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            154.0,
+            733.5
+          ]
+        },
+        {
+          "action": "原编者注",
+          "line": null,
+          "screen": [
+            "history"
+          ],
+          "css_position": [
+            481.0,
+            216.0
+          ]
+        },
+        {
+          "action": "合上注页",
+          "line": null,
+          "screen": [
+            "history",
+            "folio_note_sheet"
+          ],
+          "css_position": [
+            961.0,
+            556.0
+          ]
+        },
+        {
+          "action": "返回阅读",
+          "line": null,
+          "screen": [
+            "history"
+          ],
+          "css_position": [
+            82.0,
+            692.0
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_05",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_06",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_07",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_08",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_09",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_10",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_11",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_12",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_13",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_14",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p04_15",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_05",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_06",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_07",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_08",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_09",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p05_10",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_05",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_06",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p06_07",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p07_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p07_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p07_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_05",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_06",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_07",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_08",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_09",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_10",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p08_11",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p09_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p10_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p11_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p12_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p13_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p14_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p15_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p16_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p17_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p17_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p18_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p18_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p19_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p19_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p19_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p20_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p20_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p20_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p21_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p21_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p22_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p23_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p24_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p24_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p24_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p24_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p24_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p25_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p25_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p25_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p25_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_05",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_06",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_07",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_08",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_09",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p26_10",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p27_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p27_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p27_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p27_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p27_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p27_05",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "对读两种写法",
+          "line": "p28_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1144.0,
+            437.0
+          ]
+        },
+        {
+          "action": "合上手稿",
+          "line": "p28_00",
+          "screen": [
+            "say",
+            "folio_compare_sheet"
+          ],
+          "css_position": [
+            1110.0,
+            626.0
+          ]
+        },
+        {
+          "action": "存档",
+          "line": "p28_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            217.0,
+            733.5
+          ]
+        },
+        {
+          "action": "书签 02",
+          "line": null,
+          "screen": [
+            "save"
+          ],
+          "css_position": [
+            984.0,
+            315.0
+          ]
+        },
+        {
+          "action": "返回阅读",
+          "line": null,
+          "screen": [
+            "save"
+          ],
+          "css_position": [
+            82.0,
+            692.0
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p28_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p28_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p29_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p29_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p29_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p29_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p30_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p31_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p32_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p33_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p34_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p34_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p34_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p34_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p34_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p34_05",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p34_06",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p35_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p36_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p37_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p37_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p37_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p38_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p39_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p39_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p39_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p39_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p40_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p40_01",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p40_02",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p40_03",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "下一段",
+          "line": "p40_04",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1168.5,
+            733.5
+          ]
+        },
+        {
+          "action": "合卷",
+          "line": null,
+          "screen": [
+            "colophon"
+          ],
+          "css_position": [
+            291.0,
+            623.0
+          ]
+        },
+        {
+          "action": "读档",
+          "line": null,
+          "screen": [
+            "main_menu"
+          ],
+          "css_position": [
+            102.0,
+            627.0
+          ]
+        },
+        {
+          "action": "书签 02",
+          "line": null,
+          "screen": [
+            "load"
+          ],
+          "css_position": [
+            984.0,
+            315.0
+          ]
+        },
+        {
+          "action": "对读两种写法",
+          "line": "p28_00",
+          "screen": [
+            "say"
+          ],
+          "css_position": [
+            1144.0,
+            437.0
+          ]
+        }
+      ],
+      "browser_errors": [],
+      "launches": [
+        {
+          "refresh": false,
+          "seconds_to_title": 29.09
+        },
+        {
+          "refresh": true,
+          "seconds_to_title": 13.39
+        },
+        {
+          "refresh": true,
+          "seconds_to_title": 35.71
+        }
+      ],
+      "last_state": {
+        "width": 1280,
+        "height": 720,
+        "line": "p28_00",
+        "screens": [
+          "say",
+          "folio_compare_sheet"
+        ],
+        "focus": [
+          [
+            "合上手稿",
+            [
+              1057,
+              564,
+              106,
+              44
+            ]
+          ]
+        ],
+        "cps": 0,
+        "large": true,
+        "slots": [
+          "1-1",
+          "1-2",
+          "auto-1",
+          "auto-10",
+          "auto-2",
+          "auto-3",
+          "auto-4",
+          "auto-5",
+          "auto-6",
+          "auto-7",
+          "auto-8",
+          "auto-9"
+        ],
+        "note": 0,
+        "comparison": true,
+        "track": "audio/room_study.ogg",
+        "history": 105
+      }
+    }
+  },
+  "scope": "Browser-controlled reading tasks on emulated viewports. No physical devices.",
+  "browser": "156.0.8078.79"
+}

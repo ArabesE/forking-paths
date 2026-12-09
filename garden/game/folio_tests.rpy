@@ -19,7 +19,10 @@ testcase folio_large_and_bookmark:
     click "整页"
     click "返回阅读"
     screenshot "frame-enlarged"
-    advance until "马登那张叫人难以容忍" timeout 60.0
+    # Use the same visible page control as a reader returning from settings.
+    click "下一段"
+    assert eval (renpy.game.context().translate_identifier == "p03_01")
+    click "下一段" until "马登那张叫人难以容忍" timeout 60.0
     screenshot "long-enlarged"
     click "存档"
     click "书签 2"

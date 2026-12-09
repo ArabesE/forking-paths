@@ -1,0 +1,17 @@
+STDOUT
+﻿Ren'Py 8.6.2.26112614 lint report, generated at: Wed Dec  9 20:56:18 2026
+It is advised to set config.check_conflicting_properties to True.
+
+
+Statistics:
+
+The game contains 136 dialogue blocks, containing 136 words and 6,810
+characters, for an average of 1.0 words and 50 characters per block.
+
+The game contains 0 menus, 2 images, and 40 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.
+
+STDERR

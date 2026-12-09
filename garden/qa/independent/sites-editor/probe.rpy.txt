@@ -1,0 +1,137 @@
+init 999 python:
+    import json as sites_json
+    import os as sites_os
+    import time as sites_time
+    def sites_log_interaction(event, what=None, **kwargs):
+        if event != "show_done" or what is None:
+            return
+        entry = {"id": renpy.get_translation_identifier(), "text": what, "seen_at": sites_time.monotonic()}
+        with open(sites_os.path.join(config.basedir,"seen.jsonl"), "a", encoding="utf-8") as stream:
+            stream.write(sites_json.dumps(entry, ensure_ascii=False) + "\n")
+    config.all_character_callbacks.append(sites_log_interaction)
+testcase sites_editor:
+    $ _test.timeout = 90
+    $ _test.transition_timeout = 0.1
+    $ _test.screenshot_directory = "render"
+    pause until screen "main_menu"
+    screenshot "start.png"
+    $ preferences.text_cps = 0
+    if "从头阅读":
+        click "从头阅读"
+    else:
+        click "开始阅读"
+
+    advance until eval (renpy.get_translation_identifier() == "p03_03")
+    pause 0.25
+    screenshot "p03_03.png"
+    advance until eval (renpy.get_translation_identifier() == "p04_07")
+    pause 0.25
+    screenshot "p04_07.png"
+    advance until eval (renpy.get_translation_identifier() == "p05_05")
+    pause 0.25
+    screenshot "p05_05.png"
+    advance until eval (renpy.get_translation_identifier() == "p05_07")
+    pause 0.25
+    screenshot "p05_07.png"
+    advance until eval (renpy.get_translation_identifier() == "p05_10")
+    pause 0.25
+    screenshot "p05_10.png"
+    advance until eval (renpy.get_translation_identifier() == "p07_02")
+    pause 0.25
+    screenshot "p07_02.png"
+    advance until eval (renpy.get_translation_identifier() == "p08_07")
+    pause 0.25
+    screenshot "p08_07.png"
+    advance until eval (renpy.get_translation_identifier() == "p10_00")
+    pause 0.25
+    screenshot "p10_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p13_00")
+    pause 0.25
+    screenshot "p13_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p15_00")
+    pause 0.25
+    screenshot "p15_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p17_01")
+    pause 0.25
+    screenshot "p17_01.png"
+    advance until eval (renpy.get_translation_identifier() == "p18_00")
+    pause 0.25
+    screenshot "p18_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p21_00")
+    pause 0.25
+    screenshot "p21_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p22_00")
+    pause 0.25
+    screenshot "p22_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p24_00")
+    pause 0.25
+    screenshot "p24_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p25_02")
+    pause 0.25
+    screenshot "p25_02.png"
+    advance until eval (renpy.get_translation_identifier() == "p27_02")
+    pause 0.25
+    screenshot "p27_02.png"
+    advance until eval (renpy.get_translation_identifier() == "p29_03")
+    pause 0.25
+    screenshot "p29_03.png"
+    advance until eval (renpy.get_translation_identifier() == "p31_00")
+    pause 0.25
+    screenshot "p31_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p32_00")
+    pause 0.25
+    screenshot "p32_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p33_00")
+    pause 0.25
+    screenshot "p33_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p34_02")
+    pause 0.25
+    screenshot "p34_02.png"
+    advance until eval (renpy.get_translation_identifier() == "p35_00")
+    pause 0.25
+    screenshot "p35_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p36_00")
+    pause 0.25
+    screenshot "p36_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p37_00")
+    pause 0.25
+    screenshot "p37_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p37_01")
+    pause 0.25
+    screenshot "p37_01.png"
+    advance until eval (renpy.get_translation_identifier() == "p37_02")
+    pause 0.25
+    screenshot "p37_02.png"
+    advance until eval (renpy.get_translation_identifier() == "p38_00")
+    pause 0.25
+    screenshot "p38_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p39_00")
+    pause 0.25
+    screenshot "p39_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p39_02")
+    pause 0.25
+    screenshot "p39_02.png"
+    advance until eval (renpy.get_translation_identifier() == "p39_03")
+    pause 0.25
+    screenshot "p39_03.png"
+    advance until eval (renpy.get_translation_identifier() == "p40_00")
+    pause 0.25
+    screenshot "p40_00.png"
+    advance until eval (renpy.get_translation_identifier() == "p40_01")
+    pause 0.25
+    screenshot "p40_01.png"
+    advance until eval (renpy.get_translation_identifier() == "p40_02")
+    pause 0.25
+    screenshot "p40_02.png"
+    advance until eval (renpy.get_translation_identifier() == "p40_03")
+    pause 0.25
+    screenshot "p40_03.png"
+    advance until eval (renpy.get_translation_identifier() == "p40_04")
+    pause 0.25
+    screenshot "p40_04.png"
+    advance until screen "colophon"
+    pause 0.15
+    screenshot "credits.png"
+    click "合卷"
+    pause until screen "main_menu"
+    screenshot "return.png"

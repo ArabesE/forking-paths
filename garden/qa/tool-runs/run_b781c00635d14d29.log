@@ -1,0 +1,41 @@
+STDOUT
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+[rpytest] [exc]   - audio_sequence
+
+Full traceback:
+  File "renpy/test/testexecution.py", line 692, in update
+    node_executor.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "renpy/test/testexecution.py", line 583, in execute
+    self.check_for_timeout(now)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "renpy/test/testexecution.py", line 642, in check_for_timeout
+    raise RenpyTestTimeoutError(f"TestCase timed out after {_test.timeout} seconds.")
+renpy.test.types.RenpyTestTimeoutError: TestCase timed out after 12.0 seconds.
+
+While running game code:
+renpy.test.types.RenpyTestTimeoutError: TestCase timed out after 12.0 seconds.
+File "/tmp/forking-paths-web-huEPBfjz/project/game/story.rpy", line 202, in script
+  "我的不可挽回的决定可以等待。" id p19_02
+
+During testcase execution:
+  File "/tmp/forking-paths-web-huEPBfjz/project/game/reading_tests.rpy", line 3, in None
+    testsuite global:
+  File "/tmp/forking-paths-web-huEPBfjz/project/game/audio_tests.rpy", line 4, in testsuite global
+    testcase audio_sequence:
+  File "/tmp/forking-paths-web-huEPBfjz/project/game/audio_tests.rpy", line 37, in testcase audio_sequence
+    click "设置"
+
+====================
+[rpytest] [exc]   - audio_sequence (40.994 s)
+[rpytest] [exc]   - audio_sequence (40.994 s)
+[rpytest] [exc]   - folio_large_and_bookmark
+
+STDERR

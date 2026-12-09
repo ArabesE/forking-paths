@@ -40,22 +40,15 @@ async function fetchAndCache(request) {
             return rv;
         }
 
-        if (cachedResponse) {
-            if (cachedResponse.headers.get('Last-Modified')) {
-                request.headers.set('If-Modified-Since', cachedResponse.headers.get('Last-Modified'));
-            }
-            if (cachedResponse.headers.get('ETag')) {
-                request.headers.set('If-None-Match', cachedResponse.headers.get('ETag'));
-            }
-        }
-
-        const response = await fetch(request);
+        const response = cachedResponse
+            ? await fetch(request, { cache: 'no-cache' })
+            : await fetch(request);
 
         if (cachedResponse && response.status == 304) {
             return cachedResponse;
         }
 
-        if (addToCache && response.status == 200) {
+        if ((addToCache || cachedResponse) && response.status == 200) {
             await cache.put(request, response.clone());
         }
 

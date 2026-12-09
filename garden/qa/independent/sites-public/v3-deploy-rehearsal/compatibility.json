@@ -1,0 +1,31 @@
+{
+  "origin": "https://forking-paths-reading.psalm46.chatgpt.site/",
+  "browser": "156.0.8078.79",
+  "tasks": [
+    {
+      "slot": "02",
+      "expected": "p04_04",
+      "restored": "p04_00"
+    },
+    {
+      "slot": "03",
+      "expected": "p39_02",
+      "restored": "p39_00"
+    }
+  ],
+  "delivery": "offline_candidate_rehearsal",
+  "game_zip_sha256": "264ab7b9cb3318078986ec25256909b2b29c22f05f55b3367586be15bcc7a4b5",
+  "received_game_packages": [
+    {
+      "status": 200,
+      "service_worker": false,
+      "sha256": "264ab7b9cb3318078986ec25256909b2b29c22f05f55b3367586be15bcc7a4b5"
+    },
+    {
+      "status": 200,
+      "service_worker": false,
+      "sha256": "264ab7b9cb3318078986ec25256909b2b29c22f05f55b3367586be15bcc7a4b5"
+    }
+  ],
+  "folio_shell": true
+}

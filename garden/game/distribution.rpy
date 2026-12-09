@@ -8,4 +8,3 @@ init python:
     build.classify("game/cache/**", None)
     build.classify("game/**", "all")
     build.classify("**", None)
-    build.package("linux-x86_64", "tar.bz2", "linux renpy all", "Linux x86_64")

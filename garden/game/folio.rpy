@@ -1,6 +1,6 @@
 # The text remains live at every size, including on the title and in the archive.
 init -2 python:
-    gui.init(1280, 720)
+    gui.init(1280, folio_phone_height() if folio_is_phone else 720)
 
 define config.name = "小径分岔的花园"
 define config.version = "1.0"
@@ -17,7 +17,7 @@ define config.intra_transition = None
 define config.after_load_transition = None
 define config.default_text_cps = 45
 define config.default_afm_time = 18
-define _game_menu_screen = "preferences"
+define _game_menu_screen = "folio_pocket_menu" if folio_is_phone else "preferences"
 
 define folio_serif = "fonts/NotoSerifSC.otf"
 define folio_sans = "fonts/NotoSansSC.otf"
@@ -30,8 +30,16 @@ define gui.interface_text_font = folio_sans
 define gui.name_text_font = folio_sans
 default persistent.folio_large = False
 default folio_section = "手记"
+default folio_register = ""
 
 init python:
+    folio_fullscreen_available = True
+    folio_voice_available = True
+    if renpy.emscripten:
+        import emscripten
+        folio_fullscreen_available = bool(emscripten.run_script_int("document.fullscreenEnabled === true"))
+        folio_voice_available = bool(emscripten.run_script_int("'speechSynthesis' in window"))
+
     # Attach only material available when this particular history entry was read.
     def folio_index_marginalia(entry):
         entry.folio_note = folio_note
@@ -116,7 +124,8 @@ screen main_menu():
             textbutton "读档" style "folio_button" action ShowMenu("load")
             textbutton "设置" style "folio_button" action ShowMenu("preferences")
             textbutton "题记" style "folio_button" action ShowMenu("about")
-    textbutton "退出" xpos 69 ypos 647 style "folio_small_button" action Quit(confirm=True)
+    if not renpy.emscripten:
+        textbutton "退出" xpos 69 ypos 647 style "folio_small_button" action Quit(confirm=True)
 
 screen say(who, what):
     style_prefix "say"
@@ -146,6 +155,27 @@ screen say(who, what):
                 if folio_note:
                     textbutton "查看原注" xpos 746 ypos 503 style "folio_button" background Solid(folio_ink) action Show("folio_note_sheet", note_id=folio_note)
         add Solid("#142020fa") ypos 665 xysize (1280,55)
+    elif folio_register == "news":
+        window:
+            id "window"
+            xpos 164 ypos 272 xysize (952,350)
+            background Solid("#e1d8c2") padding (48,32)
+            fixed:
+                add Solid("#524d42") ysize 3 xsize 856
+                add Solid("#807966") ypos 9 ysize 1 xsize 856
+                text "证词" xpos 2 ypos 24 color "#5e594c" size 18
+                text what id "what":
+                    xpos 0 ypos 74 xsize 852 font folio_serif size (36 if persistent.folio_large else 31)
+                    line_spacing 4 color "#282d26" language "japanese-normal"
+        add Solid(folio_ink) ypos 655 xysize (1280,65)
+    elif folio_register == "last":
+        window:
+            id "window"
+            xysize (1280,720) padding (0,0) background Solid("#101b1c")
+            fixed:
+                text what id "what":
+                    xalign 0.5 yalign 0.48 xmaximum 1000 text_align 0.5
+                    font folio_serif size (40 if persistent.folio_large else 33) color folio_paper
     else:
         window:
             id "window"
@@ -217,8 +247,10 @@ screen preferences():
             use folio_option("文字呈现", [("整页", Preference("text speed", 0)), ("逐字", Preference("text speed", 45))])
             use folio_option("自动翻页", [("较慢", Preference("auto-forward time", 26)), ("适中", Preference("auto-forward time", 18)), ("较快", Preference("auto-forward time", 10))])
             use folio_option("场景过渡", [("渐变", Preference("transitions", "all")), ("直接切换", Preference("transitions", "none"))])
-            use folio_option("窗口", [("窗口模式", Preference("display", "window")), ("全屏", Preference("display", "fullscreen"))])
-            use folio_option("系统朗读", [("关闭", Preference("self voicing", "disable")), ("开启", Preference("self voicing", "enable"))])
+            if folio_fullscreen_available:
+                use folio_option("显示", [(("页内" if renpy.emscripten else "窗口模式"), Preference("display", "window")), ("全屏", Preference("display", "fullscreen"))])
+            if folio_voice_available:
+                use folio_option("系统朗读", [("关闭", Preference("self voicing", "disable")), ("开启", Preference("self voicing", "enable"))])
             null height 2
             use folio_volume("音乐与环境声", "music")
             use folio_volume("总音量", "main")

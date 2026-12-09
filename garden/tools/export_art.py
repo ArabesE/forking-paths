@@ -10,6 +10,8 @@ PLATES = {
     "approach": "path-v1", "path": "path", "gate": "gate", "shelves": "study",
     "study": "study", "turn": "turn", "letter": "letter", "reading": "reading",
     "window": "window", "empty": "empty",
+    "street": "street", "listen": "listen", "smile": "smile", "point": "point",
+    "casement": "casement", "lacquer": "lacquer", "pavilion": "gate",
 }
 
 def export():
@@ -18,6 +20,8 @@ def export():
         command = ["magick", str(MASTERS / (source + ".png"))]
         if plate == "shelves":
             command.extend(["-crop", "768x432+0+300", "+repage"])
+        elif plate == "pavilion":
+            command.extend(["-crop", "976x549+0+146", "+repage"])
         command.extend(["-resize", "1280x720^", "-gravity", "center", "-extent", "1280x720",
                         "-quality", "91", str(OUTPUT / (plate + ".webp"))])
         subprocess.run(command, check=True)

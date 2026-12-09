@@ -1,0 +1,47 @@
+init 100 python:
+    import json as probe_json
+    def staging_check(event, what="", interact=True, start=None, end=None, last_segment=False, **kwargs):
+        if not interact or not what.startswith(garden_cut_clause):
+            return
+        with open(config.basedir + "/events.jsonl","a") as stream:
+            stream.write(probe_json.dumps(dict(event=event, start=start, end=end, last_segment=last_segment, cut=renpy.showing("plate closed_view"), cps=preferences.text_cps))+"\n")
+    config.all_character_callbacks.append(staging_check)
+
+testcase handoff_at_colon:
+    $ _test.timeout = 15.0
+    $ _test.transition_timeout = .1
+    $ preferences.text_cps = 6
+    run Start("s_return")
+    advance until "我已经握好手枪"
+    advance until "我特别小心地扣下扳机"
+    assert eval not renpy.showing("plate closed_view")
+    pause 0.24
+    $ renpy.screenshot(config.basedir + "/before-colon.png")
+    pause until eval renpy.showing("plate closed_view")
+    pause 1.3
+    $ renpy.screenshot(config.basedir + "/after-colon.png")
+    click "存档"
+    click "书签 01"
+    if screen "confirm":
+        click "确定"
+    click "返回阅读"
+    advance until "我肯定他是立刻丧命的"
+    assert eval not renpy.showing("plate closed_view")
+    keysym "rollback"
+    assert "我特别小心地扣下扳机"
+    assert eval renpy.showing("plate closed_view")
+    keysym "rollback"
+    assert "我已经握好手枪"
+    assert eval not renpy.showing("plate closed_view")
+    $ preferences.text_cps = 0
+    advance until "我特别小心地扣下扳机"
+    pause until eval renpy.showing("plate closed_view")
+    $ renpy.screenshot(config.basedir + "/instant.png")
+    advance until "我肯定他是立刻丧命的"
+    click "读档"
+    click "书签 01"
+    if screen "confirm":
+        click "确定"
+    assert "我特别小心地扣下扳机"
+    pause until eval renpy.showing("plate closed_view")
+    advance until screen "colophon"

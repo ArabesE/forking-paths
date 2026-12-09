@@ -589,6 +589,26 @@
       "to": "scene:s_room"
     },
     {
+      "from": "target:sites",
+      "to": "task:controls"
+    },
+    {
+      "from": "target:sites",
+      "to": "task:engine"
+    },
+    {
+      "from": "target:sites",
+      "to": "task:package"
+    },
+    {
+      "from": "target:sites",
+      "to": "task:public_reader"
+    },
+    {
+      "from": "target:sites",
+      "to": "task:review"
+    },
+    {
       "from": "task:art",
       "to": "task:package"
     },
@@ -601,7 +621,111 @@
       "to": "task:package"
     },
     {
+      "from": "task:controls",
+      "to": "task:public_reader"
+    },
+    {
       "from": "task:engine",
+      "to": "task:package"
+    },
+    {
+      "from": "task:package",
+      "to": "task:public_reader"
+    },
+    {
+      "from": "asset:art_room",
+      "to": "asset:art_street"
+    },
+    {
+      "from": "asset:art_street",
+      "to": "scene:s_rail"
+    },
+    {
+      "from": "asset:art_study",
+      "to": "asset:art_listen"
+    },
+    {
+      "from": "asset:art_listen",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "asset:art_listen",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "asset:art_study",
+      "to": "asset:art_smile"
+    },
+    {
+      "from": "asset:art_smile",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "asset:art_study",
+      "to": "asset:art_point"
+    },
+    {
+      "from": "asset:art_point",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "asset:art_window",
+      "to": "asset:art_casement"
+    },
+    {
+      "from": "asset:art_casement",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "asset:art_turn",
+      "to": "asset:art_lacquer"
+    },
+    {
+      "from": "asset:art_lacquer",
+      "to": "scene:s_return"
+    },
+    {
+      "from": "asset:art_gate",
+      "to": "asset:art_pavilion"
+    },
+    {
+      "from": "asset:art_pavilion",
+      "to": "scene:s_lane"
+    },
+    {
+      "from": "asset:art_street",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_listen",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_smile",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_point",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_casement",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_lacquer",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_pavilion",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_folio",
+      "to": "asset:web_icon"
+    },
+    {
+      "from": "asset:web_icon",
       "to": "task:package"
     }
   ]

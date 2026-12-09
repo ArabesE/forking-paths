@@ -21,7 +21,7 @@ original = [text for text in original if text]
 script = (project / "game/story.rpy").read_text(encoding="utf-8")
 assembled = {}
 beat_count = 0
-for literal, unit, ordinal in re.findall(r'^    (".*?") id p(\d+)_(\d+)$', script, re.M):
+for literal, unit, ordinal in re.findall(r'^    (".*?")(?: \(name="(?:提灯人|余准|艾伯特)"\))? id p(\d+)_(\d+)$', script, re.M):
     assembled.setdefault(int(unit), []).append(json.loads(literal).replace("[[", "["))
     assert int(ordinal) == len(assembled[int(unit)]) - 1
     beat_count += 1

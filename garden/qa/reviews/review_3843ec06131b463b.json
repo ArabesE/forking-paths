@@ -1,0 +1,38 @@
+{
+  "id": "review_3843ec06131b463b",
+  "kind": "design",
+  "scope": "full",
+  "result": "pass",
+  "reviewer": {
+    "type": "agent",
+    "name": "director"
+  },
+  "snapshot_id": "snap_ba1a2b6713618368a45e",
+  "evidence_paths": [
+    "qa/staging-revision/direction-review.md",
+    "qa/staging-revision/alternative/comparison.jpg",
+    "qa/staging-revision/revised/p30_00.jpg",
+    "qa/staging-revision/revised/p36_00.jpg",
+    "qa/independent/sites-editor/revised/p40_01.jpg",
+    "design/recensions/plate-0.png",
+    "design/recensions/plate-2.png"
+  ],
+  "evidence_sha256": {
+    "qa/staging-revision/direction-review.md": "dc3aa71163163b2af0d8ae25b6414344b314626f7e3fe9dd815b835d24c5a23a",
+    "qa/staging-revision/alternative/comparison.jpg": "05cd4c49c905cd5d316b4453b59b2073502d831f56d6483f94a8191fbce17b6f",
+    "qa/staging-revision/revised/p30_00.jpg": "e1e11a7746a59a1f77602ad30ebaa145523de80e17ac4e053b0f480774f8d9a5",
+    "qa/staging-revision/revised/p36_00.jpg": "6a0a4f8d6ccef6a1a2e2bf558b2ff5c61105559e76365d35eaee50faeabded85",
+    "qa/independent/sites-editor/revised/p40_01.jpg": "660d400e421fead97e376f6465654ca66ee8728818a859d8c1c75452dfdc3ddc",
+    "design/recensions/plate-0.png": "9854f269fd6b2b5439b87efb07b2d8cc46112549a70bbf9878a9868e9c1048e7",
+    "design/recensions/plate-2.png": "1def1f6ba7a7cb5f2f60d3931d3019fc018843466c180e834acbfa0471c4d46c"
+  },
+  "methods": [
+    "design_comparison"
+  ],
+  "observations": [
+    "Compared actual staged frames at the colon, and the same following chair. A black cut created an apparent interruption. The drawer maintained spatial continuity until the witness moved on.",
+    "Compared the sequential and paired manuscripts, the question and smile, and the final shift in the paper register."
+  ],
+  "findings": "# Direction review for the Sites candidate\n\nI compared the composed baseline and revised reading frames, the counterfactual black cut and the two manuscript treatments. In the baseline the witness describes the host falling while his back is still visible. Both tested replacements remove him when the sentence turns at the colon. A cut to black makes the next shot of the chair read as a return after a missing interval. The drawer keeps the scene continuous through a precise recollection. Save the last dark field for the witness alone. The engraving on the cabinet has already appeared while Albert is alive; the new close shot returns the reader's attention to his interrupted errand.\n\nAt the chess question a forward lean and waiting hand give the reader time to find an answer. The wider shot returns for explanation, so that the later smile now marks Albert's spoken correction. The left lamp, right window and collar identify the same room and man throughout. Back on the road, the street restores the distance Yu actually covers. At the garden the empty casement briefly allows many possible presences. Holding it until a single approaching man can be recognized preserves the order of Yu's perceptions.\n\nThe two accounts of the army are delivered in reading order before a paired manuscript becomes available. The first presentation preserves the surprise of the repeated victory, the optional pair lets the reader see how different circumstances precede that common ending. For the last public explanation a clipped paper surface uses Yu's own words. The return to his deposition, then the isolated last line, draws a visible boundary between the newspaper account, his chief's deduction and his private fatigue. Those are the decisions retained in the candidate. Human pacing and sound still need a playtest.",
+  "created_at": "2026-12-09T20:35:25+00:00"
+}

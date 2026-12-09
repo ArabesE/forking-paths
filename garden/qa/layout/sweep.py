@@ -15,7 +15,7 @@ parser.add_argument("--output", type=Path, required=True)
 args = parser.parse_args()
 args.output.mkdir(parents=True, exist_ok=True)
 story = (project / "game/story.rpy").read_text()
-leaves = re.findall(r'^    (".*") id (p\d+_\d+)$', story, flags=re.M)
+leaves = re.findall(r'^    (".*")(?: \(name="(?:提灯人|余准|艾伯特)"\))? id (p\d+_\d+)$', story, flags=re.M)
 captures = {"p02_00", "p03_03", "p04_07", "p04_12", "p08_07", "p07_02", "p09_00", "p17_00",
             "p25_00", "p25_01", "p25_02", "p27_00", "p28_00", "p37_02", "p39_00", "p40_04"}
 test = [Path(__file__).with_name("probe.rpy.txt").read_text()]

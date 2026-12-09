@@ -1,0 +1,344 @@
+{
+  "profile": "desktop",
+  "export_sha256": "1ffc2305b655d7818a3e2966d225cef1d6f61247919e91c2d3a8e1b2fb630f15",
+  "events": [
+    {
+      "name": "rapid-distant",
+      "beat": "p08_08",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 83.24090000000037,
+        "audio_time": 48.27138321995465,
+        "state": "running",
+        "peak": 0.06389325112104416,
+        "channels": [
+          {
+            "id": 7,
+            "name": "audio/air_lane.ogg",
+            "position_ms": 4400.181405895687
+          },
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 0
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "event": "start",
+          "id": 1,
+          "buffer": 1,
+          "at": 39.70031746031746,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 42.031020408163265,
+          "args": [
+            42.631020408163266
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 42.63183673469388,
+          "args": [],
+          "duration": 37.6
+        },
+        {
+          "event": "start",
+          "id": 2,
+          "buffer": 2,
+          "at": 43.86249433106576,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 48
+        }
+      ]
+    },
+    {
+      "name": "rapid-record",
+      "beat": "p17_01",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 94.29730000000075,
+        "audio_time": 56.91210884353742,
+        "state": "running",
+        "peak": 0.04184801131486893,
+        "channels": [
+          {
+            "id": 7,
+            "name": "audio/air_lane.ogg",
+            "position_ms": 13049.614512471657
+          },
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 0
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "event": "start",
+          "id": 1,
+          "buffer": 1,
+          "at": 39.70031746031746,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 42.031020408163265,
+          "args": [
+            42.631020408163266
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 42.63183673469388,
+          "args": [],
+          "duration": 37.6
+        },
+        {
+          "event": "start",
+          "id": 2,
+          "buffer": 2,
+          "at": 43.86249433106576,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 48
+        }
+      ]
+    },
+    {
+      "name": "room-after-abandoned-arrival",
+      "beat": "p19_02",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 3,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 4,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 158.70030000000074,
+        "audio_time": 115.46122448979592,
+        "state": "running",
+        "peak": 0.02752978354692459,
+        "channels": [
+          {
+            "id": 7,
+            "name": "audio/room_study.ogg",
+            "position_ms": 6159.092970521541
+          },
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 0
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "event": "start",
+          "id": 1,
+          "buffer": 1,
+          "at": 39.70031746031746,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 42.031020408163265,
+          "args": [
+            42.631020408163266
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 42.63183673469388,
+          "args": [],
+          "duration": 37.6
+        },
+        {
+          "event": "start",
+          "id": 2,
+          "buffer": 2,
+          "at": 43.86249433106576,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 48
+        },
+        {
+          "event": "stop",
+          "id": 2,
+          "buffer": 2,
+          "at": 61.27165532879818,
+          "args": [
+            63.27165532879818
+          ],
+          "duration": 48
+        },
+        {
+          "event": "stop",
+          "id": 2,
+          "buffer": 2,
+          "at": 63.28018140589569,
+          "args": [],
+          "duration": 48
+        },
+        {
+          "event": "start",
+          "id": 3,
+          "buffer": 3,
+          "at": 63.29179138321995,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 46
+        },
+        {
+          "event": "stop",
+          "id": 3,
+          "buffer": 3,
+          "at": 109.30213151927438,
+          "args": [],
+          "duration": 46
+        },
+        {
+          "event": "start",
+          "id": 4,
+          "buffer": 3,
+          "at": 109.30213151927438,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 46
+        }
+      ]
+    }
+  ],
+  "chromium": "156.0.8078.79",
+  "injected_decode_driver_delay_ms": 57000,
+  "start_wall_ms": 32834.90000000037,
+  "start_context_s": 9.592743764172335,
+  "scope": "Supplementary diagnostic. The delayed decode callbacks had returned. The trial stopped on a harness assertion which counted the natural second lap of the room buffer as an extra soundtrack before it attempted the pending bookmark restore."
+}

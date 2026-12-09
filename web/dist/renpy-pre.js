@@ -150,6 +150,7 @@ Module.preRun = Module.preRun || [ ];
      * Reports a message that will eventually be hidden.
      */
     function printMessage(s) {
+        window.folioLoading.message(s);
 
         if (s.startsWith("warning: ") || s.startsWith("wasm streaming compile failed") || s.startsWith("falling back to ArrayBuffer") ) {
             console.log(s);
@@ -161,6 +162,7 @@ Module.preRun = Module.preRun || [ ];
     }
 
     function reportError(s, e) {
+        window.folioLoading.error(s);
         if (e) {
             console.error(e, e.stack);
             s += ": " + e.message;
@@ -195,6 +197,7 @@ Module.preRun = Module.preRun || [ ];
         }
 
         lastProgressTime = now;
+        window.folioLoading.progress(done, total);
 
         cancelStatusTimeout();
         showStatus();
@@ -268,6 +271,7 @@ Module.preRun = Module.preRun || [ ];
 
     window.presplashEnd = () => {
         presplash.remove();
+        window.folioLoading.ready();
         cancelStatusTimeout();
         hideStatus();
     };
@@ -294,7 +298,7 @@ Module.preRun = Module.preRun || [ ];
             FS.syncfs(true, (err) => {
                 if (err) {
                     printMessage("Error syncing IDBFS: " + err);
-                    printMessage("The game may not be able to save properly.");
+                    printMessage("浏览器未能保存阅读进度。可从网页存档工具导出备份。");
                 }
 
                 Module.removeRunDependency('initFs');
@@ -579,19 +583,19 @@ Module.preRun = Module.preRun || [ ];
                     if (err) {
                         console.trace();
                         console.log(err, err.message);
-                        printMessage("Warning: cannot import savegames: write error: " + err.message );
+                        printMessage("无法写入导入的存档：" + err.message );
                     } else {
                         renpy_exec('renpy.loadsave.location.scan()').then(result => {
-                            printMessage("Saves imported successfully.");
+                            printMessage("存档已导入。");
                         }).catch(error => {
                             console.error('Cannot rescan saves folder:', error);
-                            printMessage("Saves imported - restart game to apply.");
+                            printMessage("存档已导入。重新打开游戏即可读取。");
                         });
                     }
                 });
             }).catch(error => {
                 console.error('Cannot import savegames', error);
-                printMessage("Couldn't import the savegames: " + error.message);
+                printMessage("无法导入存档：" + error.message);
             })
         }
         reader.readAsArrayBuffer(input.files[0])
@@ -604,7 +608,7 @@ Module.preRun = Module.preRun || [ ];
         renpy_exec('result = renpy.savelocation.zip_saves()').then((ret) => {
             if (ret) {
                 FSDownload('savegames.zip', 'application/zip');
-                printMessage("Saves exported successfully.\n");
+                printMessage("存档已导出。\n");
             }
         });
     }
@@ -667,7 +671,7 @@ Module.preRun = Module.preRun || [ ];
             }
 
             printMessage("");
-            printMessage("Preloading game files into browser cache...")
+            printMessage("正在缓存作品…")
             progress(0, catalog.files.length);
 
             for (let i = 0; i < catalog.files.length; i++) {

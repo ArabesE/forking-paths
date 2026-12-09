@@ -1,0 +1,12 @@
+testcase alternative_black_cut:
+    $ _test.timeout = 20.0
+    $ _test.transition_timeout = .1
+    $ preferences.text_cps = 0
+    run Start("s_return")
+    advance until "我特别小心地扣下扳机"
+    pause until eval renpy.showing("plate closed_view")
+    pause .45
+    $ renpy.screenshot(config.basedir + "/black-cut.png")
+    advance until "我肯定他是立刻丧命的"
+    pause .45
+    $ renpy.screenshot(config.basedir + "/chair-return.png")

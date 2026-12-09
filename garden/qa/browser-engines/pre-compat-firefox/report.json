@@ -1,0 +1,186 @@
+{
+  "engine": "firefox",
+  "export_digest": "71c140ba7f2979c07f65b7388d25cc86896a7c2627a6cbf7228916ea12d78bcc",
+  "profile": "Desktop keyboard and mouse on Debian Linux",
+  "version": "153.0",
+  "webgl2": true,
+  "actions": [
+    {
+      "control": "开始阅读",
+      "input": "mouse",
+      "line": null,
+      "css_position": [
+        169.0,
+        522.0
+      ]
+    },
+    {
+      "control": "设置",
+      "input": "mouse",
+      "line": "p01_00",
+      "css_position": [
+        469.0,
+        733.5
+      ]
+    },
+    {
+      "control": "文本速度 整页",
+      "input": "mouse",
+      "line": null,
+      "css_position": [
+        526.0,
+        272.0
+      ]
+    },
+    {
+      "control": "大字",
+      "input": "mouse",
+      "line": null,
+      "css_position": [
+        592.0,
+        216.0
+      ]
+    },
+    {
+      "control": "返回阅读",
+      "input": "mouse",
+      "line": null,
+      "css_position": [
+        82.0,
+        692.0
+      ]
+    },
+    {
+      "control": "下一段　›",
+      "input": "mouse",
+      "line": "p01_00",
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "查看原注",
+      "input": "mouse",
+      "line": "p02_00",
+      "css_position": [
+        799.0,
+        565.0
+      ]
+    },
+    {
+      "control": "Escape",
+      "input": "keyboard",
+      "screen": [
+        "folio_note_sheet"
+      ]
+    },
+    {
+      "control": "下一段　›",
+      "input": "mouse",
+      "line": "p02_00",
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段　›",
+      "input": "mouse",
+      "line": "p03_00",
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段　›",
+      "input": "mouse",
+      "line": "p03_01",
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段　›",
+      "input": "mouse",
+      "line": "p03_02",
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段　›",
+      "input": "mouse",
+      "line": "p03_03",
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    }
+  ],
+  "launches": [
+    {
+      "refresh": false,
+      "seconds_to_title": 24.21
+    }
+  ],
+  "observed_pages": [
+    {
+      "line": "p01_00",
+      "track": null,
+      "history": 1
+    },
+    {
+      "line": "p02_00",
+      "track": null,
+      "history": 2
+    },
+    {
+      "line": "p03_00",
+      "track": null,
+      "history": 3
+    },
+    {
+      "line": "p03_01",
+      "track": null,
+      "history": 4
+    },
+    {
+      "line": "p03_02",
+      "track": null,
+      "history": 5
+    },
+    {
+      "line": "p03_03",
+      "track": null,
+      "history": 6
+    },
+    {
+      "line": "p04_00",
+      "track": null,
+      "history": 7
+    }
+  ],
+  "browser_errors": [
+    ""
+  ],
+  "console_tail": [
+    "[JavaScript Warning: \"WebGL context was lost.\" {file: \"http://127.0.0.1:41805/folio-boot.js\" line: 101}]",
+    "Downloading data...",
+    "正在载入引擎…",
+    "正在载入《小径分岔的花园》…",
+    "Running...",
+    "Unpacking...",
+    "",
+    "Loading script...",
+    "Can play audio/ogg",
+    "Can play audio/mpeg",
+    "Cannot set channel count: JSHandle@object",
+    "warning: 2 FS.syncfs operations in flight at once, probably just doing extra work"
+  ],
+  "passed": false,
+  "failure": "Page.evaluate: \ncmd_callback@http://127.0.0.1:41805/renpy-pre.js:437:27\n@http://127.0.0.1:41805/renpy.js line 1 > eval:1:20\n_emscripten_run_script@http://127.0.0.1:41805/renpy.js:1:282164\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[31930]:0xea9eb8\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[23695]:0x90394f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34194]:0x1036056\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[947]:0x54209\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[808]:0x42741\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10994]:0x757a1d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16634]:0x8e489e\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[2932]:0x1a5a06\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[27946]:0x917622\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[19652]:0x8f1718\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10991]:0x756b75\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16631]:0x8e4655\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[11315]:0x774d46\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16952]:0x8e6d94\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7533]:0x58bb67\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e7897\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[11315]:0x774d46\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16952]:0x8e6d94\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7533]:0x58bb67\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e7897\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[11315]:0x774d46\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16952]:0x8e6d94\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7533]:0x58bb67\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e7897\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7582]:0x596140\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4882]:0x32e9ed\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[9834]:0x6bbf9d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[15434]:0x8d86d1\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e793d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[2932]:0x1a5a06\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3430]:0x210ff1\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7562]:0x591cd0\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7563]:0x59299d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[11504]:0x7d83be\nwrapper@http://127.0.0.1:41805/renpy.js:1:309454\ncallUserCallback@http://127.0.0.1:41805/renpy.js:1:176554\ndoRewind@http://127.0.0.1:41805/renpy.js:1:311290\nhandleSleep/<@http://127.0.0.1:41805/renpy.js:1:311864\nhandleAsync/<@http://127.0.0.1:41805/renpy.js:1:312894\nasync*handleSleep@http://127.0.0.1:41805/renpy.js:1:311464\nhandleAsync@http://127.0.0.1:41805/renpy.js:1:312861\n_emscripten_sleep@http://127.0.0.1:41805/renpy.js:1:297694\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[31921]:0xea5026\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[23686]:0x90383d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34194]:0x1036056\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[947]:0x54209\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[808]:0x42741\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10994]:0x757a1d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16634]:0x8e489e\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[11315]:0x774d46\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16952]:0x8e6d94\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7533]:0x58bb67\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e7897\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[11315]:0x774d46\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16952]:0x8e6d94\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7533]:0x58bb67\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e7897\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[11315]:0x774d46\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16952]:0x8e6d94\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7533]:0x58bb67\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e7897\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4903]:0x330f81\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[34344]:0x10405ab\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[26165]:0x90e21f\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[7582]:0x596140\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[4882]:0x32e9ed\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[9834]:0x6bbf9d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[15434]:0x8d86d1\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3246]:0x1e793d\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[661]:0x26be4\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[10990]:0x75674b\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[16630]:0x8e4592\n@http://127.0.0.1:41805/renpy.wasm:wasm-function[3866]:0x2595b4\n"
+}

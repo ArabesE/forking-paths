@@ -1,0 +1,47 @@
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+[rpytest] [exc]   - frame_comparison
+
+Full traceback:
+  File "renpy/test/testexecution.py", line 692, in update
+    node_executor.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "renpy/test/testexecution.py", line 592, in execute
+    self.node_state = self.node.execute(self.node_state, elapsed)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/test/testast.py", line 1414, in execute
+    raise RenpyTestTimeoutError(msg)
+renpy.test.types.RenpyTestTimeoutError: Until Statement timed out after 30.0 seconds.
+
+While running game code:
+renpy.test.types.RenpyTestTimeoutError: Until Statement timed out after 30.0 seconds.
+File "/tmp/garden-stage-iww6fqy2/game/story.rpy", line 308, in script
+  call screen colophon
+
+During testcase execution:
+  File "/tmp/garden-stage-iww6fqy2/.", line 0, in None
+    
+  File "/tmp/garden-stage-iww6fqy2/game/probe.rpy", line 1, in testsuite global
+    testcase frame_comparison:
+  File "/tmp/garden-stage-iww6fqy2/game/probe.rpy", line 24, in testcase frame_comparison
+    advance until "棋字。"
+
+====================
+[rpytest] [exc]   - frame_comparison (74.272 s [01:14])
+[rpytest] [exc]   - frame_comparison (74.272 s [01:14])
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     0 passed |     0 xfailed |     1 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     1 |     0 passed |     0 xfailed |     1 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 77.396 s [01:17]
+[rpytest] Status: FAILED 
+

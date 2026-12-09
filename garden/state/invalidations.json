@@ -8,5 +8,27 @@
       "file:game/folio.rpy"
     ],
     "reason": "Reader test exposed a large-text collision. Opening typography and enlarged panel have changed; rerun affected visual, accessibility and runtime inspections."
+  },
+  {
+    "at": "2026-12-09T20:19:20+00:00",
+    "roots": [
+      "target:sites",
+      "scene:s_times",
+      "scene:s_return",
+      "scene:s_versions"
+    ],
+    "affected": [
+      "scene:s_return",
+      "scene:s_times",
+      "scene:s_versions",
+      "target:sites",
+      "task:controls",
+      "task:engine",
+      "task:package",
+      "task:public-reader",
+      "task:review",
+      "task:text"
+    ],
+    "reason": "Retarget public delivery to Sites and rework phone reading, browser startup and the testimony's final acts."
   }
 ]

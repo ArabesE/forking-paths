@@ -1,0 +1,36 @@
+{
+  "room": {
+    "runner": "Ren'Py 8.6.2.26112614, SDL disk, F32LE stereo 48 kHz",
+    "sample_marks": {
+      "opening": 275456,
+      "common_cadence": 367616,
+      "disturbance": 555008,
+      "second_sentence": 881664,
+      "end": 1419264
+    },
+    "first_sample": 411008,
+    "samples": 984000,
+    "duration_s": 20.5,
+    "p28_00_s": 3.0,
+    "p28_01_s": 9.805333333333333,
+    "audio_source_sha256": "c2d85da2d1a9a14b985fd59b4fa36354048eb6045565d61c7398d8af69cfebf7",
+    "video_sha256": "c06ac56b9c1b4b075fb01cb316e66b1ae0984dcada86764cf3f2b74dc0cdc392"
+  },
+  "afterimage": {
+    "runner": "Ren'Py 8.6.2.26112614, SDL disk, F32LE stereo 48 kHz",
+    "sample_marks": {
+      "opening": 360448,
+      "common_cadence": 446464,
+      "disturbance": 640000,
+      "second_sentence": 993280,
+      "end": 1502208
+    },
+    "first_sample": 496000,
+    "samples": 984000,
+    "duration_s": 20.5,
+    "p28_00_s": 3.0,
+    "p28_01_s": 10.36,
+    "audio_source_sha256": "3a5ee92d6cfd452cea95b0c6922d2caec3004a4f290cbb3721be7f3bbda45c07",
+    "video_sha256": "6f8831fc2e7deec93091d79b6b991c0639e42a12e67db5c072828271fd62f50a"
+  }
+}

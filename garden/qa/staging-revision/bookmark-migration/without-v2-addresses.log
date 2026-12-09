@@ -1,0 +1,52 @@
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+[rpytest] [exc]   - genuine_v2_cabinet_bookmark
+File "/tmp/native-v2-slot-replay/game/replay.rpy", line 18, in global.genuine_v2_cabinet_bookmark
+AssertionError: assert eval renpy.get_translation_identifier() == "p39_02"
+
+Full traceback:
+  File "renpy/test/testexecution.py", line 692, in update
+    node_executor.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "renpy/test/testexecution.py", line 592, in execute
+    self.node_state = self.node.execute(self.node_state, elapsed)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/test/testast.py", line 1741, in execute
+    renpy.test.testreporter.reporter.log_assert(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "renpy/test/testreporter.py", line 887, in log_assert
+    raise RenpyTestAssertionError(f"{status.value}: {assert_node}")
+renpy.test.types.RenpyTestAssertionError: failed: <Assert (game/replay.rpy:18)>
+
+While running game code:
+renpy.test.types.RenpyTestAssertionError: failed: <Assert (game/replay.rpy:18)>
+File "/tmp/native-v2-slot-replay/game/story.rpy", line 338, in script
+  "艾伯特站起身。他身材高大，打开了那个高高柜子的抽屉；有几秒钟工夫，他背朝着我。" id p39_00
+
+During testcase execution:
+  File "/tmp/native-v2-slot-replay/.", line 0, in None
+    
+  File "/tmp/native-v2-slot-replay/game/replay.rpy", line 9, in testsuite global
+    testcase genuine_v2_cabinet_bookmark:
+  File "/tmp/native-v2-slot-replay/game/replay.rpy", line 18, in testcase genuine_v2_cabinet_bookmark
+    assert eval renpy.get_translation_identifier() == "p39_02"
+
+====================
+[rpytest] [exc]   - genuine_v2_cabinet_bookmark (1.491 s)
+[rpytest] [exc]   - genuine_v2_cabinet_bookmark (1.491 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     0 passed |     0 xfailed |     1 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     1 |     0 passed |     0 xfailed |     1 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     2 |     1 passed |     0 xfailed |     1 failed |     0 xpassed | 
+
+[rpytest] Time: 3.307 s
+[rpytest] Status: FAILED 
+

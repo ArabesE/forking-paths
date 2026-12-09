@@ -1,0 +1,27 @@
+{
+  "id": "review_0adff368031e4298",
+  "kind": "audio",
+  "scope": "full",
+  "result": "unverified",
+  "reviewer": {
+    "type": "agent",
+    "name": "audio production and director"
+  },
+  "snapshot_id": "snap_36d2af55ed0e53e2836d",
+  "evidence_paths": [
+    "qa/audio/web/perceptual-status.md",
+    "qa/audio/web/README.md"
+  ],
+  "evidence_sha256": {
+    "qa/audio/web/perceptual-status.md": "d8ec96e7a487d4bfd0684f2a9879b6912428879934be9d4caeb52c87dfd06861",
+    "qa/audio/web/README.md": "bb2d301232f5d5d0a64bdaeff088b7a50c5432aa42044cb3e31fb32d64f235f1"
+  },
+  "methods": [
+    "waveform_analysis"
+  ],
+  "observations": [
+    "Actual released-candidate signal traces were examined. A capable listener has not evaluated the complete session."
+  ],
+  "findings": "# Listening status for the public candidate\n\nA technical test using the actual Web Audio output checks when the train, leaves, two gramophone pickups and study ambience start and stop. The paired pickups continue to run through the change of perspective, and muting silences output while the playhead moves. A normal study bookmark reopens in the correct perspective but begins a new music playback cycle. Technical measurements can detect an inserted gap or an unexpectedly live channel.\n\nThe composition, the feeling of a record heard through foliage, loop fatigue over a sustained reading, and the force of the final silence still require a capable listener. The retained room-tone and scored alternatives are available as the two staged recordings under score-comparison. The active game uses room tone there. Neither the exported recordings nor reports from audio models that failed a silence calibration have been used as a listening verdict.",
+  "created_at": "2026-12-09T20:58:13+00:00"
+}

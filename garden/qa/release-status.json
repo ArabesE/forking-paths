@@ -7,8 +7,17 @@
     "Required asset disc_near is draft, not approved.",
     "Required asset air_lane is draft, not approved.",
     "Required task audio is incomplete.",
+    "Required task review is incomplete.",
+    "Required task public_reader is incomplete.",
     "The project requires audio but has no approved audio file.",
-    "Gate release: current audio review with appropriate scope is missing."
+    "Unverified major defect: sites-legacy-position.",
+    "Gate release: current visual review with appropriate scope is missing.",
+    "Gate release: current audio review with appropriate scope is missing.",
+    "Gate release: current accessibility review with appropriate scope is missing.",
+    "Gate release: current runtime review with appropriate scope is missing.",
+    "Gate release: current playthrough review with appropriate scope is missing.",
+    "Gate release: current release review with appropriate scope is missing.",
+    "Gate release: current human_playtest review with appropriate scope is missing."
   ],
   "warnings": [
     "Native mode: Python checks do not prove native control flow, text coverage or runtime behavior. Inspect and run the actual engine."
@@ -19,53 +28,157 @@
     "reviewed_coverage_units": 42,
     "scenes": 10,
     "reachable_scenes": 10,
-    "assets": 21,
-    "approved_assets": 16,
-    "tasks": 8,
+    "assets": 29,
+    "approved_assets": 24,
+    "tasks": 9,
     "state_exploration": "not_run"
   },
   "invalid_runs": [
     {
-      "file": "run_75e06bcf78ca4529.json",
+      "file": "run_4a3423f404004f25.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_762541b2c7a14359.json",
       "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_da98552e32204fc6.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_aee8e5b10f18402b.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_3fd5b052b94742d6.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_11b7ce1beb7f4245.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_b781c00635d14d29.json",
+      "reason": "execution did not complete successfully"
+    },
+    {
+      "file": "run_7d23987397ca4e5b.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_75e06bcf78ca4529.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_9387da49094843ef.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
     },
     {
       "file": "run_2e8e41d1d4d5432d.json",
-      "reason": "execution does not concern the unchanged current inputs"
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_9831ab66f6f548ed.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
     },
     {
       "file": "run_71a056218e5e4c4a.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_1dbe4f78702a4e84.json",
       "reason": "execution does not concern the unchanged current inputs"
     },
     {
       "file": "run_e5873608cf9a4ddf.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_5b64d512e0b14311.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_6ef185842bbc4ef4.json",
       "reason": "execution does not concern the unchanged current inputs"
     },
     {
+      "file": "run_745af932490b4755.json",
+      "reason": "execution did not complete successfully"
+    },
+    {
+      "file": "run_8f3c8429fd8d4077.json",
+      "reason": "execution did not complete successfully"
+    },
+    {
       "file": "run_b7b2102c7c534a10.json",
-      "reason": "execution does not concern the unchanged current inputs"
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_7173b6f6ab484106.json",
+      "reason": "execution did not complete successfully"
     },
     {
       "file": "run_63de8caf6dce4206.json",
       "reason": "execution did not complete successfully"
     },
     {
-      "file": "run_d058db49aa294c6b.json",
+      "file": "run_51b5e3e79b0e419a.json",
       "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_5411bd6ee0104b2e.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_f54db18ee5d341b5.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_d058db49aa294c6b.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
+    },
+    {
+      "file": "run_17d7f376b2ab4b93.json",
+      "reason": "engine execution/provenance evidence is missing or changed"
     }
   ],
   "stage": "release",
   "invalid_reviews": [
     {
+      "file": "review_0adff368031e4298.json",
+      "reason": "not a current pass"
+    },
+    {
       "file": "review_0df6da44d8ce4804.json",
       "reason": "evidence changed or was never hashed: direction/creative-direction.md"
+    },
+    {
+      "file": "review_25267e4ad206413f.json",
+      "reason": "reviewed inputs changed after the snapshot"
     },
     {
       "file": "review_37824254aae348cf.json",
       "reason": "evidence changed or was never hashed: qa/package/release-inspection.md"
     },
     {
+      "file": "review_5a1e6fdd61b0431b.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
       "file": "review_6a4fa04c25a54048.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
+      "file": "review_7c4c4ac2df924206.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
+      "file": "review_93e704d2a569498a.json",
+      "reason": "evidence changed or was never hashed: qa/independent/sites-editor/revision-review.md"
+    },
+    {
+      "file": "review_98372dd0d2d54f35.json",
       "reason": "reviewed inputs changed after the snapshot"
     },
     {
@@ -73,7 +186,19 @@
       "reason": "evidence changed or was never hashed: qa/package/release-inspection.md"
     },
     {
+      "file": "review_9eddc42e4f76442c.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
       "file": "review_a0e942526c244a76.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
+      "file": "review_a65996778d884ae0.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
+      "file": "review_abd06ce3a7294916.json",
       "reason": "reviewed inputs changed after the snapshot"
     },
     {
@@ -83,6 +208,10 @@
     {
       "file": "review_c7051fd335144c29.json",
       "reason": "not a current pass"
+    },
+    {
+      "file": "review_dfccb6346e334c14.json",
+      "reason": "evidence changed or was never hashed: qa/independent/sites-editor/revision-review.md"
     },
     {
       "file": "review_eb6f924e98a74de6.json",

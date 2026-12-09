@@ -1,0 +1,39 @@
+# Web soundtrack verification
+
+The matching distant and close perspectives are two renders of one 48-second performance. The initial Sites export switched files on one music channel. On desktop Chromium the distant source stopped at AudioContext 80.2311338 s. The close source started at 81.2321088 s with a source offset of 12.808 s. The next page was already visible during the approximately 1.001 s gap. The output analyser measured digital zero during the gap. Reusing the old playhead preserved the pitch sequence but interrupted the sound at the discovery of the still-turning record.
+
+The revised game starts both files in sync when Yu first hears the record on the lane. They share the music mixer. The close perspective begins at zero gain. On the turntable page the gains cross over 0.9 s. Both stop when the room takes over. A compatibility path handles bookmarks created on the way to the study by the previous version.
+
+## Isolated correction and regression
+
+The baseline desktop trace and the revised touch-landscape trace are in `pickup-comparison/`. Each includes the Ren’Py game.zip digest, the browser version, the page shown, the audio clock and the actual Web Audio buffer source start and stop events. The two corrected 48-second sources started at precisely 58.0818141 s in this run. Neither restarted at the reveal; the nonzero output at 70.4406349 s and 72.1618141 s samples that same ongoing pair. Channel identifiers above seven were outside the reach of this first observer's channel enumeration, so it makes no channel-specific gain claim. These are two independent browser profiles and builds. Only their behavior at the same narrative cue is compared.
+
+In `paired-native.log` Ren’Py tested the corrected transport in a disposable copy with a clean profile and SDL's dummy output driver. All 17 assertions passed. Those include matched play positions, opposite gain targets, rollback restoring the previous perspective, the subsequent room transition, mute/unmute, bookmark/load and silence at the ending. These are state-machine assertions. The Web run obtains separate evidence from actual browser output.
+
+## Listening evidence
+
+The A/B in `score-comparison/` was captured from an isolated Ren’Py scene with the original room tone. It tests whether newly written music should enter at p28_00. The Chinese listening sheet links both versions.
+
+The current evaluation channel explicitly omitted the supplied audio when it was forwarded as a native audio content block. In two independent local acoustic-model tests a hidden seven-second digital-silence interval was reported as a ticking clock or rhythmic clicks. The retained final responses, audio input and setup are in the sibling `../auditor/` directory. Neither output supplies usable aesthetic judgments. No listener has compared either video on headphones or a physical phone. Narrative emphasis, prominence, fatigue and physical playback remain open for listening.
+
+## Cold entry on the lane
+
+The first paired implementation removed the interruption at the turntable. A longer desktop run exposed a separate cache-sensitive interruption one scene earlier. In `pickup-comparison/initial-pair-desktop.json` the lane's scheduled fade reached zero at 53.1601814 s. Both record perspectives began at 54.3027664 s. During this 1.143 s interval there was no other sounding source. In the touch-landscape run the two record buffers happened to finish decoding before the lane decayed, which explains the different result.
+
+WebKitGTK 26.5 can log "Cannot set channel count" when the Ren’Py SDK attempts to assign an unsupported output layout. The SDK catches this exception in `renpy/common/_audio.js` and leaves the destination at its supported layout. A warning and a successful codec capability query alone establish neither silence nor actual sound at the destination.
+
+The subsequent fix retains the playing lane until the record's playback position moves beyond its initial seek position. Browser decode registration can report the initial seek position even before sound is scheduled. The check waits for movement, then requests the 1.4 s fade. Leaving the scene clears the pending check before the room starts. On rollback the engine restores the wait state and music context. The native audio sequence passes with this behavior in `arrival-native.log`.
+
+In the isolated cold test, both record decode callbacks were held an extra 1.8 s. The sources started together at 104.0108844 s; the request to fade the still-sounding lane took place at 104.7423129 s and scheduled its end at 106.1423129 s. The analyser measured signal while both queued record positions were still zero. The gain states and resumed turntable positions were also checked through the visible settings controls. Source operations and the explicit injected callback numbers are in `pickup-comparison/cold-arrival.json`.
+
+The preliminary rapid-read probe deferred the same two callbacks by 57 s. Its original check failed because it equated an SDK queue name with an audible source. Forty seconds into the room track the queue still named two records at position zero. The Web Audio node log contained starts for the rail, lane and room only. These observations are retained in `pickup-comparison/rapid-queue-diagnostic.json`. A stronger test logs actual callback delivery, checks source starts and attempts to load a bookmark made while decoding.
+
+## Frozen Sites candidate
+
+`release/` contains the two actual Chromium 156.0.8078.79 outputs for export content digest `71c140ba7f2979c07f65b7388d25cc86896a7c2627a6cbf7228916ea12d78bcc`. The desktop mouse and phone-portrait touch runs entered through the title, traversed the full story and reached the colophon without JavaScript errors. Both held the output at zero at the second disturbance and at the colophon. Mute gave digital zero while the two record clocks advanced. Unmute returned the output. On desktop the two starts differed by 8.7 ms; on the portrait run they had the same observed audio-clock timestamp. On both, the lane's fade began only after both records had started. Neither record restarted at the turntable. On the phone, both entered the second lap together while the reader held the first music page. The desktop bookmark restored the close perspective and two synchronized loops at the beginning of a fresh cycle; it did not preserve the pre-save musical second. Advancing to the room again left only its ambient track.
+
+The two full `.webm` captures retain the original browser-mixed stereo level. The MP3 contains five excerpts cut on the desktop AudioContext timeline. The cue sheet records their positions. Both runs used Linux software-rendered Chromium. The phone run uses a 390 × 844 touch viewport. They do not establish physical-speaker audibility or the effect of the score on a reader.
+
+In the delayed-callback diagnostic, both forced callbacks had returned while only the room was audible. The room began its ordinary second lap on the same decoded audio buffer. An over-strict harness assertion counted that lap as an extra source and ended the case before reloading the bookmark made during decoding. The normal final-package bookmark, rollback, mute and close-perspective restoration have evidence; specifically restoring a still-decoding bookmark remains open. The corrected diagnostic can resume with `python qa/audio/web/verify_mix.py DIST desktop OUTPUT --rapid --delay-decode-ms 57000`. A listener still needs to compare the scene studies and judge fatigue, dramatic emphasis and physical-device output.
+
+The single WebKitGTK audio-specific attempt reached the title on the frozen export and timed out waiting for the first page after clicking Start. It collected no output samples. The separate earlier WebKitGTK reading/save run does not certify that engine's sound. Resume from `verify_webkit_output.py` with the known working visible-window input procedure if this coverage is required.

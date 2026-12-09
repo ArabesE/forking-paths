@@ -1,0 +1,10 @@
+{
+  "delivery": "offline package and preserved real v2 IndexedDB",
+  "game_zip_sha256": "23ab1a7a54d8350cae83300f544143c230f92fac9e5f0effef5592acb16d9f8a",
+  "response_status": 200,
+  "from_service_worker": false,
+  "slot": "03",
+  "v2_expected": "p39_02",
+  "observed_after_wait_for_say": "p39_00",
+  "result": "failed"
+}

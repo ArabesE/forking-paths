@@ -1,0 +1,18 @@
+{
+  "origin": "https://forking-paths-reading.psalm46.chatgpt.site/",
+  "browser": "156.0.8078.79",
+  "tasks": [
+    {
+      "slot": "02",
+      "restored": "p04_04",
+      "next": "p04_05"
+    },
+    {
+      "slot": "03",
+      "restored": "p39_02",
+      "next": "p39_03"
+    }
+  ],
+  "delivery": "offline_candidate_rehearsal",
+  "game_zip_sha256": "b8ba266899d9cd8beadd0b4fcc90210bfa454df58cfca6387165187f3a153bae"
+}

@@ -198,4 +198,3 @@ def execution_error(root, project, record, current):
     except ProjectError as exc:
         return str(exc)
     return None
-

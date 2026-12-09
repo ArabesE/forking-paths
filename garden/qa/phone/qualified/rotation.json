@@ -1,0 +1,596 @@
+{
+  "distribution_sha256": "71c140ba7f2979c07f65b7388d25cc86896a7c2627a6cbf7228916ea12d78bcc",
+  "input": "emulated touch",
+  "passed": true,
+  "browser": "156.0.8078.79",
+  "projection": {
+    "portrait": {
+      "virtual": [
+        1280,
+        2800
+      ],
+      "surface": [
+        390,
+        844
+      ],
+      "render_box": [
+        2.5,
+        0,
+        385,
+        844
+      ],
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      }
+    },
+    "landscape": {
+      "virtual": [
+        1280,
+        720
+      ],
+      "surface": [
+        844,
+        390
+      ],
+      "render_box": [
+        75.5,
+        0,
+        693,
+        390
+      ],
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 390
+      }
+    },
+    "small-portrait": {
+      "virtual": [
+        1280,
+        2240
+      ],
+      "surface": [
+        360,
+        640
+      ],
+      "render_box": [
+        0,
+        5,
+        360,
+        630
+      ],
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 640
+      }
+    }
+  },
+  "actions": [
+    {
+      "control": "开始阅读",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "main_menu"
+      ],
+      "css_position": [
+        95.08,
+        724.78
+      ]
+    },
+    {
+      "control": "菜单",
+      "input": "touch",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        44.59,
+        817.93
+      ]
+    },
+    {
+      "control": "阅读设置",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "folio_pocket_menu"
+      ],
+      "css_position": [
+        280.76,
+        144.53
+      ]
+    },
+    {
+      "control": "大字",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        125.97,
+        110.17
+      ]
+    },
+    {
+      "control": "文本速度 整页",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        52.73,
+        183.42
+      ]
+    },
+    {
+      "control": "返回",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        340.29,
+        29.69
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "原注",
+      "input": "touch",
+      "line": "p02_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        116.63,
+        817.93
+      ]
+    },
+    {
+      "control": "合上注页",
+      "input": "touch",
+      "line": "p02_00",
+      "screen": [
+        "say",
+        "folio_note_sheet"
+      ],
+      "css_position": [
+        72.02,
+        496.6
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p02_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p03_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p03_01",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p03_02",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p03_03",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_01",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_02",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_03",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_04",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_05",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_06",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        329.29,
+        817.93
+      ]
+    },
+    {
+      "control": "菜单",
+      "input": "touch",
+      "line": "p04_07",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        44.59,
+        817.93
+      ]
+    },
+    {
+      "control": "回顾",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "folio_pocket_menu"
+      ],
+      "css_position": [
+        103.82,
+        93.59
+      ]
+    },
+    {
+      "control": "返回",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "history"
+      ],
+      "css_position": [
+        340.29,
+        29.69
+      ]
+    },
+    {
+      "control": "菜单",
+      "input": "touch",
+      "line": "p04_07",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        133.83,
+        362.92
+      ]
+    },
+    {
+      "control": "回顾",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "folio_pocket_menu"
+      ],
+      "css_position": [
+        180.69,
+        98.04
+      ]
+    },
+    {
+      "control": "返回",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "history"
+      ],
+      "css_position": [
+        708.54,
+        31.42
+      ]
+    },
+    {
+      "control": "菜单",
+      "input": "touch",
+      "line": "p04_07",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        133.83,
+        362.92
+      ]
+    },
+    {
+      "control": "存档",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "folio_pocket_menu"
+      ],
+      "css_position": [
+        338.85,
+        98.04
+      ]
+    },
+    {
+      "control": "保存存档 1：书签 01: 空位",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "save"
+      ],
+      "css_position": [
+        204.79,
+        158.44
+      ]
+    },
+    {
+      "control": "返回",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "save"
+      ],
+      "css_position": [
+        708.54,
+        31.42
+      ]
+    },
+    {
+      "control": "菜单",
+      "input": "touch",
+      "line": "p04_07",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        41.48,
+        609.27
+      ]
+    },
+    {
+      "control": "回顾",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "folio_pocket_menu"
+      ],
+      "css_position": [
+        94.92,
+        96.83
+      ]
+    },
+    {
+      "control": "返回",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "history"
+      ],
+      "css_position": [
+        313.73,
+        34.39
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "touch",
+      "line": "p04_07",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        302.77,
+        609.27
+      ]
+    },
+    {
+      "control": "菜单",
+      "input": "touch",
+      "line": "p04_08",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        41.48,
+        609.27
+      ]
+    },
+    {
+      "control": "读档",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "folio_pocket_menu"
+      ],
+      "css_position": [
+        94.92,
+        146.89
+      ]
+    },
+    {
+      "control": "选定 读取存档 1：书签 01: 马登那张叫人难以容…: 12.09 20:52",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "load"
+      ],
+      "css_position": [
+        175.08,
+        153.64
+      ]
+    },
+    {
+      "control": "读取存档 1：确定",
+      "input": "touch",
+      "line": null,
+      "screen": [
+        "load",
+        "confirm"
+      ],
+      "css_position": [
+        149.77,
+        349.95
+      ]
+    }
+  ],
+  "errors": [],
+  "last_state": {
+    "width": 1280,
+    "height": 2240,
+    "line": "p04_07",
+    "screens": [
+      "say"
+    ],
+    "focus": [
+      [
+        "菜单",
+        [
+          28,
+          2080,
+          226,
+          147
+        ]
+      ],
+      [
+        "回退",
+        [
+          267,
+          2080,
+          226,
+          147
+        ]
+      ],
+      [
+        "下一段　›",
+        [
+          919,
+          2080,
+          333,
+          147
+        ]
+      ]
+    ],
+    "cps": 0,
+    "large": true,
+    "slots": [
+      "1-1",
+      "auto-1",
+      "auto-2",
+      "auto-3"
+    ],
+    "note": 0,
+    "comparison": false,
+    "track": null,
+    "history": 14
+  }
+}

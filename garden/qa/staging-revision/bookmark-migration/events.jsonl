@@ -1,0 +1,16 @@
+{"event": "begin", "start": null, "end": null, "last": false, "cut": false, "line": "p39_02"}
+{"event": "show", "start": 0, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "show_done", "start": 0, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "slow_done", "start": 0, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "slow_done", "start": 0, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "interact_done", "start": 0, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "begin", "start": null, "end": null, "last": false, "cut": false, "line": "p39_02"}
+{"event": "show", "start": 0, "end": 11, "last": false, "cut": false, "line": "p39_02"}
+{"event": "show_done", "start": 0, "end": 11, "last": false, "cut": false, "line": "p39_02"}
+{"event": "slow_done", "start": 0, "end": 11, "last": false, "cut": false, "line": "p39_02"}
+{"event": "interact_done", "start": 0, "end": 11, "last": false, "cut": false, "line": "p39_02"}
+{"event": "show", "start": 11, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "show_done", "start": 11, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "slow_done", "start": 11, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "interact_done", "start": 11, "end": 34, "last": true, "cut": true, "line": "p39_02"}
+{"event": "end", "start": null, "end": null, "last": false, "cut": true, "line": "p39_02"}

@@ -60,7 +60,7 @@
     "severity": "major",
     "status": "verified",
     "basis": "The original version retained a blank pink rectangle even while Yu read the inscription.",
-    "fix": "Lay out the exact bequest on the plane of the paper only when Yu reads it; repeat it at Albert\u2019s later citation.",
+    "fix": "Lay out the exact bequest on the plane of the paper only when Yu reads it; repeat it at Albert’s later citation.",
     "recheck": "The ordinary and enlarged scripted runtime checks inspected its appearance at both specific beats. See qa/independent/retest.log and qa/editor-frames/large-letter.png."
   },
   {
@@ -68,7 +68,7 @@
     "severity": "minor",
     "status": "verified",
     "basis": "An earlier design permitted access to marginalia only when the anchor page was current.",
-    "fix": "Expose visited notes and the comparison in history using metadata saved with the reader\u2019s history.",
+    "fix": "Expose visited notes and the comparison in history using metadata saved with the reader’s history.",
     "recheck": "The page-two bookmark recovery revisited the editor note and still concealed the unreached paired manuscript. See qa/controls/bookmark-history.log."
   },
   {
@@ -78,5 +78,83 @@
     "basis": "The study view showed both arms resting while Albert explicitly pointed at the cabinet.",
     "fix": "Cut to the closed cabinet on p22_00, hold on the mistaken ivory reading and return to his face on p24_00.",
     "recheck": "Two-size targeted engine replay passed eight location assertions. The two crops and reaction were inspected by the independent reviewer. See qa/independent/pointing-sequence.jpg and cabinet.log."
+  },
+  {
+    "id": "sites-touch-reading",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The original 844 by 390 web capture rendered footer labels about 9–10 CSS pixels high, and the original help listed mouse and keyboard only.",
+    "fix": "Improve the mobile reading surface, overlays, navigation and touch guidance.",
+    "recheck": "A 390 by 844 touch reader had a dedicated portrait layout. Real Chromium touch input rotated to 844 by 390 and back without losing the active page, used the enlarged note and manuscript, bookmarked across orientation, and reached the colophon. Landscape captures preserve Albert’s pointing hand and smile. See qa/phone, qa/independent/sites-editor and the separate tested-digest reports."
+  },
+  {
+    "id": "sites-study-response",
+    "severity": "major",
+    "status": "verified",
+    "basis": "Albert retained a sustained smile through the chess riddle and Yu’s answer, obscuring the change at the later explicitly written smile.",
+    "fix": "Inspect and restage the question, pause, answer and smile.",
+    "recheck": "The actual question, listening pose, answer and eventual single smile were inspected across p29_00 through p36_00. See qa/staging-revision/revised and the independent editor frames."
+  },
+  {
+    "id": "sites-cabinet-end",
+    "severity": "major",
+    "status": "verified",
+    "basis": "On p39_02 the original displayed Albert standing throughout the sentence in which he fell. The newspaper and last private confession shared the title background.",
+    "fix": "Time his absence to the reading and distinguish the public account from the last line.",
+    "recheck": "The native run keeps the standing shot through the first 11 displayed characters of p39_02, then changes to the drawer at the colon. Instant text, rollback, restore, automatic and skip were exercised; see qa/staging-revision/cut. The observed final pages use the paper clipping, deposition, then isolated last line."
+  },
+  {
+    "id": "sites-browser-entry",
+    "severity": "major",
+    "status": "verified",
+    "basis": "RenPy startup could leave an English OpenGL traceback on the loading picture. The original DOM menu toggle could not receive keyboard focus.",
+    "fix": "Provide an accessible Chinese launch state, actionable graphic errors and keyboard access to browser save tools.",
+    "recheck": "Chromium with WebGL disabled presented Chinese recovery before engine fetch. With WebGL enabled, Shift+F10 opened the browser save tools, Tab moved to export and Escape closed the menu. See qa/sites-entry."
+  },
+  {
+    "id": "sites-warm-update",
+    "severity": "major",
+    "status": "verified",
+    "basis": "On a warmed service worker the baseline returned previous content after a new publication.",
+    "fix": "Revalidate cached requests with the fetch cache option and replace cached responses after a successful response.",
+    "recheck": "In Chromium, the same warm-cache reader received the updated bytes while connected, then retained those bytes when disconnected. See qa/sites-entry/check_cache.py and observations.md."
+  },
+  {
+    "id": "sites-record-pickup",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The browser actually stopped the distant recording around one second before playing the near pickup.",
+    "fix": "Play the two pickup perspectives in phase on separate synchronized channels and change their volumes at the turntable.",
+    "recheck": "Independent browser audio graph and output timing, with native save/load, rollback and ending channel assertions. See qa/audio/web/pickup-comparison and paired-native.log."
+  },
+  {
+    "id": "sites-record-start",
+    "severity": "major",
+    "status": "verified",
+    "basis": "In one high-load desktop playback, lane ambience ended 1.14 seconds before the gramophone finished decoding and began.",
+    "fix": "Keep the lane audible until actual sound starts; retest on a busy renderer and through an interrupted reading.",
+    "recheck": "Two real browser audio outputs in the pre-migration candidate placed the paired record start before the lane fade. A delayed decode also kept the leaves present as recorded in qa/audio/web/pickup-comparison/cold-arrival.json. The special bookmark created during extreme delay stays a separate unverified test."
+  },
+  {
+    "id": "sites-bookmark-titles",
+    "severity": "minor",
+    "status": "verified",
+    "basis": "Two public v2 bookmarks from distant passages showed the same generic testimony label. Several adjacent saves can also share their thumbnail.",
+    "fix": "New bookmarks use a short excerpt of the actual visible sentence. Old cards retain their original names.",
+    "recheck": "Saved and reopened two passages sharing the same image in desktop, portrait and landscape layouts. The reader saw distinct text and a single-line date on both cards. See qa/independent/sites-public/titles-desktop, titles-portrait and titles-landscape."
+  },
+  {
+    "id": "sites-legacy-position",
+    "severity": "major",
+    "status": "open",
+    "basis": "After verifying the actual served ZIP digest, public v2 bookmarks at p04_04 and p39_02 reopened at p04_00 and p39_00 in the new candidate. Native and browser runs confirmed fallback to the section entry.",
+    "fix": "Preserve the old runtime statement identity at the affected save and check the original bookmark through the public origin."
+  },
+  {
+    "id": "name-separator-wrap",
+    "severity": "minor",
+    "status": "open",
+    "basis": "The independent reader observed a native Chinese line starting with the middle dot in a foreign personal name at p40_02 on the 390px large-text profile. No characters were lost.",
+    "fix": "On resumption, compare binding the name separator to its adjacent character against the existing native line break."
   }
 ]

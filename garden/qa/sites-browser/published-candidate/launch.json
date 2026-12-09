@@ -1,0 +1,43 @@
+{
+  "content_sha256": "6ba711b24ae39123dd8a6a3b26be98ba07ad0bb6a833d4dae97b65dca94a161f",
+  "passed": true,
+  "browser": "156.0.8078.79",
+  "viewport": [
+    1280,
+    800
+  ],
+  "actions": [
+    {
+      "control": "开始阅读",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "main_menu"
+      ],
+      "css_position": [
+        169.0,
+        522.0
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    }
+  ],
+  "errors": [],
+  "last_line": "p02_00",
+  "launches": [
+    {
+      "refresh": false,
+      "seconds_to_title": 6.87
+    }
+  ]
+}

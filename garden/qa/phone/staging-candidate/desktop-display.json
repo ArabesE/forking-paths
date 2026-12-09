@@ -1,0 +1,111 @@
+{
+  "version": "156.0.8078.79",
+  "title_controls": [
+    "开始阅读",
+    "读档",
+    "设置",
+    "题记"
+  ],
+  "fullscreen_enabled": true,
+  "entered_fullscreen": true,
+  "left_fullscreen": true,
+  "space_after_menu": "p02_00",
+  "actions": [
+    {
+      "control": "设置",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "main_menu"
+      ],
+      "css_position": [
+        173.0,
+        577.0
+      ]
+    },
+    {
+      "control": "显示 全屏",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        592.0,
+        440.0
+      ]
+    },
+    {
+      "control": "显示 页内",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        526.0,
+        440.0
+      ]
+    },
+    {
+      "control": "文本速度 整页",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        526.0,
+        272.0
+      ]
+    },
+    {
+      "control": "返回书名页",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        92.0,
+        692.0
+      ]
+    },
+    {
+      "control": "开始阅读",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "main_menu"
+      ],
+      "css_position": [
+        169.0,
+        522.0
+      ]
+    },
+    {
+      "control": "设置",
+      "input": "mouse",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        469.0,
+        733.5
+      ]
+    },
+    {
+      "control": "返回阅读",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        82.0,
+        692.0
+      ]
+    }
+  ]
+}

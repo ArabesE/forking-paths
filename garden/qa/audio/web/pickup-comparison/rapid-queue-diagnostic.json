@@ -1,0 +1,316 @@
+{
+  "profile": "desktop",
+  "export_sha256": "1ffc2305b655d7818a3e2966d225cef1d6f61247919e91c2d3a8e1b2fb630f15",
+  "events": [
+    {
+      "name": "rapid-distant",
+      "beat": "p08_08",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 153.36790000000036,
+        "audio_time": 92.24126984126984,
+        "state": "running",
+        "peak": 0.04176361486315727,
+        "channels": [
+          {
+            "id": 7,
+            "name": "audio/air_lane.ogg",
+            "position_ms": 13850.702947845804
+          },
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 0
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "event": "start",
+          "id": 1,
+          "buffer": 1,
+          "at": 57.7102947845805,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 66.98086167800453,
+          "args": [
+            67.58086167800452
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 67.78195011337868,
+          "args": [],
+          "duration": 37.6
+        },
+        {
+          "event": "start",
+          "id": 2,
+          "buffer": 2,
+          "at": 78.39056689342404,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 48
+        }
+      ]
+    },
+    {
+      "name": "rapid-record",
+      "beat": "p17_01",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 192.30740000000037,
+        "audio_time": 113.6819954648526,
+        "state": "running",
+        "peak": 0.06515802443027496,
+        "channels": [
+          {
+            "id": 7,
+            "name": "audio/air_lane.ogg",
+            "position_ms": 35291.428571428565
+          },
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 0
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "event": "start",
+          "id": 1,
+          "buffer": 1,
+          "at": 57.7102947845805,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 66.98086167800453,
+          "args": [
+            67.58086167800452
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 67.78195011337868,
+          "args": [],
+          "duration": 37.6
+        },
+        {
+          "event": "start",
+          "id": 2,
+          "buffer": 2,
+          "at": 78.39056689342404,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 48
+        }
+      ]
+    },
+    {
+      "name": "room-after-abandoned-arrival",
+      "beat": "p19_02",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 3,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 265.07030000000077,
+        "audio_time": 163.02149659863946,
+        "state": "running",
+        "peak": 0.025048602372407913,
+        "channels": [
+          {
+            "id": 7,
+            "name": "audio/room_study.ogg",
+            "position_ms": 38431.927437641716
+          },
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 0
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 0
+          }
+        ]
+      },
+      "sources": [
+        {
+          "event": "start",
+          "id": 1,
+          "buffer": 1,
+          "at": 57.7102947845805,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 66.98086167800453,
+          "args": [
+            67.58086167800452
+          ],
+          "duration": 37.6
+        },
+        {
+          "event": "stop",
+          "id": 1,
+          "buffer": 1,
+          "at": 67.78195011337868,
+          "args": [],
+          "duration": 37.6
+        },
+        {
+          "event": "start",
+          "id": 2,
+          "buffer": 2,
+          "at": 78.39056689342404,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 48
+        },
+        {
+          "event": "stop",
+          "id": 2,
+          "buffer": 2,
+          "at": 121.97151927437642,
+          "args": [
+            123.97151927437642
+          ],
+          "duration": 48
+        },
+        {
+          "event": "stop",
+          "id": 2,
+          "buffer": 2,
+          "at": 124.380589569161,
+          "args": [],
+          "duration": 48
+        },
+        {
+          "event": "start",
+          "id": 3,
+          "buffer": 3,
+          "at": 124.58086167800454,
+          "args": [
+            0,
+            0
+          ],
+          "duration": 46
+        }
+      ]
+    }
+  ],
+  "chromium": "156.0.8078.79",
+  "injected_decode_driver_delay_ms": 57000,
+  "start_wall_ms": 32736,
+  "start_context_s": 12.112108843537415,
+  "scope": "Preliminary rapid-read trial. The original queue-name assertion failed; the graph shows which sources really started. No delayed-callback delivery log was collected in this run."
+}

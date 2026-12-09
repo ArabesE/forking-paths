@@ -1,0 +1,477 @@
+{
+  "profile": "desktop",
+  "export_sha256": "455cc43c4b45b05b8163529cd9289589e2cb1955004983273ede8e044b17c683",
+  "chromium": "156.0.8078.79",
+  "passed": true,
+  "errors": [],
+  "events": [
+    {
+      "name": "lane",
+      "beat": "p07_02",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              0.46666666865348816,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              0.46666666865348816,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 73.73419999999925,
+        "audio_time": 43.39229024943311,
+        "state": "running",
+        "peak": 0.024851728230714798,
+        "channels": [
+          {
+            "id": 7,
+            "name": "audio/air_lane.ogg",
+            "position_ms": 571.7913832199599
+          }
+        ]
+      }
+    },
+    {
+      "name": "distant",
+      "beat": "p08_08",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 87.2985,
+        "audio_time": 54.17215419501134,
+        "state": "running",
+        "peak": 0,
+        "channels": [
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 0
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 0
+          }
+        ]
+      }
+    },
+    {
+      "name": "before-record",
+      "beat": "p17_00",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 3,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 4,
+            "gains": [
+              1,
+              1,
+              0,
+              1
+            ]
+          }
+        ],
+        "t": 105.205,
+        "audio_time": 68.11283446712018,
+        "state": "running",
+        "peak": 0.02768530324101448,
+        "channels": [
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 13810.068027210882
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 13810.068027210882
+          }
+        ]
+      }
+    },
+    {
+      "name": "record",
+      "beat": "p17_01",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 3,
+            "gains": [
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 4,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 107.26339999999851,
+        "audio_time": 69.69179138321995,
+        "state": "running",
+        "peak": 0.034337110817432404,
+        "channels": [
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 15389.024943310651
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 15389.024943310651
+          }
+        ]
+      }
+    },
+    {
+      "name": "mute",
+      "beat": "p17_01",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 3,
+            "gains": [
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 4,
+            "gains": [
+              1,
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 111.84829999999889,
+        "audio_time": 73.14285714285714,
+        "state": "running",
+        "peak": 0,
+        "channels": [
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 18840.09070294784
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 18840.09070294784
+          }
+        ]
+      }
+    },
+    {
+      "name": "restore",
+      "beat": "p17_01",
+      "web": {
+        "paths": [
+          {
+            "id": 1,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 2,
+            "gains": [
+              0,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "id": 3,
+            "gains": [
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "id": 4,
+            "gains": [
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "t": 113.91239999999851,
+        "audio_time": 74.63183673469388,
+        "state": "running",
+        "peak": 0.20583605766296387,
+        "channels": [
+          {
+            "id": 8,
+            "name": "audio/disc_far.ogg",
+            "position_ms": 20329.07029478458
+          },
+          {
+            "id": 9,
+            "name": "audio/disc_near.ogg",
+            "position_ms": 20329.07029478458
+          }
+        ]
+      }
+    }
+  ],
+  "source_operations": [
+    {
+      "event": "start",
+      "id": 1,
+      "at": 29.39065759637188,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 37.6
+    },
+    {
+      "event": "stop",
+      "id": 1,
+      "at": 37.16063492063492,
+      "args": [
+        37.76063492063492
+      ],
+      "duration": 37.6
+    },
+    {
+      "event": "stop",
+      "id": 1,
+      "at": 37.90077097505669,
+      "args": [],
+      "duration": 37.6
+    },
+    {
+      "event": "start",
+      "id": 2,
+      "at": 42.82049886621315,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 2,
+      "at": 51.76018140589569,
+      "args": [
+        53.16018140589569
+      ],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 2,
+      "at": 53.68163265306122,
+      "args": [],
+      "duration": 48
+    },
+    {
+      "event": "start",
+      "id": 3,
+      "at": 54.3027664399093,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 48
+    },
+    {
+      "event": "start",
+      "id": 4,
+      "at": 54.3027664399093,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 3,
+      "at": 87.12126984126984,
+      "args": [
+        88.62126984126984
+      ],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 4,
+      "at": 87.12126984126984,
+      "args": [
+        88.62126984126984
+      ],
+      "duration": 48
+    },
+    {
+      "event": "start",
+      "id": 5,
+      "at": 88.50285714285714,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 46
+    },
+    {
+      "event": "stop",
+      "id": 4,
+      "at": 88.62185941043084,
+      "args": [],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 3,
+      "at": 88.62185941043084,
+      "args": [],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 5,
+      "at": 134.82086167800455,
+      "args": [],
+      "duration": 46
+    },
+    {
+      "event": "start",
+      "id": 6,
+      "at": 134.82086167800455,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 46
+    },
+    {
+      "event": "stop",
+      "id": 6,
+      "at": 154.80163265306123,
+      "args": [
+        156.00163265306122
+      ],
+      "duration": 46
+    },
+    {
+      "event": "stop",
+      "id": 6,
+      "at": 156.01197278911565,
+      "args": [],
+      "duration": 46
+    }
+  ]
+}

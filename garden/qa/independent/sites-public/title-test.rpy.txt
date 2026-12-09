@@ -1,0 +1,44 @@
+testcase neighboring_bookmarks:
+    $ _test.timeout = 35.0
+    $ _test.transition_timeout = .15
+    $ persistent.folio_large = True
+    $ preferences.text_cps = 0
+    run Start("s_times")
+    advance until "自始至终删掉一个词"
+    pause until eval save_name == "自始至终删掉一个词…"
+    if "菜单":
+        click "菜单"
+    click "存档"
+    click "书签 01"
+    assert eval FileSaveName(1,page="1") == "自始至终删掉一个词…"
+    if "返回阅读":
+        click "返回阅读"
+    else:
+        click "返回"
+    advance until "我核对了几百页手稿"
+    pause until eval save_name == "我核对了几百页手稿…"
+    if "菜单":
+        click "菜单"
+    click "存档"
+    click "书签 02"
+    assert eval FileSaveName(2,page="1") == "我核对了几百页手稿…"
+    $ renpy.screenshot(config.basedir + "/saved.png")
+    if "返回阅读":
+        click "返回阅读"
+    else:
+        click "返回"
+    if "菜单":
+        click "菜单"
+    click "读档"
+    $ renpy.screenshot(config.basedir + "/load.png")
+    click "书签 01"
+    if screen "confirm":
+        click "确定"
+    assert eval renpy.get_translation_identifier() == "p34_01"
+    if "菜单":
+        click "菜单"
+    click "读档"
+    click "书签 02"
+    if screen "confirm":
+        click "确定"
+    assert eval renpy.get_translation_identifier() == "p34_02"

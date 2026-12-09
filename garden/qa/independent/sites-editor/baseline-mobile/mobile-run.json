@@ -1,0 +1,20 @@
+{
+  "engine_archive_sha256": "b8ba266899d9cd8beadd0b4fcc90210bfa454df58cfca6387165187f3a153bae",
+  "browser": "156.0.8078.79",
+  "viewport": [
+    390,
+    844
+  ],
+  "device_scale_factor": 1,
+  "touch": true,
+  "physical_device": false,
+  "page_errors": [],
+  "tap_steps": [
+    "38,459,1300,started",
+    "200,480,1000,dedication",
+    "247,475,650,note",
+    "254,461,450,missed-return",
+    "293,459,800,return",
+    "200,480,2800,history"
+  ]
+}

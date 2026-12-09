@@ -1,0 +1,185 @@
+{
+  "version": "156.0.8078.79",
+  "layout": "phone",
+  "events": [
+    {
+      "event": "opening",
+      "line": [
+        "//game/story.rpyc",
+        24
+      ],
+      "native_track": null,
+      "native_position": null,
+      "disc_offset": null,
+      "web": {
+        "t": 33.935799999998885,
+        "audio_time": 5.12,
+        "state": "running",
+        "peak": 0,
+        "channels": []
+      }
+    },
+    {
+      "event": "distant",
+      "line": [
+        "//game/story.rpyc",
+        122
+      ],
+      "native_track": null,
+      "native_position": null,
+      "disc_offset": null,
+      "web": {
+        "t": 104.493,
+        "audio_time": 59.80009070294785,
+        "state": "running",
+        "peak": 0.11772438883781433,
+        "channels": []
+      }
+    },
+    {
+      "event": "distant-reading",
+      "line": [
+        "//game/story.rpyc",
+        122
+      ],
+      "native_track": null,
+      "native_position": null,
+      "disc_offset": null,
+      "web": {
+        "t": 106.9275,
+        "audio_time": 61.901496598639454,
+        "state": "running",
+        "peak": 0.14874017238616943,
+        "channels": []
+      }
+    },
+    {
+      "event": "before-record",
+      "line": [
+        "//game/story.rpyc",
+        157
+      ],
+      "native_track": null,
+      "native_position": null,
+      "disc_offset": null,
+      "web": {
+        "t": 115.37629999999888,
+        "audio_time": 69.4421768707483,
+        "state": "running",
+        "peak": 0.024923278018832207,
+        "channels": []
+      }
+    },
+    {
+      "event": "record",
+      "line": [
+        "//game/story.rpyc",
+        159
+      ],
+      "native_track": null,
+      "native_position": null,
+      "disc_offset": null,
+      "web": {
+        "t": 116.69809999999963,
+        "audio_time": 70.44063492063492,
+        "state": "running",
+        "peak": 0.15263742208480835,
+        "channels": []
+      }
+    },
+    {
+      "event": "record-reading",
+      "line": [
+        "//game/story.rpyc",
+        159
+      ],
+      "native_track": null,
+      "native_position": null,
+      "disc_offset": null,
+      "web": {
+        "t": 118.67269999999925,
+        "audio_time": 72.16181405895692,
+        "state": "running",
+        "peak": 0.02241717278957367,
+        "channels": []
+      }
+    }
+  ],
+  "sources": [
+    {
+      "event": "start",
+      "id": 1,
+      "at": 44.95092970521542,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 37.6
+    },
+    {
+      "event": "stop",
+      "id": 1,
+      "at": 49.76036281179138,
+      "args": [
+        50.36036281179138
+      ],
+      "duration": 37.6
+    },
+    {
+      "event": "stop",
+      "id": 1,
+      "at": 50.361179138321994,
+      "args": [],
+      "duration": 37.6
+    },
+    {
+      "event": "start",
+      "id": 2,
+      "at": 52.93278911564626,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 2,
+      "at": 57.431655328798186,
+      "args": [
+        58.831655328798185
+      ],
+      "duration": 48
+    },
+    {
+      "event": "start",
+      "id": 3,
+      "at": 58.081814058956915,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 48
+    },
+    {
+      "event": "start",
+      "id": 4,
+      "at": 58.081814058956915,
+      "args": [
+        0,
+        0
+      ],
+      "duration": 48
+    },
+    {
+      "event": "stop",
+      "id": 2,
+      "at": 59.37052154195011,
+      "args": [],
+      "duration": 48
+    }
+  ],
+  "capture_started": 34025.29999999888,
+  "js_errors": [],
+  "zip_sha256": "e7d0f0e482cc59188a2e3a29f08b17493f2440ee5604fc2adcebc32999d226f4"
+}

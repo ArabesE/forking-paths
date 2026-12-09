@@ -777,4 +777,3 @@ def gate(root, stage):
     result.update({"ok": not errors, "stage": stage, "invalid_reviews": invalid,
                    "human_playtest_verified": any(r.get("kind") == "human_playtest" and r.get("scope") == "full" for r in reviews)})
     return result
-

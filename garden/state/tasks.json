@@ -8,7 +8,7 @@
         "game/story.rpy",
         "source/editorial-review.json"
       ],
-      "evidence": "tools/check_transcript.py and qa/script-editorial-review.md verify all source units, emphasis and reader-sheet behavior."
+      "evidence": "The independent editor compared every source unit, both notes and emphasis with the 136 native lines and read the full revised staging. See qa/independent/sites-editor/revision-review.md and tools/check_transcript.py."
     },
     {
       "id": "design",
@@ -18,7 +18,7 @@
         "direction/creative-direction.md",
         "direction/experience-design.md"
       ],
-      "evidence": "Executed sequential and paired RenPy layouts; reviewed plates and integrated comparison in qa/slice/."
+      "evidence": "Two genuinely different native treatments of the manuscripts and of the fatal admission were compared; see qa/staging-revision/direction-review.md and alternative/comparison.jpg."
     },
     {
       "id": "art",
@@ -29,7 +29,7 @@
         "assets/art-lineage.json",
         "tools/export_art.py"
       ],
-      "evidence": "Source masters, exports, physical continuity and all revised composition states were inspected. The final room retest covers both font sizes."
+      "evidence": "All seven additional plate states were viewed in their timed native scenes. The original and alternative staging, restored relationship between Albert and the cabinet, and the seven exports are documented in qa/staging-revision and assets/registry.json."
     },
     {
       "id": "audio",
@@ -40,16 +40,18 @@
         "qa/audio/release-playback.flac",
         "qa/audio/review.md"
       ],
-      "evidence": "All five loops exist and transport was tested in the final Linux package. Two independent local audio models failed a blind calibration containing seven seconds of digital silence. A capable listener must assess the actual transitions, loop seams, fatigue and ending in context. See qa/audio/auditor and state/continuation.md."
+      "evidence": "The prior Web Audio handoff contained a measured 1.001-second gap. The corrected paired pickup starts both loops at the same audio-clock time and crossfades at the turntable. Real perceptual review of seams, fatigue, timbre and final silence is pending. See qa/audio/web."
     },
     {
       "id": "controls",
       "owner": "interface",
       "status": "done",
       "outputs": [
-        "game/folio.rpy"
+        "game/folio.rpy",
+        "game/pocket.rpy",
+        "game/bookmark_title.rpy"
       ],
-      "evidence": "Both live font sizes, final opening and interrupted reader flows were exercised. See qa/controls and qa/layout/full."
+      "evidence": "The full mobile reading, two note sheets, comparison, history, bookmarks, rotation and return were observed on the pre-migration candidate. See qa/phone/qualified and qa/independent/sites-editor/deploy-mobile."
     },
     {
       "id": "engine",
@@ -58,29 +60,38 @@
       "outputs": [
         "direction/engine-provenance.json"
       ],
-      "evidence": "Official release checksum, SDK identity, GL renderer and the actual slice execution are documented in direction/engine-provenance.json and qa/slice/."
+      "evidence": "Official SDK receipts, final browser opening and deployed version 3 are in qa/sites-browser/published-candidate and qa/sites-release.json."
     },
     {
       "id": "review",
       "owner": "research",
-      "status": "done",
+      "status": "in_progress",
       "outputs": [
         "qa/independent/continuous-review.md",
         "qa/independent/runtime-observations.jsonl",
         "qa/defects.json"
       ],
-      "evidence": "Full independent editorial / visual playthrough and final visual retests are complete. Audio listening is tracked separately by audio task."
+      "evidence": "The independent editor traversed 136/136 beats on the 7f candidate. The final candidate adds compatibility for legacy saves. Final full-device/browser-matrix and perceptual review remain open at the owner-requested pause.",
+      "stale_reason": "Retarget public delivery to Sites and rework phone reading, browser startup and the testimony's final acts."
     },
     {
       "id": "package",
       "owner": "engine",
       "status": "done",
       "outputs": [
-        "release/ForkingPaths-1.0-linux-x86_64.tar.bz2",
-        "release/README.md",
-        "qa/package/package-test.json"
+        "release/ForkingPaths-1.0-web.zip",
+        "release/README.md"
       ],
-      "evidence": "Final Linux tarball launched normally. Three isolated packaged processes used a new profile, exercised the full suite and reopened two saves. Package manifest compares all runtime source and media bytes. Verification in qa/package and qa/package-desktop."
+      "evidence": "Official SDK receipts, final browser opening and deployed version 3 are in qa/sites-browser/published-candidate and qa/sites-release.json."
+    },
+    {
+      "id": "public_reader",
+      "owner": "director",
+      "status": "blocked",
+      "outputs": [
+        "qa/human-playtest.md"
+      ],
+      "evidence": "No human playthrough of the current public Sites candidate has been received. Request it from the owner after deployment; do not contact other people."
     }
   ]
 }

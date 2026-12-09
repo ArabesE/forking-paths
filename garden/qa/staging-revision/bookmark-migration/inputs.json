@@ -1,0 +1,10 @@
+{
+  "input_fixture": "qa/independent/sites-public/v2-manual-bookmarks.zip",
+  "fixture_sha256": "4665197583cdcf68543a232806261536595cb34975a72e18ecd501231461103f",
+  "slot_1_3_sha256": "f9601edf856e06a14d159d1251f925dcc05641bb3113e823b702158b0b4ccc85",
+  "current_native_story_sha256": "0edc93c6c31be922c8417759b5cc390db32f8f933bc6a903118f8343cd598af9",
+  "drawer_sha256": "c2932b86d4cfd0d266adc56fe178f963a630a054dd2f086f70c50619959476a1",
+  "engine": "RenPy 8.6.2.26112614",
+  "v2_game_zip_sha256": "b8ba266899d9cd8beadd0b4fcc90210bfa454df58cfca6387165187f3a153bae",
+  "v2_story_rpyc_sha256": "6dcd080ee45d00769d93f5d465447ac14e53ed24f279d579c757a0aabbcd8f84"
+}

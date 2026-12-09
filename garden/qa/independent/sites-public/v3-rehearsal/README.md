@@ -1,0 +1,3 @@
+# Old worker control
+
+This attempt used a clone of the whole v2 browser profile. Its installed service worker supplied the v2 game.zip despite a request for the staged v3 files and a block on new registrations. The received response, shell observation and compatibility.json show the mismatch. The capture does not determine whether the worker fetched the public v2 response or read it from storage. Both screenshot states in this directory consequently belong to v2. They do not test the v3 cabinet cue. The corrected staging check copies the real v2 IndexedDB into a fresh temporary browser profile and asserts the received package hash before evaluating any restored paragraph. The original public profile retains the worker for testing a real deployment upgrade.

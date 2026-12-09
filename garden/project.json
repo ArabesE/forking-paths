@@ -8,12 +8,12 @@
   "engine": "renpy",
   "engine_version": "8.6.2.26112614",
   "targets": [
-    "Linux x86_64"
+    "Web / HTML5 (Sites, WebGL 2)"
   ],
   "entry_scene": "s_leaf",
   "required_audio": true,
   "audio_mode": "sound",
-  "public_release": false,
+  "public_release": true,
   "ui_status": "designed",
   "font_asset": "notoserifsc",
   "native_scene_map": {
@@ -32,6 +32,7 @@
     "tools",
     "design/research.md",
     "design/recensions/game/study.rpy",
-    "design/recensions/game/leaf.otf"
+    "design/recensions/game/leaf.otf",
+    "web-icon.png"
   ]
 }

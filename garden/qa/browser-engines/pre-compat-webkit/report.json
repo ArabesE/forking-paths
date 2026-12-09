@@ -1,0 +1,247 @@
+{
+  "engine": "webkit",
+  "export_digest": "385ec7c1627bec8892f26ef5a896ebab889b83d9a1752018dba1a2648a83c821",
+  "profile": "Desktop keyboard and mouse on Debian Linux",
+  "version": "26.5",
+  "webgl2": true,
+  "actions": [
+    {
+      "control": "开始阅读",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "main_menu"
+      ],
+      "css_position": [
+        169.0,
+        522.0
+      ]
+    },
+    {
+      "control": "设置",
+      "input": "mouse",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        469.0,
+        733.5
+      ]
+    },
+    {
+      "control": "文本速度 整页",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        526.0,
+        272.0
+      ]
+    },
+    {
+      "control": "大字",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        592.0,
+        216.0
+      ]
+    },
+    {
+      "control": "返回阅读",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        82.0,
+        692.0
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "查看原注",
+      "input": "mouse",
+      "line": "p02_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        799.0,
+        565.0
+      ]
+    },
+    {
+      "control": "Escape",
+      "input": "keyboard",
+      "screen": [
+        "folio_note_sheet"
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p02_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p03_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p03_01",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p03_02",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p03_03",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p04_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "查看原注",
+      "input": "mouse",
+      "line": "p04_01",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1164.0,
+        437.0
+      ]
+    }
+  ],
+  "launches": [
+    {
+      "refresh": false,
+      "seconds_to_title": 145.41
+    }
+  ],
+  "observed_pages": [
+    {
+      "line": "p01_00",
+      "track": null,
+      "history": 1
+    },
+    {
+      "line": "p02_00",
+      "track": null,
+      "history": 2
+    },
+    {
+      "line": "p03_00",
+      "track": null,
+      "history": 3
+    },
+    {
+      "line": "p03_01",
+      "track": null,
+      "history": 4
+    },
+    {
+      "line": "p03_02",
+      "track": null,
+      "history": 5
+    },
+    {
+      "line": "p03_03",
+      "track": null,
+      "history": 6
+    },
+    {
+      "line": "p04_00",
+      "track": null,
+      "history": 7
+    },
+    {
+      "line": "p04_01",
+      "track": null,
+      "history": 8
+    }
+  ],
+  "browser_errors": [],
+  "console_tail": [
+    "Downloading data...",
+    "正在载入引擎…",
+    "正在载入《小径分岔的花园》…",
+    "Running...",
+    "Unpacking...",
+    "",
+    "Loading script...",
+    "Can play audio/ogg",
+    "Can play audio/mpeg",
+    "Cannot set channel count: IndexSizeError: Channel count exceeds maximum limit"
+  ],
+  "passed": false,
+  "failure": "Open folio_note_sheet: {'width': 1280, 'height': 720, 'line': 'p04_02', 'screens': ['say'], 'focus': [['回退', [61, 673, 60, 41]], ['回顾', [124, 673, 60, 41]], ['存档', [187, 673, 60, 41]], ['读档', [250, 673, 60, 41]], ['自动推进', [313, 673, 60, 41]], ['设置', [439, 673, 60, 41]], ['下一段\\u3000›', [1118, 673, 101, 41]]], 'cps': 0, 'large': True, 'slots': ['auto-1'], 'note': 0, 'comparison': False, 'track': None, 'history': 9}"
+}

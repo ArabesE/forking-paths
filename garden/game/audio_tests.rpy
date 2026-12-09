@@ -16,18 +16,24 @@ testcase audio_sequence:
     advance until "走上那条僻静的路" timeout 30.0
     pause until eval renpy.music.get_playing() == "audio/air_lane.ogg"
     advance until "一阵清越的乐声" timeout 30.0
-    pause until eval renpy.music.get_playing() == "audio/disc_far.ogg"
-    pause until eval (renpy.music.get_pos() or 0) > 1.0
+    pause until eval (renpy.music.get_pos(channel="record_garden") or 0) > 1.0
+    pause until eval garden_record_wait_from is None and renpy.music.get_playing() is None
+    assert eval renpy.music.get_playing(channel="record_garden") == "audio/disc_far.ogg"
+    assert eval renpy.music.get_playing(channel="record_study") == "audio/disc_near.ogg"
+    assert eval renpy.audio.audio.get_channel("record_study").context.secondary_volume == 0
     advance until "留声机上的唱片还在旋转" timeout 60.0
-    pause until eval (renpy.music.get_playing() or "").endswith("audio/disc_near.ogg")
-    assert eval disc_offset > 1.0
+    assert eval renpy.audio.audio.get_channel("record_study").context.secondary_volume == 1
+    assert eval renpy.audio.audio.get_channel("record_garden").context.secondary_volume == 0
+    assert eval abs(renpy.music.get_pos(channel="record_study") - renpy.music.get_pos(channel="record_garden")) < 0.15
     keysym "rollback"
     assert "永乐大典"
-    pause until eval renpy.music.get_playing() == "audio/disc_far.ogg"
+    assert eval renpy.audio.audio.get_channel("record_study").context.secondary_volume == 0
+    assert eval renpy.audio.audio.get_channel("record_garden").context.secondary_volume == 1
     advance until "留声机上的唱片还在旋转"
-    pause until eval (renpy.music.get_playing() or "").endswith("audio/disc_near.ogg")
+    assert eval renpy.audio.audio.get_channel("record_study").context.secondary_volume == 1
     advance until "我的不可挽回的决定可以等待" timeout 30.0
     pause until eval renpy.music.get_playing() == "audio/room_study.ogg"
+    pause until eval renpy.music.get_playing(channel="record_garden") is None and renpy.music.get_playing(channel="record_study") is None
     click "设置"
     click id "folio_mute_music"
     assert eval preferences.get_mute("music")

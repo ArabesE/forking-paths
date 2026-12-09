@@ -1,0 +1,157 @@
+{
+  "content_sha256": "385ec7c1627bec8892f26ef5a896ebab889b83d9a1752018dba1a2648a83c821",
+  "passed": true,
+  "checkpoints": [
+    "Skip unavailable on unseen p03_03",
+    "PageUp returned to seen p03_02",
+    "Tab skipped seen pages and stopped on first unread p04_00",
+    "Auto-forward reached p04_01 with no advance input and stopped on request"
+  ],
+  "browser": "156.0.8078.79",
+  "actions": [
+    {
+      "control": "开始阅读",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "main_menu"
+      ],
+      "css_position": [
+        169.0,
+        522.0
+      ]
+    },
+    {
+      "control": "设置",
+      "input": "mouse",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        469.0,
+        733.5
+      ]
+    },
+    {
+      "control": "文本速度 整页",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        526.0,
+        272.0
+      ]
+    },
+    {
+      "control": "自动推进时间 较快",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        658.0,
+        328.0
+      ]
+    },
+    {
+      "control": "返回阅读",
+      "input": "mouse",
+      "line": null,
+      "screen": [
+        "preferences"
+      ],
+      "css_position": [
+        82.0,
+        692.0
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p01_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p02_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p03_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p03_01",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "下一段 ›",
+      "input": "mouse",
+      "line": "p03_02",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        1168.5,
+        733.5
+      ]
+    },
+    {
+      "control": "自动推进",
+      "input": "mouse",
+      "line": "p04_00",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        343.0,
+        733.5
+      ]
+    },
+    {
+      "control": "选定 自动推进",
+      "input": "mouse",
+      "line": "p04_01",
+      "screen": [
+        "say"
+      ],
+      "css_position": [
+        343.0,
+        733.5
+      ]
+    }
+  ]
+}

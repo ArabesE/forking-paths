@@ -1,0 +1,63 @@
+STDOUT
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+[rpytest] [exc]   - audio_sequence
+[rpytest] [exc]   - audio_sequence (132.056 s [02:12])
+[rpytest] [exc]   - folio_large_and_bookmark
+[rpytest] [exc]   - folio_large_and_bookmark (34.519 s)
+[rpytest] [exc]   - settings_and_navigation
+[rpytest] [exc]   - settings_and_navigation (11.100 s)
+[rpytest] [exc]   - interrupted_testimony
+File "/tmp/forking-paths-web-Ze2aqoV8/project/game/reading_tests.rpy", line 63, in global.interrupted_testimony
+AssertionError: assert "查看原注"
+
+Full traceback:
+  File "renpy/test/testexecution.py", line 692, in update
+    node_executor.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "renpy/test/testexecution.py", line 592, in execute
+    self.node_state = self.node.execute(self.node_state, elapsed)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/test/testast.py", line 1741, in execute
+    renpy.test.testreporter.reporter.log_assert(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "renpy/test/testreporter.py", line 887, in log_assert
+    raise RenpyTestAssertionError(f"{status.value}: {assert_node}")
+renpy.test.types.RenpyTestAssertionError: failed: <Assert (game/reading_tests.rpy:63)>
+
+While running game code:
+renpy.test.types.RenpyTestAssertionError: failed: <Assert (game/reading_tests.rpy:63)>
+File "/tmp/forking-paths-web-Ze2aqoV8/project/game/story.rpy", line 58, in script
+  "利德尔·哈特写的《欧洲战争史》第二百四十二页有段记载，说是十三个英国师（有一千四百门大炮支援）对塞尔—蒙托邦防线的进攻原定于一九一六年七月二十四日发动，后来推迟到二十九日上午。" id p03_00
+
+During testcase execution:
+  File "/tmp/forking-paths-web-Ze2aqoV8/project/game/reading_tests.rpy", line 3, in None
+    testsuite global:
+  File "/tmp/forking-paths-web-Ze2aqoV8/project/game/reading_tests.rpy", line 29, in testsuite global
+    testcase interrupted_testimony:
+  File "/tmp/forking-paths-web-Ze2aqoV8/project/game/reading_tests.rpy", line 63, in testcase interrupted_testimony
+    assert "查看原注"
+
+====================
+[rpytest] [exc]   - interrupted_testimony (11.495 s)
+[rpytest] [exc]   - interrupted_testimony (11.495 s)
+[rpytest] [exc]   - two_accounts_and_ending
+[rpytest] [exc]   - two_accounts_and_ending (30.475 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     0 passed |     0 xfailed |     1 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     7 |     4 passed |     0 xfailed |     1 failed |     0 xpassed |     2 skipped |     0 not run
+[rpytest] Test hooks :     5 |     5 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    46 |    45 passed |     0 xfailed |     1 failed |     0 xpassed | 
+
+[rpytest] Time: 232.614 s [03:52]
+[rpytest] Status: FAILED 
+
+
+STDERR

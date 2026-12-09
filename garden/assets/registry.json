@@ -363,6 +363,149 @@
       },
       "editability": "Lossless flattened master and repeatable export.",
       "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_street",
+      "kind": "background",
+      "path": "game/art/street.webp",
+      "status": "approved",
+      "sha256": "723f92ed80a6a1d012fe7eca95c5f13e6754b46a11f14a3632b1d55ca736b9c9",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "Original source plate based on room. See assets/art-lineage.json and tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "The project created each plate and all supplied image references specifically for this adaptation. No third-party artwork, photograph or lettering is present."
+      },
+      "editability": "Lossless flattened master and repeatable WebP export.",
+      "approval_basis": "Viewed the composed RenPy scene at 1280 by 720. See qa/staging-revision/revised/p05_05.jpg and direction/stage-direction.md for the source cue and adjacent states."
+    },
+    {
+      "id": "art_listen",
+      "kind": "background",
+      "path": "game/art/listen.webp",
+      "status": "approved",
+      "sha256": "bf315d014d2cca361aefe09348c6e9bee8c8e30a48255f65b7c224010604f689",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "Original source plate based on study. See assets/art-lineage.json and tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "The project created each plate and all supplied image references specifically for this adaptation. No third-party artwork, photograph or lettering is present."
+      },
+      "editability": "Lossless flattened master and repeatable WebP export.",
+      "approval_basis": "Viewed the composed RenPy scene at 1280 by 720. See qa/staging-revision/revised/p30_00.jpg and direction/stage-direction.md for the source cue and adjacent states."
+    },
+    {
+      "id": "art_smile",
+      "kind": "background",
+      "path": "game/art/smile.webp",
+      "status": "approved",
+      "sha256": "bc8a97c7ee9dcdac70408f133dae8926b414ee3a153fae7bb57b25436102b610",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "Original source plate based on study. See assets/art-lineage.json and tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "The project created each plate and all supplied image references specifically for this adaptation. No third-party artwork, photograph or lettering is present."
+      },
+      "editability": "Lossless flattened master and repeatable WebP export.",
+      "approval_basis": "Viewed the composed RenPy scene at 1280 by 720. See qa/staging-revision/revised/p36_00.jpg and direction/stage-direction.md for the source cue and adjacent states."
+    },
+    {
+      "id": "art_point",
+      "kind": "background",
+      "path": "game/art/point.webp",
+      "status": "approved",
+      "sha256": "791fb6ee1797beb0d7b47fae2e02f2cb89d804efd195b1d5088e432c73499901",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "Original source plate based on study. See assets/art-lineage.json and tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "The project created each plate and all supplied image references specifically for this adaptation. No third-party artwork, photograph or lettering is present."
+      },
+      "editability": "Lossless flattened master and repeatable WebP export.",
+      "approval_basis": "Viewed the composed RenPy scene at 1280 by 720. See qa/staging-revision/revised/p22_00.jpg and direction/stage-direction.md for the source cue and adjacent states."
+    },
+    {
+      "id": "art_casement",
+      "kind": "background",
+      "path": "game/art/casement.webp",
+      "status": "approved",
+      "sha256": "027b347d98fe0118f23327039bb71621b0d264343c59568bff49ed56c1501932",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "Original source plate based on window. See assets/art-lineage.json and tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "The project created each plate and all supplied image references specifically for this adaptation. No third-party artwork, photograph or lettering is present."
+      },
+      "editability": "Lossless flattened master and repeatable WebP export.",
+      "approval_basis": "Viewed the composed RenPy scene at 1280 by 720. See qa/staging-revision/revised/p37_00.jpg and direction/stage-direction.md for the source cue and adjacent states."
+    },
+    {
+      "id": "art_lacquer",
+      "kind": "background",
+      "path": "game/art/lacquer.webp",
+      "status": "approved",
+      "sha256": "c2932b86d4cfd0d266adc56fe178f963a630a054dd2f086f70c50619959476a1",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "Original source plate based on turn. See assets/art-lineage.json and tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "The project created each plate and all supplied image references specifically for this adaptation. No third-party artwork, photograph or lettering is present."
+      },
+      "editability": "Lossless flattened master and repeatable WebP export.",
+      "approval_basis": "Viewed the composed RenPy scene at 1280 by 720. See qa/staging-revision/revised/p39_02.jpg and direction/stage-direction.md for the source cue and adjacent states."
+    },
+    {
+      "id": "art_pavilion",
+      "kind": "background",
+      "path": "game/art/pavilion.webp",
+      "status": "approved",
+      "sha256": "dbe5a545340d913a7859d665b8b1e74afa1cb190d419ff7150988b789134519d",
+      "version": 1,
+      "provenance": {
+        "method": "ImageMagick crop",
+        "detail": "Original source plate based on gate. See assets/art-lineage.json and tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "The project created each plate and all supplied image references specifically for this adaptation. No third-party artwork, photograph or lettering is present."
+      },
+      "editability": "Lossless flattened master and repeatable WebP export.",
+      "approval_basis": "Viewed the composed RenPy scene at 1280 by 720. See qa/staging-revision/revised/p08_09.jpg and direction/stage-direction.md for the source cue and adjacent states."
+    },
+    {
+      "id": "web_icon",
+      "kind": "ui",
+      "path": "web-icon.png",
+      "status": "approved",
+      "version": 1,
+      "sha256": "2ae7b21b71cfd08eccd7b46f2d0c46e2757666b7b38e0220517ef5b323d20f6f",
+      "provenance": {
+        "method": "ImageMagick crop",
+        "detail": "Square leaf detail from the original folio image. The RenPy Web exporter produces the installed icon sizes from this PNG."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Original artwork produced for this adaptation."
+      },
+      "approval_basis": "Inspected the square leaf crop against the opening plate and the browser loading art. See qa/sites-entry/loading.png."
     }
   ]
 }

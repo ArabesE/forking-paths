@@ -1,0 +1,46 @@
+{
+  "id": "run_f54db18ee5d341b5",
+  "label": "sites-web-playtest",
+  "kind": "playtest",
+  "command": [
+    "/tmp/renpy-8.6.2-sdk/renpy.sh",
+    "/tmp/forking-paths-web-YfDOxDPn/project",
+    "test",
+    "--overwrite-screenshots"
+  ],
+  "cwd": "/tmp/forking-paths-web-YfDOxDPn/project",
+  "started_at": "2026-12-09T20:46:01+00:00",
+  "snapshot_id": "snap_7f0ce59835a8ebd04252",
+  "status": "completed",
+  "exit_code": 0,
+  "engine": {
+    "name": "renpy",
+    "sdk_root": "/tmp/renpy-8.6.2-sdk",
+    "launcher_index": 0,
+    "launcher": "/tmp/renpy-8.6.2-sdk/renpy.sh",
+    "launcher_sha256": "3a025322a42ded45090f9a0f9c1bf31de518143fc3a9e9af766febc9da99e02d",
+    "sdk_files_sha256": {
+      "renpy/__init__.py": "6aeb4c898a19bfdcc60175157a59af25dd63ae68f2ab5911c1e0e9501fe6b45e",
+      "renpy/bootstrap.py": "7dabed8a313f546b4d5b276fb263363b75b8ca049d85dad7dd1d91ec785ecdc1",
+      "renpy/main.py": "26feabba21ba030ac3a742f3381fd4abbf8a78f7c92c244a33d18bdbb40c2298"
+    },
+    "version": "8.6.2.26112614",
+    "provenance_path": "direction/engine-provenance.json",
+    "provenance_sha256": "c486cffe81509386f87661f615a779224385dac4075d146cc1ec9d5c8116672f",
+    "version_probe": {
+      "command": [
+        "/tmp/renpy-8.6.2-sdk/renpy.sh",
+        "--version"
+      ],
+      "exit_code": 0,
+      "log_path": "qa/tool-runs/run_f54db18ee5d341b5.version.log",
+      "log_sha256": "bd653c301c4468afad7ed11f7df3a87e674b9963066c059d9e7460f714365e0e"
+    }
+  },
+  "finished_at": "2026-12-09T20:49:29+00:00",
+  "log_path": "qa/tool-runs/run_f54db18ee5d341b5.log",
+  "log_sha256": "1f8c2c7f1abbc86b5e14211e5c2c69eb0f0c39f291f5eed90d8873a981cf7f01",
+  "inputs_unchanged": true,
+  "engine_evidence_error": null,
+  "engine_evidence_valid": true
+}

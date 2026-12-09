@@ -169,4 +169,3 @@ def compile_project(root, allow_draft=False):
     return {"ok": True, "generated_files": sorted(keep), "ui": "game/reading_ui.rpy",
             "warnings": checks["warnings"],
             "note": "Generated an engineering prototype. This command has not run Ren'Py, validated platform behavior or approved the work-specific UI. Extend staging or migrate when expression requires it."}
-

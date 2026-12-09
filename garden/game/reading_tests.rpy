@@ -40,10 +40,7 @@ testcase interrupted_testimony:
     assert not screen "folio_note_sheet"
     assert "查看原注"
     assert not "对读两种写法"
-    click "自动"
-    assert eval preferences.afm_enable
-    click "自动"
-    assert eval not preferences.afm_enable
+    assert eval (renpy.game.context().translate_identifier == "p02_00")
     click "存档"
     click "书签 01"
     if screen "confirm":
@@ -60,8 +57,15 @@ testcase interrupted_testimony:
     if screen "confirm":
         click "确定"
     assert screen "say"
+    assert eval (renpy.game.context().translate_identifier == "p02_00")
     assert "查看原注"
     assert not "对读两种写法"
+    # Exercise automatic pacing after the exact-position save/load assertion.
+    # A busy runner may legitimately advance the page while auto is enabled.
+    click "自动"
+    assert eval preferences.afm_enable
+    click "自动"
+    assert eval not preferences.afm_enable
 
 testcase two_accounts_and_ending:
     if "从头阅读":
@@ -69,7 +73,7 @@ testcase two_accounts_and_ending:
     else:
         click "开始阅读"
     advance until "对读两种写法" timeout 100.0
-    click "对读两种写法"
+    click "对读两种写法" until screen "folio_compare_sheet"
     assert screen "folio_compare_sheet"
     assert eval all(fragment in renpy.get_screen("folio_compare_sheet")._tts_all(False) for fragment in ("荒山", "宫殿", "英雄们就这样战斗"))
     screenshot "collation.png"
@@ -85,7 +89,14 @@ testcase two_accounts_and_ending:
         click "确定"
     assert eval renpy.can_load("1-2")
     click "返回阅读"
-    advance until screen "colophon" timeout 100.0
+    assert screen "say"
+    assert not screen "confirm"
+    assert not screen "folio_compare_sheet"
+    assert eval (renpy.game.context().translate_identifier == "p28_00")
+    # Explicitly turn the page after the menu context releases keyboard focus.
+    click "下一段"
+    assert eval (renpy.game.context().translate_identifier == "p28_01")
+    click "下一段" until screen "colophon" timeout 100.0
     screenshot "colophon.png"
     click "合卷"
     assert screen "main_menu"

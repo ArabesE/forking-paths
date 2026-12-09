@@ -1,0 +1,29 @@
+init 100 python:
+    import json as capture_json
+    def capture_advance_mode(event, what="", last_segment=False, **kwargs):
+        if event=="show" and what.startswith(garden_cut_clause):
+            with open(config.basedir + "/events.jsonl","a") as stream:
+                stream.write(capture_json.dumps(dict(auto=preferences.afm_enable, skipping=renpy.is_skipping(), last_segment=last_segment, cut=renpy.showing("plate closed_view")))+"\n")
+    config.all_character_callbacks.append(capture_advance_mode)
+
+testcase ordinary_auto_and_seen_skip:
+    $ _test.timeout = 30.0
+    $ _test.transition_timeout = .1
+    $ preferences.text_cps = 0
+    $ preferences.afm_time = 2
+    run Start("s_return")
+    pause until "艾伯特站起身"
+    click "自动"
+    pause until eval renpy.showing("plate closed_view")
+    assert eval preferences.afm_enable
+    pause until "我肯定他是立刻丧命的"
+    click "自动"
+    keysym "rollback"
+    assert "我特别小心地扣下扳机"
+    keysym "rollback"
+    assert "我已经握好手枪"
+    assert eval Skip().get_sensitive()
+    click "快进"
+    pause until eval not renpy.is_skipping()
+    assert "其余的事情微不足道"
+    assert eval not renpy.showing("plate closed_view")

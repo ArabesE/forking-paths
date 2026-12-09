@@ -1,0 +1,32 @@
+testcase final_dramatic_targets:
+    $ _test.timeout = 25.0
+    $ _test.transition_timeout = .1
+    $ preferences.text_cps = 0
+    run Start("s_study")
+    advance until "他指着一个高高的漆柜说" timeout 40.0
+    pause .4
+    $ renpy.screenshot(config.basedir + "/p22_00.png")
+    run MainMenu(confirm=False)
+    pause until screen "main_menu"
+    run Start("s_times")
+    advance until "不过我是您的朋友" timeout 40.0
+    pause .4
+    $ renpy.screenshot(config.basedir + "/p38_00.png")
+    advance until "我肯定他是立刻丧命的"
+    pause .4
+    $ renpy.screenshot(config.basedir + "/p39_03.png")
+    advance until "我很糟糕地取得了胜利"
+    assert eval folio_register == "news"
+    pause .4
+    $ renpy.screenshot(config.basedir + "/p40_01.png")
+    advance until "柏林的头头破了这个谜"
+    assert eval folio_register == ""
+    pause .4
+    $ renpy.screenshot(config.basedir + "/p40_03.png")
+    advance until "我的无限悔恨和厌倦"
+    assert eval folio_register == "last"
+    pause .4
+    $ renpy.screenshot(config.basedir + "/p40_04.png")
+    keysym "rollback"
+    assert eval folio_register == ""
+    advance until screen "colophon"

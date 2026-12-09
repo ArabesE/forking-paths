@@ -111,6 +111,54 @@
       "path": "assets/masters/inventory.png",
       "reference": "room-v1",
       "sha256": "3898565e2edc80fbd50a777840aa3e23f0b8858b370b12280d38e9c94fd00f26"
+    },
+    {
+      "id": "street",
+      "method": "ImageGen",
+      "operation": "exec-6457e689-a30c-4f40-88cb-37da8042172d",
+      "path": "assets/masters/street.png",
+      "reference": "room",
+      "sha256": "24c62bd33bf5fb0f09993430e324105d63d740de7bbf40f87d335070124d20ef"
+    },
+    {
+      "id": "listen",
+      "method": "ImageGen",
+      "operation": "exec-8cd9d8b8-8d07-4c4d-b40c-e77faf24bb3b",
+      "path": "assets/masters/listen.png",
+      "reference": "study",
+      "sha256": "541edb51d6c865ded8287a642ca04af192eaaeae0450f5665a075c617171dcbc"
+    },
+    {
+      "id": "smile",
+      "method": "ImageGen",
+      "operation": "exec-24430ad3-a85b-4226-a17a-c04fd8d7d8fc",
+      "path": "assets/masters/smile.png",
+      "reference": "study",
+      "sha256": "504595e5cfbba3cef1fdf6510fdc5a9b92dafcae3a05b7af4f66ca9e952e39be"
+    },
+    {
+      "id": "lacquer",
+      "method": "ImageGen",
+      "operation": "exec-e1469b25-0c4f-4cde-a200-d7b6baeb43e5",
+      "path": "assets/masters/lacquer.png",
+      "reference": "turn",
+      "sha256": "5a9ac59d8133b86dbdcf3768a9b5e330f69999328b18632b29176102a44a5c5a"
+    },
+    {
+      "id": "casement",
+      "method": "ImageGen",
+      "operation": "exec-d572775f-2e74-42fb-987a-f537f238fd7d",
+      "path": "assets/masters/casement.png",
+      "reference": "window",
+      "sha256": "14fbe90a3b8d043f8fd092dd7bc8e632915c482c2df02d45e2dc129c1c50ea96"
+    },
+    {
+      "id": "point",
+      "method": "ImageGen",
+      "operation": "exec-4ece0bc8-9477-4bea-a57f-234398c2f408",
+      "path": "assets/masters/point.png",
+      "reference": "study",
+      "sha256": "51dc819dc51993bc25762f0923f02f26aa261939ea2e69babd9e9a5e021cc578"
     }
   ],
   "exports": {
@@ -127,7 +175,14 @@
     "letter": "letter",
     "reading": "reading",
     "window": "window",
-    "empty": "empty"
+    "empty": "empty",
+    "street": "street",
+    "listen": "listen",
+    "smile": "smile",
+    "lacquer": "lacquer",
+    "casement": "casement",
+    "point": "point",
+    "pavilion": "gate"
   },
   "exporter": "tools/export_art.py"
 }

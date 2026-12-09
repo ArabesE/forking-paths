@@ -1,0 +1,52 @@
+{
+  "identity": "71c140ba7f2979c07f65b7388d25cc86896a7c2627a6cbf7228916ea12d78bcc",
+  "source": "Unmodified output tee to MediaRecorder, stereo Chromium Web Audio device. Excerpts cut against its context clock.",
+  "original_sample_frames": 8179200,
+  "sections": [
+    {
+      "cue": "列车至无名车站",
+      "start_s": 0,
+      "length_s": 6.46,
+      "source_audio_context_s": [
+        52.5715,
+        59.032
+      ]
+    },
+    {
+      "cue": "树叶与远处的唱片",
+      "start_s": 6.46,
+      "length_s": 10.3,
+      "source_audio_context_s": [
+        68.4222,
+        78.7222
+      ]
+    },
+    {
+      "cue": "室内转盘",
+      "start_s": 16.76,
+      "length_s": 4.43,
+      "source_audio_context_s": [
+        79.5717,
+        84.001
+      ]
+    },
+    {
+      "cue": "书房",
+      "start_s": 21.19,
+      "length_s": 7.0,
+      "source_audio_context_s": [
+        109.8826,
+        116.8826
+      ]
+    },
+    {
+      "cue": "看不见的来客",
+      "start_s": 28.19,
+      "length_s": 5.15,
+      "source_audio_context_s": [
+        160.0822,
+        165.2322
+      ]
+    }
+  ]
+}

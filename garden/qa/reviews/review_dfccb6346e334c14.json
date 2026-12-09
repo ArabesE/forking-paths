@@ -1,0 +1,38 @@
+{
+  "id": "review_dfccb6346e334c14",
+  "kind": "visual",
+  "scope": "full",
+  "result": "pass",
+  "reviewer": {
+    "type": "agent",
+    "name": "visual-staging and independent editor"
+  },
+  "snapshot_id": "snap_ba1a2b6713618368a45e",
+  "evidence_paths": [
+    "qa/staging-revision/README.md",
+    "qa/independent/sites-editor/revision-review.md",
+    "qa/independent/sites-editor/stage-comparison.jpg",
+    "qa/staging-revision/revised/p22_00.jpg",
+    "qa/staging-revision/cut/before-colon.jpg",
+    "qa/staging-revision/cut/after-colon.jpg",
+    "qa/staging-revision/alternative/comparison.jpg"
+  ],
+  "evidence_sha256": {
+    "qa/staging-revision/README.md": "420f459038ff18be7816805c9029fc6c61d83e8a4164a60902d82919884454a5",
+    "qa/independent/sites-editor/revision-review.md": "bfdab66169e61eb729db912ce6451d1644207a8ae2acfbe4143b7ab794d0c106",
+    "qa/independent/sites-editor/stage-comparison.jpg": "93ea0275b743312dafc9802bce15e41e4c1a5f7240cfc8cfa13ba3d24fff9aeb",
+    "qa/staging-revision/revised/p22_00.jpg": "b2b403a68c5c70e1d0c577a9c545721eed82074e17691e001b0c32fbccd094b3",
+    "qa/staging-revision/cut/before-colon.jpg": "0e7cd3a6ca88f6aae0b6eb24f0a192356c72c24aabe96fb399033fe1250c5fcd",
+    "qa/staging-revision/cut/after-colon.jpg": "47220f7f14756899ce996441f4a708ddecdd35a04eaf94192a8ea53bfaf1bcea",
+    "qa/staging-revision/alternative/comparison.jpg": "05cd4c49c905cd5d316b4453b59b2073502d831f56d6483f94a8191fbce17b6f"
+  },
+  "methods": [
+    "visual_inspection"
+  ],
+  "observations": [
+    "Inspected the actual room, carriage, fork, lamp, cabinet, changed listening and smiling postures, drawer and empty chair. The pointing hand and cabinet share one frame; the same lamp and window anchor the study.",
+    "In progressive mode the cabinet replaced the standing figure between the two clauses. The two actual alternative scenes were compared against the following chair."
+  ],
+  "findings": "# Revision observations\n\nThe visual agent read the supplied Chinese chapter including the notes and inspected the old native story and actual composed frames. The original complete run had retained the standing back while the witness had already reported a fall. The baseline folder contains Ren'Py captures with that version of the staging. A new capture run started from the title and traversed to the second drawer visit. Its time budget ended during the finishing shots. The last images, starting at p39_01, are from the already preserved full reading of the same original stage states. The first attempt to match the bold chess reply by a plain-text phrase also missed the target. These attempts supply composed images, not completed playthrough passes.\n\nThe corresponding revised captures are rendered by Ren'Py's GL2/llvmpipe renderer at a 1280 × 720 virtual resolution. The GTK desktop, browser layout, phone layouts, player reception and listening are outside this specific comparison. The separate whole-game and browser reviews cover their own scopes.\n\n| Compared moment | Observation in composed screens |\n| --- | --- |\n| p05_05 | The old upper half still contains the iron headboard while Yu leaves the deserted street. The revised doorjamb places the viewer on the threshold; the sharply localized cab at right reads above the panel. |\n| p08_09 / p09_00 | The first view is now across iron bars to a building where music might be coming from. The lantern enters in a wider view only when a person approaches. |\n| p30_00 / p33_00 | The first scholar retains a relaxed crossed-leg posture throughout. The second leans in to the argument. The serious watching face at the chess reply is now a listener, while the name Yu identifies the answer's speaker. |\n| p36_00 | The previous ordinary wide view left almost no visible change on the smile. The closer face creases at the eyes and exposes a glint of teeth. Its window and collar still identify the man and room. |\n| p37_00 / p37_02 | The new empty garden announces a change in Yu's attention without planting any shadow-person in the foliage. The one approaching man then occupies the same path in an identifiable opening. |\n| p39_02 | Before, the fully revealed claim that Albert fell was printed beneath a visible standing figure. The current first clause has that same back as setup. As the second clause begins it cuts to the open drawer, with the field of the floor entirely outside the shot. The stillness of the carvings is visible. |\n\nThe cut/ fixture starts at the second drawer visit. It captures instrumented native character callbacks and three real frames. At 6 characters per second the first segment is [0,11) with the back in view, and [11,34) starts with the lacquer insert. Its seven assertions passed for gradual revelation, complete-page text, saving, reopening, and rollback across both sides. The additional timing trace is separate from perceptual inspection. Actual speech remains player-controlled and the source line appears once, as a single history entry.\n\nThe playback/ fixture applies automatic reading from the cabinet through the following sentence, rolls back twice, starts ordinary seen-text skipping through the same change and checks its exit at the next unread passage. Six engine assertions passed. The event log records auto/skip state and the current plate on the relevant text segments.\n\nThe targeted ending run re-entered the study through its label, inspected the pointing gesture with the closed doors still in place, and continued from the adjoining discussion into the last request, second turn, editor's report and ending. revised/targeted-run.log records four state assertions. The screenshots show the return from the real figure in the window to the waiting scholar when Yu asks for the letter. The two reports have free-set type on a lightly ruled leaf; the interpretation in p40_03 uses the voice of the deposition again. The last line occupies its own dark field. Going back from that line restored the previous public/private transition. The whole-work checks retained elsewhere in QA establish continuity from the normal title entry separately.\n\n## Alternative treatment of the same irreversible event\n\nIn a second copy of the native game, the identical colon cue showed a solid #0c1213 field. The timing, testimony, advance behavior, preceding back view and following chair were identical. Only the displayable assigned to `image plate closed_view` changed. The two columns in alternative/comparison.jpg show the black cut and the production drawer detail respectively; the second row shows the following assertion. Both treatments remove the standing man at the appropriate moment.\n\nOn the left, the empty field abruptly leaves a page of solitary text. The next cut to the chair feels like a return from a gap in testimony. This would suit an actual lapse or an inability to remember. Here Yu is grimly precise about the act, and it is in the next paragraph that the rest becomes a dream. On the right, the physical drawer has continued to stand open. The room remains present even as the man drops out of Yu's field; the following chair moves attention from the errand Albert was performing back to the person the witness had been listening to. Keep that second treatment. Save the wholly dark field for the irreducibly private final sentence. The native comparison was rendered without a sound output device, and the observations here concern visual timing and reading.",
+  "created_at": "2026-12-09T20:36:32+00:00"
+}

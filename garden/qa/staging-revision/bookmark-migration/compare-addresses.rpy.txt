@@ -1,0 +1,20 @@
+init python:
+    def inspect_slot_anchors():
+        import os, json
+        import renpy.script as rscript
+        from renpy.compat.pickle import loads
+        def nodes(folder):
+            path = os.path.join(config.basedir,folder,"story.rpyc")
+            with open(path,"rb") as fh:
+                _, statements = loads(renpy.game.script.read_rpyc_data(fh,1))
+            return {node.identifier:node.name for node in rscript.collapse_stmts(statements)
+                    if isinstance(node,renpy.ast.Say) and getattr(node,"identifier",None)}
+        previous=nodes("old-game")
+        current=nodes("game")
+        assert set(current)==set(previous) and len(previous)==136
+        pairs={key:{"v2":value,"v3":current[key],"stable":value==current[key]} for key,value in sorted(previous.items())}
+        with open(os.path.join(config.basedir,"anchors.json"),"w",encoding="utf-8") as out:
+            json.dump(pairs,out,indent=2)
+testcase check_slot_anchors:
+    $ inspect_slot_anchors()
+    assert eval all(row["stable"] for row in __import__("json").load(open(config.basedir + "/anchors.json")).values())

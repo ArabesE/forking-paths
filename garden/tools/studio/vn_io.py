@@ -298,4 +298,3 @@ def take_snapshot(root):
     if not path.exists():
         write_json(path, value)
     return value
-

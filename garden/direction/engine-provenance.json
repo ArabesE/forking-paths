@@ -5,5 +5,9 @@
   "sha256": "7a687929dc1db3672c92f2f2d950629ea0651dd72677d2e2fd1b59bfdbec7406",
   "checksum_url": "https://www.renpy.org/dl/8.6.2/checksums.txt",
   "tested_engine_binary": "lib/py3-linux-x86_64/renpy",
-  "platform": "Debian GNU/Linux 13 x86_64"
+  "platform": "Debian GNU/Linux 13 x86_64",
+  "web_support": {
+    "source": "https://www.renpy.org/dl/8.6.2/renpy-8.6.2-web.zip",
+    "sha256": "b626dcc2aea42a0056c515bab73ea02a8aa020682310a3508baa23fe6e5da322"
+  }
 }

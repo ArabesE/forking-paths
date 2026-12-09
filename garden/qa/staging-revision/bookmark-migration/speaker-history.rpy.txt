@@ -1,0 +1,12 @@
+testcase migrated_dialogue_credit:
+    $ _test.timeout = 20.0
+    $ _test.transition_timeout = .1
+    run Start("s_gate")
+    advance until "看来彭熙情意眷眷"
+    assert eval renpy.get_screen("say").scope["who"] == "提灯人"
+    advance until "“花园？”"
+    assert eval renpy.get_screen("say").scope["who"] == "余准"
+    advance
+    assert eval renpy.get_screen("say").scope["who"] == "提灯人"
+    assert eval _history_list[-2].who == "余准" or _history_list[-1].who == "余准"
+    $ renpy.screenshot(config.basedir+"/roles.png")

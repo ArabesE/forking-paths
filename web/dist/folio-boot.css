@@ -1,0 +1,25 @@
+body.folio-loading #presplash, body.folio-error #presplash { object-fit: cover; object-position: 73% center; }
+html, body { margin: 0; background: #101b1c; }
+#folio-entry[hidden], #folio-entry [hidden] { display: none; }
+#folio-entry { position: fixed; inset: 0; z-index: 5; display: flex; align-items: flex-end;
+  color: #efe4cf; background: linear-gradient(0deg, #0c191cf0, #101b1c80 58%, #101b1c20);
+  font-family: "Songti SC", "STSong", "Noto Serif CJK SC", serif; }
+.folio-entry-copy { max-width: 32em; margin: 0 8vw max(9vh, env(safe-area-inset-bottom)); }
+.folio-entry-copy h1 { margin: 0 0 0.65em; font-weight: 500; letter-spacing: .08em;
+  font-size: clamp(1.8rem, 4.1vw, 3.35rem); }
+.folio-entry-copy p { margin: .5em 0; color: #e0d6c2; line-height: 1.65; font-size: 1rem; }
+#folio-entry-progress { width: min(62vw, 18rem); height: .32rem; accent-color: #c8a674; }
+#folio-entry-retry, #ContextButton, #ContextMenu a { font: inherit; color: #f1e6d1; }
+#folio-entry-retry { border: 1px solid #b9a583; background: #172725; padding: .65em 1.2em; margin-top: .8em; }
+.folio-loading #statusDiv, .folio-loading #ContextContainer, .folio-error #statusDiv,
+.folio-error #ContextContainer { display: none; }
+#ContextContainer { left: env(safe-area-inset-left, 0); top: env(safe-area-inset-top, 0);
+  font-family: system-ui, sans-serif; }
+#ContextButton { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 0 0 .25em 0;
+  font-size: 1.55rem; line-height: 1; color: #e5dccb; background: #142020d9; }
+#ContextButton:focus-visible, #ContextMenu a:focus-visible, #folio-entry-retry:focus-visible {
+  outline: 2px solid #ffe3a4; outline-offset: -3px; }
+#ContextContainer.shown { background: #172725f5; }
+#ContextMenu a { width: min(14em, 80vw); background: #1b2c2b; border: 1px solid #87765d; }
+#ContextMenu a:hover { background: #304340; }
+#statusDiv { min-width: 0; width: min(38em, 90vw); box-sizing: border-box; }

@@ -1,0 +1,10 @@
+testcase bookmark_reveal:
+    $ _test.timeout = 30
+    $ preferences.text_cps = 8
+    run Start("s_times")
+    pause until screen "say"
+    assert eval save_name == "书房"
+    assert eval renpy.get_translation_identifier() == "p34_00"
+    pause until eval save_name != "书房"
+    assert eval 0 < len(save_name) <= 10
+    assert eval "{" not in save_name
