@@ -1,0 +1,7 @@
+# Regular desktop entry and reading pace
+
+The engine reviewer used a newly extracted copy of the Linux x86_64 tarball identified by the digest in package-sha256.txt. The executable was started normally, with no argument, on Debian 13 x86_64 using X.Org Xvfb 21.1.16. SDL opened an actual X11 window. The virtual display was 1600 × 1000, the client area 1280 × 720, and rendering used Mesa llvmpipe. XTest supplied ordinary mouse and keyboard events. Sound went to the SDL dummy driver for this test. The frame images are unedited client-window captures; no physical monitor or listener was used here.
+
+The first-run menu showed “开始阅读” and no continuation. Clicking it opened the title leaf. Clicking “自动” on the reading strip started advancement with hands off. After approximately 3 seconds the dedication had appeared with its note button. After approximately 6 seconds the history citation had replaced it and the note button was gone. Both changes occurred without an intervening advance click or keystroke. Frames first-page.png, auto-after-3s.png and auto-after-6s.png preserve these states.
+
+The reviewer disabled automatic mode, pressed Escape, requested the title page and inspected the Chinese warning that unsaved progress would be lost. Confirming returned to the title. Choosing “退出” showed a separate Chinese quit confirmation; confirming it closed the packaged process. The regular launcher exited successfully.

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "earlier_refrain",
+    "severity": "major",
+    "status": "verified",
+    "basis": "A comparison could be opened before Yu had recalled the common final line.",
+    "fix": "Unlock at p28_00 after p27_05.",
+    "recheck": "The slice reached the disclosure in order; the actual script sets folio_compare only after the shared sentence. See qa/slice and qa/script-editorial-review.md."
+  },
+  {
+    "id": "paper_exit_contrast",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The navigation style used pale letters on the pale sheet.",
+    "fix": "Use a dark return button for both overlays and size the sheet text for large reading mode.",
+    "recheck": "Inspected qa/editor-frames/large-editor-note.png and large-manuscript-layout.png; the light lettering is bounded by a dark button inside the sheet."
+  },
+  {
+    "id": "enlarged_collision",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The longest reading unit at enlarged size crowded the reading controls.",
+    "fix": "Raise the enlarged reading panel to make space for a fourth row.",
+    "recheck": "Swept the actual rendered text widget on all 136 live interactions in both modes. Lowest edge was y=656 or y=657, above the control divider at y=665. Confirmed by inspecting the affected large and standard frames and a 960x540 window. See qa/layout/full and qa/access-frames."
+  },
+  {
+    "id": "bed_and_fork",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The reading panel covers the iron bed frame and the foreground fork in the initial room and path compositions.",
+    "fix": "Reframe room and path to preserve the attended detail in the visible field.",
+    "recheck": "The final room composition includes both bed posts and the window above the large panel. The fork is withheld until p08_07, then visible in both sizes. See qa/independent/final-room-and-study.jpg and revised-large.jpg."
+  },
+  {
+    "id": "bookmark_page",
+    "severity": "major",
+    "status": "verified",
+    "basis": "A local slot grid variable failed to preserve the selected bookmark page.",
+    "fix": "Move page ownership to the top-level save/load screen.",
+    "recheck": "Saved the longest passage to page two, slot three, advanced, restored that same slot and returned to the passage. See qa/controls/bookmark-history.log."
+  },
+  {
+    "id": "advance_footer",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The footer button queued a dismiss event that missed the active interaction under direct pointer input.",
+    "fix": "Use the native interaction return.",
+    "recheck": "The focused reader regression advanced from the first title using the footer; see qa/controls/inspected.md."
+  },
+  {
+    "id": "audio_mixer",
+    "severity": "minor",
+    "status": "verified",
+    "basis": "All five loops use one channel, but an effects slider suggested separate control of the room and train.",
+    "fix": "Offer a shared music/ambience slider and a master volume slider.",
+    "recheck": "The real engine exercised mute and restore inside the study, rolled back the record and loaded the room save; see qa/audio/staging-runtime.log."
+  },
+  {
+    "id": "blank_letter",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The original version retained a blank pink rectangle even while Yu read the inscription.",
+    "fix": "Lay out the exact bequest on the plane of the paper only when Yu reads it; repeat it at Albert\u2019s later citation.",
+    "recheck": "The ordinary and enlarged scripted runtime checks inspected its appearance at both specific beats. See qa/independent/retest.log and qa/editor-frames/large-letter.png."
+  },
+  {
+    "id": "unseen_comparison_history",
+    "severity": "minor",
+    "status": "verified",
+    "basis": "An earlier design permitted access to marginalia only when the anchor page was current.",
+    "fix": "Expose visited notes and the comparison in history using metadata saved with the reader\u2019s history.",
+    "recheck": "The page-two bookmark recovery revisited the editor note and still concealed the unreached paired manuscript. See qa/controls/bookmark-history.log."
+  },
+  {
+    "id": "cabinet_gesture",
+    "severity": "major",
+    "status": "verified",
+    "basis": "The study view showed both arms resting while Albert explicitly pointed at the cabinet.",
+    "fix": "Cut to the closed cabinet on p22_00, hold on the mistaken ivory reading and return to his face on p24_00.",
+    "recheck": "Two-size targeted engine replay passed eight location assertions. The two crops and reaction were inspected by the independent reviewer. See qa/independent/pointing-sequence.jpg and cabinet.log."
+  }
+]

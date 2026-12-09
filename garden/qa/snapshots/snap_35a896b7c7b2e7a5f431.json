@@ -1,0 +1,20 @@
+{
+  "id": "snap_35a896b7c7b2e7a5f431",
+  "sha256": "35a896b7c7b2e7a5f4319aebd3bbac970f4e0016a11359647fc0b7729f48e968",
+  "created_at": "2026-12-09T10:20:15+00:00",
+  "files": {
+    "project.json": "40d55d85b243a1573466b679297e24540243dd49b2fa4d25a25b7d63f1c3f2ee",
+    "source/coverage.json": "6be9e6f9c75e96932488101abd20e5d4bb453bd2dff928043c2d58c53f3b723d",
+    "source/import.json": "1f2259f93eb8f123a51f701b5437a45c9e020e2440624b16acbec0ffe904b1cb",
+    "source/original/story.txt": "3caaa2e26d6afe47ed89ba79a11197d7b0ce95f0886679111aa260fff6ef1401",
+    "source/reading-log.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "source/units.jsonl": "f8728c73a87113b7f64c0dccfafb774b435e57bff33591e6eb46d777bbe488aa",
+    "script/scenes.json": "eced735794acfe75f7dfef624bee73109e71c5a9cd22d412a7c9ca73be0790b6",
+    "assets/registry.json": "3ff5f36c9d4b232659ddd88f4d22f3f01d313884e5a22190bda7a07a235333fa",
+    "game/fonts/LICENSE-Noto.txt": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b",
+    "game/fonts/NotoSansSC.otf": "678ab0cd2b159e29829ccf5264ce47b3d219c990a41ddea38a97cdc951fbe7ee",
+    "game/fonts/NotoSerifSC.otf": "04b8a9b00fcc73d1c9e50ac676759a1daeb3b154459b9c95696c0d626494160a",
+    "game/tl/schinese/common.rpy": "50afb10963db43a65d5893487cb8047eaf791a31341bd17324f4cf26e91c64a5",
+    "state/dependencies.json": "432a840a570e233d4c528accce60f5c609cd1c2fb99744037c002ef251b7bf7f"
+  }
+}

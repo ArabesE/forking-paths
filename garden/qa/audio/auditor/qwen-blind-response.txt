@@ -1,0 +1,2 @@
+
+1.0-7.0 seconds: A piano melody with a descending pattern. 7.0-17.0 seconds: A slow, steady rhythm of a ticking clock. 17.0-27.0 seconds: A slow, rhythmic pattern of a heartbeat. 27.0-27.0 seconds: A brief pause. 27.0-27.0 seconds: A brief pause. 27.0

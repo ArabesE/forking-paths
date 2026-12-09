@@ -1,0 +1,12 @@
+init 100 python:
+    def folio_review_observe(event, what=None, **kwargs):
+        if event == "show_done" and what is not None:
+            import json, os, time
+            base = os.environ["FOLIO_REVIEW_EVENTS"]
+            row = {"what": what, "scene": folio_section, "note": folio_note, "compare": folio_compare,
+                   "music": renpy.music.get_playing("music"), "time": time.monotonic(),
+                   "line": renpy.get_filename_line()[1]}
+            with open(base + ".writing", "w", encoding="utf8") as fp:
+                json.dump(row, fp, ensure_ascii=False)
+            os.replace(base + ".writing", base)
+    config.all_character_callbacks.append(folio_review_observe)

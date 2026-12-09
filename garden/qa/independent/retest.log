@@ -1,0 +1,30 @@
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+[rpytest] [exc]   - verify_standard_s_room
+[rpytest] [exc]   - verify_standard_s_room (14.002 s)
+[rpytest] [exc]   - verify_standard_s_lane
+[rpytest] [exc]   - verify_standard_s_lane (10.200 s)
+[rpytest] [exc]   - verify_standard_s_letter
+[rpytest] [exc]   - verify_standard_s_letter (16.471 s)
+[rpytest] [exc]   - verify_large_s_room
+[rpytest] [exc]   - verify_large_s_room (12.306 s)
+[rpytest] [exc]   - verify_large_s_lane
+[rpytest] [exc]   - verify_large_s_lane (12.041 s)
+[rpytest] [exc]   - verify_large_s_letter
+[rpytest] [exc]   - verify_large_s_letter (17.579 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     6 |     6 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test hooks :     0 |     0 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    16 |    16 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 90.121 s [01:30]
+[rpytest] Status: PASSED 
+

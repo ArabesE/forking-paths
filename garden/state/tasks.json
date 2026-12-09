@@ -1,0 +1,86 @@
+{
+  "tasks": [
+    {
+      "id": "text",
+      "owner": "editor",
+      "status": "done",
+      "outputs": [
+        "game/story.rpy",
+        "source/editorial-review.json"
+      ],
+      "evidence": "tools/check_transcript.py and qa/script-editorial-review.md verify all source units, emphasis and reader-sheet behavior."
+    },
+    {
+      "id": "design",
+      "owner": "director",
+      "status": "done",
+      "outputs": [
+        "direction/creative-direction.md",
+        "direction/experience-design.md"
+      ],
+      "evidence": "Executed sequential and paired RenPy layouts; reviewed plates and integrated comparison in qa/slice/."
+    },
+    {
+      "id": "art",
+      "owner": "visual",
+      "status": "done",
+      "outputs": [
+        "assets/registry.json",
+        "assets/art-lineage.json",
+        "tools/export_art.py"
+      ],
+      "evidence": "Source masters, exports, physical continuity and all revised composition states were inspected. The final room retest covers both font sizes."
+    },
+    {
+      "id": "audio",
+      "owner": "audio",
+      "status": "blocked",
+      "outputs": [
+        "tools/build_audio.py",
+        "qa/audio/release-playback.flac",
+        "qa/audio/review.md"
+      ],
+      "evidence": "All five loops exist and transport was tested in the final Linux package. Two independent local audio models failed a blind calibration containing seven seconds of digital silence. A capable listener must assess the actual transitions, loop seams, fatigue and ending in context. See qa/audio/auditor and state/continuation.md."
+    },
+    {
+      "id": "controls",
+      "owner": "interface",
+      "status": "done",
+      "outputs": [
+        "game/folio.rpy"
+      ],
+      "evidence": "Both live font sizes, final opening and interrupted reader flows were exercised. See qa/controls and qa/layout/full."
+    },
+    {
+      "id": "engine",
+      "owner": "engine",
+      "status": "done",
+      "outputs": [
+        "direction/engine-provenance.json"
+      ],
+      "evidence": "Official release checksum, SDK identity, GL renderer and the actual slice execution are documented in direction/engine-provenance.json and qa/slice/."
+    },
+    {
+      "id": "review",
+      "owner": "research",
+      "status": "done",
+      "outputs": [
+        "qa/independent/continuous-review.md",
+        "qa/independent/runtime-observations.jsonl",
+        "qa/defects.json"
+      ],
+      "evidence": "Full independent editorial / visual playthrough and final visual retests are complete. Audio listening is tracked separately by audio task."
+    },
+    {
+      "id": "package",
+      "owner": "engine",
+      "status": "done",
+      "outputs": [
+        "release/ForkingPaths-1.0-linux-x86_64.tar.bz2",
+        "release/README.md",
+        "qa/package/package-test.json"
+      ],
+      "evidence": "Final Linux tarball launched normally. Three isolated packaged processes used a new profile, exercised the full suite and reopened two saves. Package manifest compares all runtime source and media bytes. Verification in qa/package and qa/package-desktop."
+    }
+  ]
+}

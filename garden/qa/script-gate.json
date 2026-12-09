@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Native mode: Python checks do not prove native control flow, text coverage or runtime behavior. Inspect and run the actual engine."
+  ],
+  "metrics": {
+    "source_units": 42,
+    "read_units": 42,
+    "reviewed_coverage_units": 42,
+    "scenes": 10,
+    "reachable_scenes": 10,
+    "assets": 21,
+    "approved_assets": 16,
+    "tasks": 8,
+    "state_exploration": "not_run"
+  },
+  "stage": "script",
+  "invalid_reviews": [
+    {
+      "file": "review_0df6da44d8ce4804.json",
+      "reason": "evidence changed or was never hashed: direction/creative-direction.md"
+    },
+    {
+      "file": "review_c510d16116404fa5.json",
+      "reason": "evidence changed or was never hashed: qa/script-editorial-review.md"
+    },
+    {
+      "file": "review_eb6f924e98a74de6.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    }
+  ],
+  "human_playtest_verified": false
+}

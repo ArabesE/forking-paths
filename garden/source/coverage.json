@@ -1,0 +1,380 @@
+[
+  {
+    "unit_id": "u000001",
+    "status": "retained",
+    "scene_ids": [
+      "s_leaf"
+    ],
+    "rationale": "Name the work on its own first leaf.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000002",
+    "status": "retained",
+    "scene_ids": [
+      "s_leaf"
+    ],
+    "rationale": "Keep the dedication with its attached biographical reference.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000003",
+    "status": "retained",
+    "scene_ids": [
+      "s_leaf"
+    ],
+    "rationale": "Give the missing pages their own advance after reported military history.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000004",
+    "status": "retained",
+    "scene_ids": [
+      "s_room"
+    ],
+    "rationale": "Preserve the broken opening, inventory, self-corrections, imagined aircraft and clue without revealing the name.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000005",
+    "status": "retained",
+    "scene_ids": [
+      "s_rail"
+    ],
+    "rationale": "Keep racial humiliation, the Englishman compared to Goethe, passengers and the late pursuer in the same sequence.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000006",
+    "status": "retained",
+    "scene_ids": [
+      "s_rail"
+    ],
+    "rationale": "The victory grows in hindsight; retain the emphatic maxim before the unnamed stop.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000007",
+    "status": "retained",
+    "scene_ids": [
+      "s_lane"
+    ],
+    "rationale": "The children supply both the name and the apparently practical rule of the left turn.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000008",
+    "status": "retained",
+    "scene_ids": [
+      "s_lane"
+    ],
+    "rationale": "From fear and ancestry through abstract infinity to actual music, retain the whole continuous walk in order.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000009",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "Lantern and Chinese speech arrive before a clear view of the face.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000010",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "Keep the consul's name and the host’s wrong assumption about the errand.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000011",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "The visitor recognizes a name without understanding the invitation.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000012",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "Let the one-word question interrupt recognition.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000013",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "Let the title enter the exchange as an answer.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000014",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "Preserve the narrator's bewildered qualification of his certainty.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000015",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "Retain the recovered rare character in his kinship claim.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000016",
+    "status": "retained",
+    "scene_ids": [
+      "s_gate"
+    ],
+    "rationale": "Keep the repeated invitation as the first signal of hospitality.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000017",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "Carry the manuscripts, gramophone, phoenix and ceramic memory into the study.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000018",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "The host’s grey features and Tianjin past belong to the visitor’s retrospective description.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000019",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "Keep the relative positions and the short postponement of an irreversible act.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000020",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "Preserve the list of accomplishments and the disputed publication history.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000021",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "The testimony registers the family's resistance to the monk and the revived protagonist.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000022",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "Keep the host's gesture toward a physical cabinet.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000023",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "Give Yu room to misidentify an ivory miniature.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000024",
+    "status": "retained",
+    "scene_ids": [
+      "s_study"
+    ],
+    "rationale": "Let separate emphatic sentences about writing and building converge.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000025",
+    "status": "retained",
+    "scene_ids": [
+      "s_letter"
+    ],
+    "rationale": "First turn to the cabinet, fading red paper and the qualified bequest remain together.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000026",
+    "status": "retained",
+    "scene_ids": [
+      "s_letter"
+    ],
+    "rationale": "Preserve the discarded hypotheses, repeated quotation, Fang's examples and the apology for pronunciation.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000027",
+    "status": "retained",
+    "scene_ids": [
+      "s_versions"
+    ],
+    "rationale": "Read both versions once in source order and retain Yu's wonder and common refrain before comparison.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000028",
+    "status": "retained",
+    "scene_ids": [
+      "s_versions"
+    ],
+    "rationale": "Keep the inward sensation distinct from marching armies.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000029",
+    "status": "retained",
+    "scene_ids": [
+      "s_versions"
+    ],
+    "rationale": "The absent term and the low status of fiction remain steps in the host’s question.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000030",
+    "status": "retained",
+    "scene_ids": [
+      "s_versions"
+    ],
+    "rationale": "Keep the unsuccessful explanations as narrated by Yu.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000031",
+    "status": "retained",
+    "scene_ids": [
+      "s_versions"
+    ],
+    "rationale": "Leave the chess riddle its own advance.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000032",
+    "status": "retained",
+    "scene_ids": [
+      "s_versions"
+    ],
+    "rationale": "Preserve the delay before Yu replies.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000033",
+    "status": "retained",
+    "scene_ids": [
+      "s_versions"
+    ],
+    "rationale": "Keep 棋 emphatic inside the two-character answer.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000034",
+    "status": "retained",
+    "scene_ids": [
+      "s_times"
+    ],
+    "rationale": "Preserve Albert's textual doubt and the hypothetical forms of existence in his own order.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000035",
+    "status": "retained",
+    "scene_ids": [
+      "s_times"
+    ],
+    "rationale": "Keep the shift to intimate address and Yu's universal gratitude.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000036",
+    "status": "retained",
+    "scene_ids": [
+      "s_times"
+    ],
+    "rationale": "Albert’s smiling qualification changes the meaning of friendship.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000037",
+    "status": "retained",
+    "scene_ids": [
+      "s_times"
+    ],
+    "rationale": "Dismiss the invisible crowd before singling out the real approaching man.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000038",
+    "status": "retained",
+    "scene_ids": [
+      "s_times"
+    ],
+    "rationale": "Keep the false assurance of friendship in the same breath as the request.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000039",
+    "status": "retained",
+    "scene_ids": [
+      "s_return"
+    ],
+    "rationale": "Return to the same drawer and preserve the compressed account of the death.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000040",
+    "status": "retained",
+    "scene_ids": [
+      "s_return"
+    ],
+    "rationale": "Let the clipping solve the name and the final private sentence stand alone.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000041",
+    "status": "moved",
+    "scene_ids": [
+      "s_leaf"
+    ],
+    "rationale": "Move the full bibliographical note into a sheet available at the dedication.",
+    "reviewed": true
+  },
+  {
+    "unit_id": "u000042",
+    "status": "moved",
+    "scene_ids": [
+      "s_room"
+    ],
+    "rationale": "Open the full original editor’s contrary account at the sentence it disputes.",
+    "reviewed": true
+  }
+]

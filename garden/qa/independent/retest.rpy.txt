@@ -1,0 +1,276 @@
+
+testcase verify_standard_s_room:
+    $ persistent.folio_large = False
+    run Start("s_room")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '我上楼进了自己的房间，可笑地锁上门，仰面躺在小铁床上。窗外还是惯常的房顶和下午六点钟被云遮掩的太阳。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p04_04.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '那只美国挂表，镍制表链和那枚四角形的硬币，拴着鲁纳伯格住所钥匙的链子，现在已经没有用处但是能构成证据，'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p04_12.png")
+    advance
+    run MainMenu(confirm=False)
+
+testcase verify_standard_s_lane:
+    $ persistent.folio_large = False
+    run Start("s_lane")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '我给了他们一枚钱币（我身上最后的一枚），下了几级石阶，走上那条僻静的路。路缓缓下坡。是一条泥土路，两旁都是树，枝桠在上空相接，低而圆的月亮仿佛在陪伴我走。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p07_02.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '道路继续下倾，在模糊的草地里岔开两支。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p08_07.png")
+    advance
+    run MainMenu(confirm=False)
+
+testcase verify_standard_s_letter:
+    $ persistent.folio_large = False
+    run Start("s_letter")
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '艾伯特站起来。他打开那个已经泛黑的金色柜子，背朝着我有几秒钟之久。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p25_00.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '他转身时手里拿着一张有方格的薄纸，原先的大红已经褪成粉红色。彭㝡一手好字名不虚传。我热切然而不甚了了地看着我一个先辈用蝇头小楷写的字：'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p25_01.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '{b}我将小径分岔的花园留诸若干后世（并非所有后世）{/b}。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p25_02.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '很自然，我注意到这句话：{b}我将小径分岔的花园留诸若干后世（并非所有后世）{/b}。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/standard-p26_04.png")
+    advance
+    run MainMenu(confirm=False)
+
+testcase verify_large_s_room:
+    $ persistent.folio_large = True
+    run Start("s_room")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '我上楼进了自己的房间，可笑地锁上门，仰面躺在小铁床上。窗外还是惯常的房顶和下午六点钟被云遮掩的太阳。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p04_04.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '那只美国挂表，镍制表链和那枚四角形的硬币，拴着鲁纳伯格住所钥匙的链子，现在已经没有用处但是能构成证据，'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p04_12.png")
+    advance
+    run MainMenu(confirm=False)
+
+testcase verify_large_s_lane:
+    $ persistent.folio_large = True
+    run Start("s_lane")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '我给了他们一枚钱币（我身上最后的一枚），下了几级石阶，走上那条僻静的路。路缓缓下坡。是一条泥土路，两旁都是树，枝桠在上空相接，低而圆的月亮仿佛在陪伴我走。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p07_02.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '道路继续下倾，在模糊的草地里岔开两支。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p08_07.png")
+    advance
+    run MainMenu(confirm=False)
+
+testcase verify_large_s_letter:
+    $ persistent.folio_large = True
+    run Start("s_letter")
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '艾伯特站起来。他打开那个已经泛黑的金色柜子，背朝着我有几秒钟之久。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p25_00.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '他转身时手里拿着一张有方格的薄纸，原先的大红已经褪成粉红色。彭㝡一手好字名不虚传。我热切然而不甚了了地看着我一个先辈用蝇头小楷写的字：'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p25_01.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '{b}我将小径分岔的花园留诸若干后世（并非所有后世）{/b}。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p25_02.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '很自然，我注意到这句话：{b}我将小径分岔的花园留诸若干后世（并非所有后世）{/b}。'
+    pause 0.45
+    $ renpy.screenshot(config.basedir + "/large-p26_04.png")
+    advance
+    run MainMenu(confirm=False)
+
+testcase standard_s_rail_arrival:
+    $ persistent.folio_large = False
+    run Start("s_rail")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '此外，我要逃出上尉的掌心。他随时都可能敲我的门，叫我的名字。我悄悄地穿好衣服，对着镜子里的我说了再见，下了楼，打量一下静寂的街道，出去了。'
+    pause 0.3
+    $ renpy.screenshot(config.basedir + "/standard-p05_04.png")
+    run MainMenu(confirm=False)
+
+testcase standard_s_study_arrival:
+    $ persistent.folio_large = False
+    run Start("s_study")
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '潮湿的小径弯弯曲曲，同我儿时的记忆一样。我们来到一间藏着东方和西方书籍的书房。我认出几卷用黄绢装订的手抄本，那是从未付印的明朝第三个皇帝下诏编纂的《永乐大典》的佚卷。'
+    pause 0.3
+    $ renpy.screenshot(config.basedir + "/standard-p17_00.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '斯蒂芬·艾伯特微笑着打量着我。我刚才说过，他身材很高，轮廓分明，灰眼睛，灰胡子。'
+    pause 0.3
+    $ renpy.screenshot(config.basedir + "/standard-p18_00.png")
+    run MainMenu(confirm=False)
+
+testcase large_s_rail_arrival:
+    $ persistent.folio_large = True
+    run Start("s_rail")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '此外，我要逃出上尉的掌心。他随时都可能敲我的门，叫我的名字。我悄悄地穿好衣服，对着镜子里的我说了再见，下了楼，打量一下静寂的街道，出去了。'
+    pause 0.3
+    $ renpy.screenshot(config.basedir + "/large-p05_04.png")
+    run MainMenu(confirm=False)
+
+testcase large_s_study_arrival:
+    $ persistent.folio_large = True
+    run Start("s_study")
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '潮湿的小径弯弯曲曲，同我儿时的记忆一样。我们来到一间藏着东方和西方书籍的书房。我认出几卷用黄绢装订的手抄本，那是从未付印的明朝第三个皇帝下诏编纂的《永乐大典》的佚卷。'
+    pause 0.3
+    $ renpy.screenshot(config.basedir + "/large-p17_00.png")
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '斯蒂芬·艾伯特微笑着打量着我。我刚才说过，他身材很高，轮廓分明，灰眼睛，灰胡子。'
+    pause 0.3
+    $ renpy.screenshot(config.basedir + "/large-p18_00.png")
+    run MainMenu(confirm=False)

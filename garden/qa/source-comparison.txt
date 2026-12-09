@@ -1,0 +1,2 @@
+42 nonempty blocks exactly agree after removal of block separators.
+17 inline glyphs. 12 bold spans. 2 superscript note references.

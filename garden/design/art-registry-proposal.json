@@ -1,0 +1,242 @@
+{
+  "assets": [
+    {
+      "id": "art_folio",
+      "kind": "background",
+      "path": "game/art/folio.webp",
+      "status": "draft",
+      "sha256": "50587ea6126263bcc1feef92163e50f7b2b588346dd15df5034af3bbb84e6efa",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/folio.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_room",
+      "kind": "background",
+      "path": "game/art/room.webp",
+      "status": "draft",
+      "sha256": "690f2d98723fde45318e9d0cb06855269720433f48ce178d28f6a98afafdfe89",
+      "version": 2,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/room.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_inventory",
+      "kind": "background",
+      "path": "game/art/inventory.webp",
+      "status": "draft",
+      "sha256": "63d41db800de33347a5c6d2e8ef345721de4e51805f1171adc908c76c1be9bba",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/inventory.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_rail",
+      "kind": "background",
+      "path": "game/art/rail.webp",
+      "status": "draft",
+      "sha256": "28e7e3aca9a5fe5fe73e57baf701dc31fde0bc4e2d9fefe34c86bdd21578b78c",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/rail.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_approach",
+      "kind": "background",
+      "path": "game/art/approach.webp",
+      "status": "draft",
+      "sha256": "ec621cd575e6f688699e9e08e7053ff0c345ad19e9bede72fbd137821a8d18ca",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/path-v1.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_path",
+      "kind": "background",
+      "path": "game/art/path.webp",
+      "status": "draft",
+      "sha256": "437c4e532eb98791664e811326b22143d784731f21e99b99d4c84dbe0a65ef5d",
+      "version": 2,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/path.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_gate",
+      "kind": "background",
+      "path": "game/art/gate.webp",
+      "status": "draft",
+      "sha256": "66fce03192f8e788a91ef436d13158c14b1fd76bff0f5a6950e4e33605e44b94",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/gate.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_shelves",
+      "kind": "background",
+      "path": "game/art/shelves.webp",
+      "status": "draft",
+      "sha256": "dce32f92298e90cd0afcc38f03ecfcf5d4ddd67e6c7ed32326ee2a0576d5062c",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/study.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_study",
+      "kind": "background",
+      "path": "game/art/study.webp",
+      "status": "draft",
+      "sha256": "d2ff69c047676ca691ffe989a792323aa6781ec5765e45558057c345a81c3382",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/study.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_turn",
+      "kind": "background",
+      "path": "game/art/turn.webp",
+      "status": "draft",
+      "sha256": "9b355a774c69402a217685216f79dc522885bdde3e3ef225487d8ef25cf18add",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/turn.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_letter",
+      "kind": "background",
+      "path": "game/art/letter.webp",
+      "status": "draft",
+      "sha256": "1b1764a3f948c38828609c8f0fde98ce2551eccdf039cdb0dcd2791b1c364d96",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/letter.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_reading",
+      "kind": "background",
+      "path": "game/art/reading.webp",
+      "status": "draft",
+      "sha256": "37814ec2347dca87f9c46ef24e6756ce9606cd14524f49fd5675c0004730d1e0",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/reading.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_window",
+      "kind": "background",
+      "path": "game/art/window.webp",
+      "status": "draft",
+      "sha256": "6d3b1e5a5a2af0f156d25f869f18457fc374dbb59ab51ea0e06d24ef4d7dd420",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/window.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    },
+    {
+      "id": "art_empty",
+      "kind": "background",
+      "path": "game/art/empty.webp",
+      "status": "draft",
+      "sha256": "bbfc068de839ce8b02d243d3379f09d2efc0b611a9617934cf981ed15776e146",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/empty.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{"screens": ["main_menu"], "what": "", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [1280, 720]}
+{"command": "shot title", "screens": ["main_menu"], "what": "", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 127 485", "screens": [], "what": "", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.5", "screens": [], "what": "小径分岔的花园", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key space", "screens": [], "what": "献给维多利亚·奥坎波[1]", "note": 1, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot dedication", "screens": [], "what": "献给维多利亚·奥坎波[1]", "note": 1, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 804 523", "screens": ["folio_note_sheet"], "what": "献给维多利亚·奥坎波[1]", "note": 1, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot note", "screens": ["folio_note_sheet"], "what": "献给维多利亚·奥坎波[1]", "note": 1, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Escape", "screens": [], "what": "献给维多利亚·奥坎波[1]", "note": 1, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key space", "screens": [], "what": "利德尔·哈特写的《欧洲战争史》第二百四十二页有段记载，说是十三个英国师（有一千四百门大炮支援）对塞尔—蒙托邦防线的进攻原定于一九一六年七月二十四日发动，后来推迟到二十九日上午。", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 487 695", "screens": [], "what": "利德尔·哈特写的《欧洲战争史》第二百四十二页有段记载，说是十三个英国师（有一千四百门大炮支援）对塞尔—蒙托邦防线的进攻原定于一九一六年七月二十四日发动，后来推迟到二十九日上午。", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot settings", "screens": ["preferences"], "what": "", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot settings", "screens": ["preferences"], "what": "", "note": 0, "compare": false, "large": false, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 585 175", "screens": ["preferences"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 1", "screens": ["preferences"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot large-option", "screens": ["preferences"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 84 650", "screens": [], "what": "利德尔·哈特写的《欧洲战争史》第二百四十二页有段记载，说是十三个英国师（有一千四百门大炮支援）对塞尔—蒙托邦防线的进攻原定于一九一六年七月二十四日发动，后来推迟到二十九日上午。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.8", "screens": [], "what": "利德尔·哈特写的《欧洲战争史》第二百四十二页有段记载，说是十三个英国师（有一千四百门大炮支援）对塞尔—蒙托邦防线的进攻原定于一九一六年七月二十四日发动，后来推迟到二十九日上午。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot frame-large", "screens": [], "what": "利德尔·哈特写的《欧洲战争史》第二百四十二页有段记载，说是十三个英国师（有一千四百门大炮支援）对塞尔—蒙托邦防线的进攻原定于一九一六年七月二十四日发动，后来推迟到二十九日上午。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "walk 马登在维克多", "screens": [], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot testimony", "screens": [], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 1135 392", "screens": ["folio_note_sheet"], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 1", "screens": ["folio_note_sheet"], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot original-note", "screens": ["folio_note_sheet"], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Escape", "screens": [], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 1", "screens": [], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot note-return", "screens": [], "what": "马登在维克多·鲁纳伯格的住处，这意味着我们的全部辛劳付诸东流，我们的生命也到了尽头——但是这一点是次要的，至少在我看来如此。这就是说，鲁纳伯格已经被捕，或者被杀。[2]", "note": 2, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"screens": [], "what": "我上楼进了自己的房间，可笑地锁上门，仰面躺在小铁床上。窗外还是惯常的房顶和下午六点钟被云遮掩的太阳。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "walk 马登那张", "screens": [], "what": "马登那张叫人难以容忍的马脸在我眼前浮现，驱散了我的胡思乱想。我又恨又怕（我已经骗过了理查德·马登，只等上绞刑架，承认自己害怕也无所谓了），心想那个把事情搞得一团糟、自鸣得意的武夫肯定知道我掌握秘密。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.65", "screens": [], "what": "马登那张叫人难以容忍的马脸在我眼前浮现，驱散了我的胡思乱想。我又恨又怕（我已经骗过了理查德·马登，只等上绞刑架，承认自己害怕也无所谓了），心想那个把事情搞得一团糟、自鸣得意的武夫肯定知道我掌握秘密。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot long", "screens": [], "what": "马登那张叫人难以容忍的马脸在我眼前浮现，驱散了我的胡思乱想。我又恨又怕（我已经骗过了理查德·马登，只等上绞刑架，承认自己害怕也无所谓了），心想那个把事情搞得一团糟、自鸣得意的武夫肯定知道我掌握秘密。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "walk compare", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.8", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot compared-at", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 1148 395", "screens": ["folio_compare_sheet"], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.8", "screens": ["folio_compare_sheet"], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot compare", "screens": ["folio_compare_sheet"], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Right", "screens": ["folio_compare_sheet"], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.5", "screens": ["folio_compare_sheet"], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot compare-kbd", "screens": ["folio_compare_sheet"], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Return", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.7", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot compared-return", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "click 152 690", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 1", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot history", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Left", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.4", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot focus-left", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Down", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.4", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot focus-down", "screens": ["history"], "what": "", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Escape", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.6", "screens": [], "what": "从那一刻开始，我觉得周围和我身体深处有一种看不见的、不可触摸的躁动。", "note": 0, "compare": true, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "walk 无限悔恨和厌倦", "screens": [], "what": "他不知道（谁都不可能知道）我的无限悔恨和厌倦。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.6", "screens": [], "what": "他不知道（谁都不可能知道）我的无限悔恨和厌倦。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot final-line", "screens": [], "what": "他不知道（谁都不可能知道）我的无限悔恨和厌倦。", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key space", "screens": ["colophon"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 1", "screens": ["colophon"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot colophon", "screens": ["colophon"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Right", "screens": ["colophon"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 0.5", "screens": ["colophon"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot colophon-focus", "screens": ["colophon"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "key Return", "screens": ["main_menu"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "wait 1", "screens": ["main_menu"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}
+{"command": "shot finish", "screens": ["main_menu"], "what": "", "note": 0, "compare": false, "large": true, "virtual": [1280, 720], "physical": [960, 540]}

@@ -1,0 +1,368 @@
+{
+  "assets": [
+    {
+      "id": "room_study",
+      "kind": "ambience",
+      "path": "game/audio/room_study.ogg",
+      "status": "draft",
+      "provenance": {
+        "method": "procedural synthesis",
+        "detail": "Original fixed-seed score and synthesis in tools/build_audio.py. Each decoded output is identified in qa/audio/decoded.json."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Original project composition and synthesis; no third-party sample or performance."
+      },
+      "version": 1,
+      "sha256": "130aed84b6d27ddf6e87495a57e96d85ef4b142f22c2d9d634b3f78cd178bbd2"
+    },
+    {
+      "id": "room_rail",
+      "kind": "ambience",
+      "path": "game/audio/room_rail.ogg",
+      "status": "draft",
+      "provenance": {
+        "method": "procedural synthesis",
+        "detail": "Original fixed-seed score and synthesis in tools/build_audio.py. Each decoded output is identified in qa/audio/decoded.json."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Original project composition and synthesis; no third-party sample or performance."
+      },
+      "version": 1,
+      "sha256": "603feaab57da009d00a8d969792b21b71ed865c9affaeffbbbdc69238712d629"
+    },
+    {
+      "id": "disc_far",
+      "kind": "music",
+      "path": "game/audio/disc_far.ogg",
+      "status": "draft",
+      "provenance": {
+        "method": "procedural synthesis",
+        "detail": "Original fixed-seed score and synthesis in tools/build_audio.py. Each decoded output is identified in qa/audio/decoded.json."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Original project composition and synthesis; no third-party sample or performance."
+      },
+      "version": 1,
+      "sha256": "ce4abcc5cecebc7b8a3527bba8ee0431c9e5a4196deae021367220452b339edb"
+    },
+    {
+      "id": "disc_near",
+      "kind": "music",
+      "path": "game/audio/disc_near.ogg",
+      "status": "draft",
+      "provenance": {
+        "method": "procedural synthesis",
+        "detail": "Original fixed-seed score and synthesis in tools/build_audio.py. Each decoded output is identified in qa/audio/decoded.json."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Original project composition and synthesis; no third-party sample or performance."
+      },
+      "version": 1,
+      "sha256": "136eb830211b364a810c5f07c8337225d717b5641206a828df103713b86f3fa9"
+    },
+    {
+      "id": "air_lane",
+      "kind": "ambience",
+      "path": "game/audio/air_lane.ogg",
+      "status": "draft",
+      "provenance": {
+        "method": "procedural synthesis",
+        "detail": "Original fixed-seed score and synthesis in tools/build_audio.py. Each decoded output is identified in qa/audio/decoded.json."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Original project composition and synthesis; no third-party sample or performance."
+      },
+      "version": 1,
+      "sha256": "f1bdbb41dff082fe86a9cfebf90d65d331885faef0460d3481ec82a33d0eeaa5"
+    },
+    {
+      "id": "notoserifsc",
+      "kind": "font",
+      "path": "game/fonts/NotoSerifSC.otf",
+      "status": "approved",
+      "provenance": {
+        "method": "licensed font",
+        "detail": "Noto CJK Simplified Chinese face from local distribution. See game/fonts/LICENSE-Noto.txt."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "SIL Open Font License. Included with the package."
+      },
+      "version": 1,
+      "sha256": "04b8a9b00fcc73d1c9e50ac676759a1daeb3b154459b9c95696c0d626494160a"
+    },
+    {
+      "id": "notosanssc",
+      "kind": "font",
+      "path": "game/fonts/NotoSansSC.otf",
+      "status": "approved",
+      "provenance": {
+        "method": "licensed font",
+        "detail": "Noto CJK Simplified Chinese face from local distribution. See game/fonts/LICENSE-Noto.txt."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "SIL Open Font License. Included with the package."
+      },
+      "version": 1,
+      "sha256": "678ab0cd2b159e29829ccf5264ce47b3d219c990a41ddea38a97cdc951fbe7ee"
+    },
+    {
+      "id": "art_folio",
+      "kind": "background",
+      "path": "game/art/folio.webp",
+      "status": "approved",
+      "sha256": "50587ea6126263bcc1feef92163e50f7b2b588346dd15df5034af3bbb84e6efa",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/folio.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_room",
+      "kind": "background",
+      "path": "game/art/room.webp",
+      "status": "approved",
+      "sha256": "690f2d98723fde45318e9d0cb06855269720433f48ce178d28f6a98afafdfe89",
+      "version": 2,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/room.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_inventory",
+      "kind": "background",
+      "path": "game/art/inventory.webp",
+      "status": "approved",
+      "sha256": "63d41db800de33347a5c6d2e8ef345721de4e51805f1171adc908c76c1be9bba",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/inventory.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_rail",
+      "kind": "background",
+      "path": "game/art/rail.webp",
+      "status": "approved",
+      "sha256": "28e7e3aca9a5fe5fe73e57baf701dc31fde0bc4e2d9fefe34c86bdd21578b78c",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/rail.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_approach",
+      "kind": "background",
+      "path": "game/art/approach.webp",
+      "status": "approved",
+      "sha256": "ec621cd575e6f688699e9e08e7053ff0c345ad19e9bede72fbd137821a8d18ca",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/path-v1.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_path",
+      "kind": "background",
+      "path": "game/art/path.webp",
+      "status": "approved",
+      "sha256": "437c4e532eb98791664e811326b22143d784731f21e99b99d4c84dbe0a65ef5d",
+      "version": 2,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/path.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_gate",
+      "kind": "background",
+      "path": "game/art/gate.webp",
+      "status": "approved",
+      "sha256": "66fce03192f8e788a91ef436d13158c14b1fd76bff0f5a6950e4e33605e44b94",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/gate.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_shelves",
+      "kind": "background",
+      "path": "game/art/shelves.webp",
+      "status": "approved",
+      "sha256": "dce32f92298e90cd0afcc38f03ecfcf5d4ddd67e6c7ed32326ee2a0576d5062c",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/study.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_study",
+      "kind": "background",
+      "path": "game/art/study.webp",
+      "status": "approved",
+      "sha256": "d2ff69c047676ca691ffe989a792323aa6781ec5765e45558057c345a81c3382",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/study.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_turn",
+      "kind": "background",
+      "path": "game/art/turn.webp",
+      "status": "approved",
+      "sha256": "9b355a774c69402a217685216f79dc522885bdde3e3ef225487d8ef25cf18add",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/turn.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_letter",
+      "kind": "background",
+      "path": "game/art/letter.webp",
+      "status": "approved",
+      "sha256": "1b1764a3f948c38828609c8f0fde98ce2551eccdf039cdb0dcd2791b1c364d96",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/letter.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_reading",
+      "kind": "background",
+      "path": "game/art/reading.webp",
+      "status": "approved",
+      "sha256": "37814ec2347dca87f9c46ef24e6756ce9606cd14524f49fd5675c0004730d1e0",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/reading.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_window",
+      "kind": "background",
+      "path": "game/art/window.webp",
+      "status": "approved",
+      "sha256": "6d3b1e5a5a2af0f156d25f869f18457fc374dbb59ab51ea0e06d24ef4d7dd420",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/window.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    },
+    {
+      "id": "art_empty",
+      "kind": "background",
+      "path": "game/art/empty.webp",
+      "status": "approved",
+      "sha256": "bbfc068de839ce8b02d243d3379f09d2efc0b611a9617934cf981ed15776e146",
+      "version": 1,
+      "provenance": {
+        "method": "ImageGen and ImageMagick export",
+        "detail": "See assets/art-lineage.json and direction/art-production.md. Exported from assets/masters/empty.png using tools/export_art.py."
+      },
+      "rights": {
+        "status": "cleared",
+        "basis": "Produced for this user-authorized private adaptation using original ImageGen outputs and original project image references only. For private delivery."
+      },
+      "editability": "Lossless flattened master and repeatable export.",
+      "approval_basis": "Final runtime framing inspected in the normal or enlarged reader. See qa/independent/revision-review.md, qa/editor-frames, and qa/layout/full. Color plates, stable study layout and character identity compared with the lossless masters."
+    }
+  ]
+}

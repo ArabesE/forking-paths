@@ -1,0 +1,32 @@
+{
+  "id": "review_eb6f924e98a74de6",
+  "kind": "source",
+  "scope": "full",
+  "result": "pass",
+  "reviewer": {
+    "type": "agent",
+    "name": "director"
+  },
+  "snapshot_id": "snap_e655442a1e2e4f296645",
+  "evidence_paths": [
+    "source/extraction-review.md",
+    "qa/source-comparison.txt",
+    "source/edition/chapter007.xhtml",
+    "source/edition/image1.jpg"
+  ],
+  "evidence_sha256": {
+    "source/extraction-review.md": "80f176ec36ede24887794791eaf4cf30e326486f65d789349c7e8ec3e955ebb3",
+    "qa/source-comparison.txt": "5b4ec961bae761462bdc6ef334da8e96a33ccaf9d0a3d1d3887e8d5aba42091b",
+    "source/edition/chapter007.xhtml": "c47d9f43d7f410dd738102ac2da73f13f1ba27ad2e683da87036d307154e84c8",
+    "source/edition/image1.jpg": "48ef06e07f8b721629b57ae9d629e444c1a48016b1ab74f6a491018a3f9d4ea0"
+  },
+  "methods": [
+    "source_comparison",
+    "editorial_reading"
+  ],
+  "observations": [
+    "The two note return anchors and twelve bold spans are present in chapter007. The supplied volume's navigation points to a010; the 42 units match all nonempty body blocks with the ancestor's image glyph restored."
+  ],
+  "findings": "# Extraction comparison\n\nThe EPUB navigation names the seventh and final story of the collection. Its complete body is the XHTML at OEBPS/Text/chapter007.html. The collection preface calls it the seventh tale, a detective story whose motive is withheld until its last paragraph. Other stories and the collection preface are outside the requested adaptation. The source copy retains the two blank paragraph separators, the horizontal rule before the notes, all reference anchors, and the original emphasis spans. The TXT import uses one nonempty block per unit, including the heading, dedication, and both notes.\n\nCompared the chapter body in reading order against all 42 imported units. A naive text-content extractor silently drops the final character of the ancestor’s name at every occurrence. All 17 inline images point to ../Images/image1.jpg, with an empty alt attribute. The enlarged scan shows 宀 over 取. The Unicode character 㝡 (U+3761) represents that glyph. The distinct name 彭熙 is already ordinary text and refers to the consul at the gate. The preserved source XHTML and JPEG can be inspected under source/original/. The editable script restores the emphasis markup from XHTML. Superscript numbers become references to dismissible notes at their original attachment points.\n\nThe checks establish correspondence to this supplied Chinese edition. No alternate translation has been substituted.",
+  "created_at": "2026-12-09T10:23:02+00:00"
+}

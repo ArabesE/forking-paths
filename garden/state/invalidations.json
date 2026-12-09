@@ -1,0 +1,12 @@
+[
+  {
+    "at": "2026-12-09T10:28:02+00:00",
+    "roots": [
+      "file:game/folio.rpy"
+    ],
+    "affected": [
+      "file:game/folio.rpy"
+    ],
+    "reason": "Reader test exposed a large-text collision. Opening typography and enlarged panel have changed; rerun affected visual, accessibility and runtime inspections."
+  }
+]

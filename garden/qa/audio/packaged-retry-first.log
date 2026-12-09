@@ -1,0 +1,56 @@
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+ERROR: You are using the SDL disk i/o audio driver!
+ERROR:  Writing to file [/tmp/garden-auditor/final.raw], format=F32LE channels=2 freq=48000.
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[rpytest] [exc]   - audio_sequence
+
+Full traceback:
+  File "renpy/test/testexecution.py", line 692, in update
+    node_executor.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "renpy/test/testexecution.py", line 592, in execute
+    self.node_state = self.node.execute(self.node_state, elapsed)
+                      ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/test/testast.py", line 1414, in execute
+    raise RenpyTestTimeoutError(msg)
+renpy.test.types.RenpyTestTimeoutError: Until Statement timed out after 90.0 seconds.
+
+While running game code:
+renpy.test.types.RenpyTestTimeoutError: Until Statement timed out after 90.0 seconds.
+File "/tmp/garden-auditor/final/ForkingPaths-1.0-linux-x86_64/game/story.rpy", line 170, in script
+  "我的不可挽回的决定可以等待。" id p19_02
+
+During testcase execution:
+  File "/tmp/garden-auditor/final/ForkingPaths-1.0-linux-x86_64/game/reading_tests.rpy", line 3, in None
+    testsuite global:
+  File "/tmp/garden-auditor/final/ForkingPaths-1.0-linux-x86_64/game/audio_tests.rpy", line 4, in testsuite global
+    testcase audio_sequence:
+  File "/tmp/garden-auditor/final/ForkingPaths-1.0-linux-x86_64/game/audio_tests.rpy", line 44, in testcase audio_sequence
+    advance until "我又感到刚才说过的躁动" timeout 90.0
+
+====================
+[rpytest] [exc]   - audio_sequence (101.092 s [01:41])
+[rpytest] [exc]   - audio_sequence (101.092 s [01:41])
+
+[rpytest] Test outcomes (Detailed)
+[rpytest] FAILED  global               - (102.505 s [01:42])
+[rpytest]   FAILED  audio_sequence       - (101.092 s [01:41])
+
+====================
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     0 passed |     0 xfailed |     1 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     7 |     0 passed |     0 xfailed |     1 failed |     0 xpassed |     6 skipped |     0 not run
+[rpytest] Test hooks :     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     7 |     7 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 102.506 s [01:42]
+[rpytest] Status: FAILED 
+

@@ -1,0 +1,92 @@
+
+testcase cabinet_standard:
+    $ persistent.folio_large = False
+    run Start("s_study")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '我看过一次：主人公在第三回里死了，第四回里又活了过来。至于彭㝡的另一项工作，那座迷宫……”'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/standard-p21_01.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '“那就是迷宫，”他指着一个高高的漆柜说。'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/standard-p22_00.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '“一个象牙雕刻的迷宫！”我失声喊道。“一座微雕迷宫……”'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/standard-p23_00.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '“一座象征的迷宫，”他纠正我说。“一座时间的无形迷宫。我这个英国蛮子有幸悟出了明显的奥秘。'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/standard-p24_00.png")
+    run MainMenu(confirm=False)
+
+testcase cabinet_large:
+    $ persistent.folio_large = True
+    run Start("s_study")
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '我看过一次：主人公在第三回里死了，第四回里又活了过来。至于彭㝡的另一项工作，那座迷宫……”'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/large-p21_01.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '“那就是迷宫，”他指着一个高高的漆柜说。'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/large-p22_00.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '“一个象牙雕刻的迷宫！”我失声喊道。“一座微雕迷宫……”'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/large-p23_00.png")
+    advance
+    pause until screen "say"
+    assert eval renpy.get_screen("say").scope["what"] == '“一座象征的迷宫，”他纠正我说。“一座时间的无形迷宫。我这个英国蛮子有幸悟出了明显的奥秘。'
+    pause 0.35
+    $ renpy.screenshot(config.basedir + "/large-p24_00.png")
+    run MainMenu(confirm=False)

@@ -1,0 +1,31 @@
+STDOUT
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+[rpytest] [exc]   - audio_sequence
+[rpytest] [exc]   - audio_sequence (58.463 s)
+[rpytest] [exc]   - folio_large_and_bookmark
+[rpytest] [exc]   - folio_large_and_bookmark (13.103 s)
+[rpytest] [exc]   - settings_and_navigation
+[rpytest] [exc]   - settings_and_navigation (1.506 s)
+[rpytest] [exc]   - interrupted_testimony
+[rpytest] [exc]   - interrupted_testimony (3.223 s)
+[rpytest] [exc]   - two_accounts_and_ending
+[rpytest] [exc]   - two_accounts_and_ending (14.196 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     7 |     5 passed |     0 xfailed |     0 failed |     0 xpassed |     2 skipped |     0 not run
+[rpytest] Test hooks :     5 |     5 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    47 |    47 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 99.217 s [01:39]
+[rpytest] Status: PASSED 
+
+
+STDERR

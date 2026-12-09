@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "source_units_sha256": "f8728c73a87113b7f64c0dccfafb774b435e57bff33591e6eb46d777bbe488aa",
+  "reviewed_unit_ids": [
+    "u000001",
+    "u000002",
+    "u000003",
+    "u000004",
+    "u000005",
+    "u000006",
+    "u000007",
+    "u000008",
+    "u000009",
+    "u000010",
+    "u000011",
+    "u000012",
+    "u000013",
+    "u000014",
+    "u000015",
+    "u000016",
+    "u000017",
+    "u000018",
+    "u000019",
+    "u000020",
+    "u000021",
+    "u000022",
+    "u000023",
+    "u000024",
+    "u000025",
+    "u000026",
+    "u000027",
+    "u000028",
+    "u000029",
+    "u000030",
+    "u000031",
+    "u000032",
+    "u000033",
+    "u000034",
+    "u000035",
+    "u000036",
+    "u000037",
+    "u000038",
+    "u000039",
+    "u000040",
+    "u000041",
+    "u000042"
+  ],
+  "findings_path": "source/editorial-findings.md",
+  "anomalies": [
+    {
+      "id": "glyph",
+      "unit_ids": [
+        "u000008",
+        "u000015",
+        "u000020",
+        "u000021",
+        "u000024",
+        "u000025",
+        "u000026",
+        "u000029",
+        "u000034",
+        "u000035"
+      ],
+      "excerpt": "彭㝡",
+      "issue": "The original encodes an ideograph as an image with no alternative text.",
+      "decision": "retain",
+      "rationale": "Retain the inspected character 㝡 in the scoped transcription and prose; the glyph image supplies its shape.",
+      "evidence_paths": [
+        "source/editorial-findings.md",
+        "source/original/image1.jpg"
+      ]
+    },
+    {
+      "id": "word",
+      "unit_ids": [
+        "u000004"
+      ],
+      "excerpt": "朕兆",
+      "issue": "This rare word resembles a modern compound often printed with 征.",
+      "decision": "retain",
+      "rationale": "The source spells the established noun 朕兆, parallel in sense to 预感. Retain the word and its register.",
+      "evidence_paths": [
+        "source/editorial-findings.md",
+        "source/original/chapter007.xhtml"
+      ]
+    },
+    {
+      "id": "dates",
+      "unit_ids": [
+        "u000003"
+      ],
+      "excerpt": "七月二十四日",
+      "issue": "The dates in the quoted history may invite a historical emendation.",
+      "decision": "retain",
+      "rationale": "The printed month and days are unequivocal. Retain the historical narrator’s attributed claim.",
+      "evidence_paths": [
+        "source/editorial-findings.md",
+        "source/original/chapter007.xhtml"
+      ]
+    },
+    {
+      "id": "names",
+      "unit_ids": [
+        "u000010"
+      ],
+      "excerpt": "彭熙",
+      "issue": "The consul might be misidentified as the ancestor when extracting the name glyph.",
+      "decision": "retain",
+      "rationale": "This name is Unicode text in the XHTML and Yu explicitly identifies a consul. Keep it distinct from 彭㝡.",
+      "evidence_paths": [
+        "source/editorial-findings.md",
+        "source/original/chapter007.xhtml"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "ok": false,
+  "errors": [
+    "Gate slice: current source review with appropriate scope is missing.",
+    "Gate slice: current design review with appropriate scope is missing.",
+    "Gate slice: current visual review with appropriate scope is missing.",
+    "Gate slice: current audio review with appropriate scope is missing.",
+    "Gate slice: current accessibility review with appropriate scope is missing.",
+    "Gate slice: current runtime review with appropriate scope is missing.",
+    "No successful recorded Ren'Py playtest for current inputs exists. Rerun the actual SDK with --renpy-sdk and --engine-provenance; lint, arbitrary commands, and screenshots cannot substitute."
+  ],
+  "warnings": [
+    "Native mode: Python checks do not prove native control flow, text coverage or runtime behavior. Inspect and run the actual engine."
+  ],
+  "metrics": {
+    "source_units": 42,
+    "read_units": 42,
+    "reviewed_coverage_units": 42,
+    "scenes": 10,
+    "reachable_scenes": 10,
+    "assets": 18,
+    "approved_assets": 2,
+    "tasks": 8,
+    "state_exploration": "not_run"
+  },
+  "invalid_runs": [],
+  "stage": "slice",
+  "invalid_reviews": [
+    {
+      "file": "review_0df6da44d8ce4804.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
+      "file": "review_eb6f924e98a74de6.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    }
+  ],
+  "human_playtest_verified": false
+}

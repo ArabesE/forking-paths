@@ -1,0 +1,2 @@
+normal: 136 interactions; lowest text edge y=656.0; controls begin at y=665
+large: 136 interactions; lowest text edge y=657.0; controls begin at y=665

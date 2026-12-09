@@ -1,0 +1,7 @@
+# Extraction comparison
+
+The EPUB navigation names the seventh and final story of the collection. Its complete body is the XHTML at OEBPS/Text/chapter007.html. The collection preface calls it the seventh tale, a detective story whose motive is withheld until its last paragraph. Other stories and the collection preface are outside the requested adaptation. The source copy retains the two blank paragraph separators, the horizontal rule before the notes, all reference anchors, and the original emphasis spans. The TXT import uses one nonempty block per unit, including the heading, dedication, and both notes.
+
+Compared the chapter body in reading order against all 42 imported units. A naive text-content extractor silently drops the final character of the ancestor’s name at every occurrence. All 17 inline images point to ../Images/image1.jpg, with an empty alt attribute. The enlarged scan shows 宀 over 取. The Unicode character 㝡 (U+3761) represents that glyph. The distinct name 彭熙 is already ordinary text and refers to the consul at the gate. The preserved source XHTML and JPEG can be inspected under source/original/. The editable script restores the emphasis markup from XHTML. Superscript numbers become references to dismissible notes at their original attachment points.
+
+The checks establish correspondence to this supplied Chinese edition. No alternate translation has been substituted.

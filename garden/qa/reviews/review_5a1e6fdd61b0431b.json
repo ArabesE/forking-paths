@@ -1,0 +1,36 @@
+{
+  "id": "review_5a1e6fdd61b0431b",
+  "kind": "design",
+  "scope": "full",
+  "result": "pass",
+  "reviewer": {
+    "type": "agent",
+    "name": "director"
+  },
+  "snapshot_id": "snap_0d8a5c1ce664dc9f114b",
+  "evidence_paths": [
+    "direction/creative-direction.md",
+    "design/recensions/plate-0.png",
+    "design/recensions/plate-2.png",
+    "qa/comparison/gate/object-slip.jpg",
+    "qa/comparison/gate/continuous-space.jpg",
+    "qa/independent/revised-inscription.jpg"
+  ],
+  "evidence_sha256": {
+    "direction/creative-direction.md": "aef7b4ee0ffbdb75e627f9f2a35defde9867ae725d2d48657f061ee37e614eab",
+    "design/recensions/plate-0.png": "9854f269fd6b2b5439b87efb07b2d8cc46112549a70bbf9878a9868e9c1048e7",
+    "design/recensions/plate-2.png": "1def1f6ba7a7cb5f2f60d3931d3019fc018843466c180e834acbfa0471c4d46c",
+    "qa/comparison/gate/object-slip.jpg": "f2dbe7eebcc2dbc11c8e48e60e34d89ef3cf19e383065c582b7f991e187fb77a",
+    "qa/comparison/gate/continuous-space.jpg": "b92403592b1727480cf4b2630e63fa9ffd9dc0d574f6b5a454ecd4d9e944520f",
+    "qa/independent/revised-inscription.jpg": "f83393a48a045df3b40a234c4ee40205582027738df56357330e621097db69da"
+  },
+  "methods": [
+    "design_comparison",
+    "visual_inspection"
+  ],
+  "observations": [
+    "Compared actual one-passage RenPy layouts and gate studies with the final scene staging. The two columns make both victories visible together, but the live script unlocks the spread only after hearing the common line. The gate retains the walk from pavilion to foregound and obscures the face. The repeated cabinet and paper views obey the same information boundary."
+  ],
+  "findings": "A signed deposition read in the presence of its omissions. The opening editor gives precise dates and counts, then admits two missing pages. Begin with the document and allow Yu to interrupt it in mid-action. Carry the point of view into material objects: the window and telephone, the barely caught train, the lantern seen in interruptions through trees, the record turning indoors after its music reached him outdoors. Do not supply an objective picture of the secret city or a tactical map. The witness both trembles and congratulates himself, and admires the hospitality he destroys. Preserve that interval of courtesy. Albert's first and second turns toward the cabinet must be recognizably the same gesture, held under two incompatible readings. End on the witness's fatigue, without conferring a victory on the reader.\n\nIn the real Ren’Py study design/recensions/plate-0.png the single text has a long, level reading line and a separately weighted ordinal. The reader must remember the first explanation after the second appears. In plate-2.png both victories occupy three lines at the same level and the refrain spans them both. The parallel is immediately verifiable, though shown first it would give away the form before Albert reads it aloud. Keep the sequential first encounter in testimony. Unlock simultaneous inspection afterward. The isolated comparison's very wide bottom line and wide space above the first passage should not dictate the ordinary reading UI.\n\nFinal execution uses a leaf with a large blank below the documentary citation; Yu's first spoken thought enters from black. The iron bed, station and descending road restore the physical world in pieces. The visible spokes of the fork wait for Yu to name it. The turntable and cabinet enter ahead of Albert's face. When Yu recognizes his ancestor's hand the exact words appear on the pink grid, in the orientation of the sheet. The first and second drawer openings repeat the same standing pose in the same room. The unoccupied chair, followed by the foliage of the title plate, leaves the closing sentence to the witness.",
+  "created_at": "2026-12-09T10:37:11+00:00"
+}

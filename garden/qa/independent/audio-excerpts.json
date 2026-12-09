@@ -1,0 +1,65 @@
+[
+  {
+    "cue": "Rail ignition",
+    "id": "p05_09",
+    "reel_start": 0,
+    "mix_start": 85.424,
+    "duration": 7.0,
+    "peak": 0.15152859687805176,
+    "rms": 0.021007101982831955
+  },
+  {
+    "cue": "Platform to lane",
+    "id": "p07_02",
+    "reel_start": 7,
+    "mix_start": 136.539,
+    "duration": 8.0,
+    "peak": 0.09063231199979782,
+    "rms": 0.014334352687001228
+  },
+  {
+    "cue": "Air to distant record",
+    "id": "p08_08",
+    "reel_start": 15,
+    "mix_start": 187.528,
+    "duration": 11.0,
+    "peak": 0.19710370898246765,
+    "rms": 0.020138492807745934
+  },
+  {
+    "cue": "Distant record to room",
+    "id": "p17_01",
+    "reel_start": 26,
+    "mix_start": 247.987,
+    "duration": 11.0,
+    "peak": 0.3477691113948822,
+    "rms": 0.027954434975981712
+  },
+  {
+    "cue": "Study clock",
+    "id": "p19_02",
+    "reel_start": 37,
+    "mix_start": 269.768,
+    "duration": 10.0,
+    "peak": 0.2140001505613327,
+    "rms": 0.020030304789543152
+  },
+  {
+    "cue": "End of sound",
+    "id": "p37_00",
+    "reel_start": 47,
+    "mix_start": 594.568,
+    "duration": 10.0,
+    "peak": 0.033339742571115494,
+    "rms": 0.003642092226073146
+  },
+  {
+    "cue": "Last admission",
+    "id": "p40_04",
+    "reel_start": 57,
+    "mix_start": 662.573,
+    "duration": 4.0,
+    "peak": 0.0,
+    "rms": 0.0
+  }
+]

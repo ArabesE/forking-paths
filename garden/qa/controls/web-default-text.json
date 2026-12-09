@@ -1,0 +1,15 @@
+{
+  "scope": "Public web build, initial text speed only",
+  "public_version": 2,
+  "site_commit": "8e1aadf72906533973a030ec81977bdf452e18b0",
+  "source_sha256": "6a5f5165b96345d6a5d277df467a0d445e7861bf71dd695ebef06621d26087be",
+  "default_characters_per_second": 45,
+  "environment": "Fresh anonymous Chromium context, WebGL 2, emulated 844 by 390 touch viewport",
+  "test": "Opened the live title and advanced through the dedication to the first historical paragraph without changing settings. Measured dark text pixels in the same body region at three successive times.",
+  "observed_pixels": [
+    506,
+    2081,
+    4271
+  ],
+  "result": "passed"
+}

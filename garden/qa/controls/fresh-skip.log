@@ -1,0 +1,20 @@
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+[rpytest] [exc]   - fresh_skip
+[rpytest] [exc]   - fresh_skip (1.425 s)
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     6 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     5 skipped |     0 not run
+[rpytest] Test hooks :     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :    11 |    11 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 3.265 s
+[rpytest] Status: PASSED 
+

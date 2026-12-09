@@ -1,0 +1,62 @@
+[
+  {
+    "file": "air_lane.ogg",
+    "sha256": "f1bdbb41dff082fe86a9cfebf90d65d331885faef0460d3481ec82a33d0eeaa5",
+    "codec_name": "vorbis",
+    "sample_rate": "32000",
+    "channels": 2,
+    "duration_seconds": 48,
+    "peak_dbfs": -17.138,
+    "rms_dbfs": -33.315,
+    "loop_step": 0.0031892331317067146,
+    "p999_sample_step": 0.022272638976573944
+  },
+  {
+    "file": "disc_far.ogg",
+    "sha256": "ce4abcc5cecebc7b8a3527bba8ee0431c9e5a4196deae021367220452b339edb",
+    "codec_name": "vorbis",
+    "sample_rate": "32000",
+    "channels": 2,
+    "duration_seconds": 48,
+    "peak_dbfs": -11.095,
+    "rms_dbfs": -31.439,
+    "loop_step": 0.00931507721543312,
+    "p999_sample_step": 0.022933518514037132
+  },
+  {
+    "file": "disc_near.ogg",
+    "sha256": "136eb830211b364a810c5f07c8337225d717b5641206a828df103713b86f3fa9",
+    "codec_name": "vorbis",
+    "sample_rate": "32000",
+    "channels": 2,
+    "duration_seconds": 48,
+    "peak_dbfs": -4.935,
+    "rms_dbfs": -24.562,
+    "loop_step": 0.00040615160833112895,
+    "p999_sample_step": 0.06562888622283936
+  },
+  {
+    "file": "room_rail.ogg",
+    "sha256": "603feaab57da009d00a8d969792b21b71ed865c9affaeffbbbdc69238712d629",
+    "codec_name": "vorbis",
+    "sample_rate": "32000",
+    "channels": 2,
+    "duration_seconds": 37.6,
+    "peak_dbfs": -13.379,
+    "rms_dbfs": -28.443,
+    "loop_step": 0.005475401878356934,
+    "p999_sample_step": 0.007551270071417093
+  },
+  {
+    "file": "room_study.ogg",
+    "sha256": "130aed84b6d27ddf6e87495a57e96d85ef4b142f22c2d9d634b3f78cd178bbd2",
+    "codec_name": "vorbis",
+    "sample_rate": "32000",
+    "channels": 2,
+    "duration_seconds": 46,
+    "peak_dbfs": -24.64,
+    "rms_dbfs": -39.893,
+    "loop_step": 0.002482859417796135,
+    "p999_sample_step": 0.005289467982947826
+  }
+]

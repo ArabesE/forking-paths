@@ -1,0 +1,30 @@
+{
+  "id": "review_c510d16116404fa5",
+  "kind": "literary",
+  "scope": "full",
+  "result": "pass",
+  "reviewer": {
+    "type": "agent",
+    "name": "source-editor"
+  },
+  "snapshot_id": "snap_da3a38d8edc6f97465df",
+  "evidence_paths": [
+    "qa/script-editorial-review.md",
+    "qa/native-transcript-comparison.txt",
+    "source/editorial-findings.md"
+  ],
+  "evidence_sha256": {
+    "qa/script-editorial-review.md": "7c17ddedaea92147fe346253ade2e69567e24f61b3467be81f545e8874a7b385",
+    "qa/native-transcript-comparison.txt": "ba2cde68792a048aeeefa1d14db6707511aa12591ed96bb8c3e6963e8b222818",
+    "source/editorial-findings.md": "32d9924e079b719e60e8f0ca939100952da9576c8ba6b5c8f16c298a9413ffba"
+  },
+  "methods": [
+    "editorial_reading",
+    "source_comparison"
+  ],
+  "observations": [
+    "The editor's objection remains accessible at Yu's conjecture, the citation precedes the missing pages, the repeated bequest retains its qualification and the remorse comes only after Berlin has decoded the name."
+  ],
+  "findings": "# Editorial review of the native testimony\n\nReviewed the supplied chapter continuously. Re-read the historian's claim beside both note texts, the pocket-list sequence beside the final disclosure, the two turns at the drawer, and the paired accounts beside the shared closing line. Compared the composed native reading beats with every source block using tools/check_transcript.py; the retained result is qa/native-transcript-comparison.txt. Native code and produced text are separate evidence: the comparison demonstrates completeness and markup order; the notes below concern interpretation and timing.\n\nThe heading and the dedication open before the citation. “证言记录缺了前两页。” has its own beat, then the ellipsis begins the deposition. The disputed claim about Runeberg retains note 2 at its end, while Madden's vindication exists only inside that attributed note. The bedroom passage extends beyond the fact of danger into Yu's child's question and contemporary self-importance. The inventory is split after the evidentiary keys: the interruption prolongs the list without changing the syntactic or narrative order. On the train, the same motive appears as a retrospective claim of courage. In the garden the score can be heard before Yu recognizes where the sound comes from.\n\nThe study keeps the forms of address, the monk possibly being a Taoist, the misheard invitation and mistaken miniature, the qualification of the alleged reconstruction, and Yu's change to 你. The second identical quoted inscription can be read immediately after the first only by ignoring Albert's discarded theories; the implementation preserves his whole argument in between. On the army pages the player first reads the separate causes and then the common cadence. The first integration offered comparison just before Yu recited the common last line. That could let a reader discover the refrain on a secondary surface before he remembers it. Moved activation to the first beat of u28, after the refrain. Closing the overlay preserves Yu's following sensation. The note and comparison exit buttons now use dark fill and large mode applies to all three body texts. In an isolated Ren'Py screen test the long second note remained complete on one sheet with its return control visible. The large comparison kept both three-line variations aligned side by side, their conclusion below, with a single clear return. See qa/editor-frames. The comparison in this particular test was invoked directly for geometry; separate route tests must establish narrative access, rollback, and saves.\n\nThe last paragraph stays divided by disclosure: conviction and execution sentence, transmission and bombing, newspaper crime, Berlin's decoding, then the private admission. The final bracket is not recast as a game outcome. The script contains no branch replacing the recorded act. This review covers the literary script and the stated overlay inspection, leaving actual platform execution and release verification to their own records.",
+  "created_at": "2026-12-09T10:26:52+00:00"
+}

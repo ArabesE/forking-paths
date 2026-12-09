@@ -1,0 +1,37 @@
+{
+  "id": "review_7c4c4ac2df924206",
+  "kind": "visual",
+  "scope": "full",
+  "result": "pass",
+  "reviewer": {
+    "type": "agent",
+    "name": "director"
+  },
+  "snapshot_id": "snap_0d8a5c1ce664dc9f114b",
+  "evidence_paths": [
+    "qa/benchmark-review.md",
+    "qa/visual-sequence.jpg",
+    "qa/independent/final-room-and-study.jpg",
+    "qa/independent/revised-large.jpg",
+    "qa/editor-frames/indicated-cabinet.png",
+    "qa/editor-frames/cabinet-correction.png",
+    "qa/editor-frames/large-letter.png"
+  ],
+  "evidence_sha256": {
+    "qa/benchmark-review.md": "891fcaade139045b91406a5c529eb176bb0ad10ebd471d93e8bdf1879bb1e757",
+    "qa/visual-sequence.jpg": "eeb084da9f74e4aeeeae81860f2c66c803fb5407a4e15f7983cbaf66d04720a6",
+    "qa/independent/final-room-and-study.jpg": "8a536829b20c00fe9a2dafcb824b49e60df57ffd2ceeff1fc04a914a8a04e007",
+    "qa/independent/revised-large.jpg": "9fa9e3d29a68b42ddaa72c017387cfbf9ae47b798ce0e4789cb8328d4bfa9b2f",
+    "qa/editor-frames/indicated-cabinet.png": "a7470f477ab1ffa7298d44ab7fc3ba2589d221efae00f4620be9ec0248049300",
+    "qa/editor-frames/cabinet-correction.png": "c425599ef068bc70c887ab118a435827260d0706524cd6752c89f6a43381d3b1",
+    "qa/editor-frames/large-letter.png": "68cbbe0a760f342a34dd029302d92c34581675586fc2697514798c4e18041be2"
+  },
+  "methods": [
+    "visual_inspection"
+  ],
+  "observations": [
+    "Full game composition was assessed from ongoing live RenPy scenes and final rendered rereads. The final iron finials and fork remain above the large text panel. The two foreground portraits match the standing pose, room axis and reading pose in face and clothing. Confirmed return to the closed cabinet at the pointing line and a different gaze at the correction."
+  ],
+  "findings": "# Editorial and visual benchmarks in the integrated edition\n\nReviewer: production director, using the source story, the separately documented study of published screens, the actual Ren'Py composition trials, live rendered passages and reader-task results. Research images were references only. No claim is made to have played the reference games.\n\n## A stable baseline and a meaningful interruption\n\nThe regular lower text field lets the reader find the next line without hunting through the etched image. This was the specific test drawn from the different compositions of Scarlet Hollow. In the longest ordinary room passage, standard type uses three lines and expanded type four. All punctuation survives. The controls remain in place. The pane changes position when the reader changes type size, rather than resizing to match every reply. The full text sweep exercised all 136 interactions at both settings. During the dedication and historical citation the words sit on a paper leaf. At the sentence about missing pages, the absence above that sentence takes up more of the field than its ink. Switching into testimony consequently reads like the beginning of a different kind of document.\n\n## Objects the speaker can notice\n\nThe concern drawn from the bedroom iterations in A Summer's End was whether the actor could inhabit a specific room. The corrected room puts the bed rail in front of the window. The clock, pocket chain and pencil are later seen at hand distance. Inside Albert's house the camera looks at what Yu recognizes before it looks at his host. Albert and the clock remain on the window side, while the cabinet sits across from the reader. His body is readable in three different actions. The return to the identical cabinet view before the killing gains meaning from the intervening pink sheet and the time spent looking at his face. After the killing the chair survives him. The comparison does not depend on a close-up of the injury.\n\n## Two different purposes for a page\n\nThe question drawn from If Found… concerned how the page itself can change a dramatic action. In the gate comparison, a close crop like a filed exhibit made the host too available, and severed the visual connection with the distant music. The wide scene places the lantern among intervening branches. The manuscript is different. The familiar fading pink surface can be handed over, examined, and returned. The playable scene discloses its exact ink in time with Yu's first reading. The paired sheet lets the reader inspect opposed explanations for the same victory while retaining their common last line. Actual reader tasks found the difference, opened history and resumed at the same sentence. The story's one ending survives this small freedom of attention.\n\nEvidence: design/research.md; design/recensions; qa/comparison/gate; qa/visual-sequence.jpg; qa/editor-frames; qa/access-frames; qa/layout/full; qa/independent/revision-review.md. Listening quality, platform-specific behavior and any human response are separate evidence.",
+  "created_at": "2026-12-09T10:38:19+00:00"
+}

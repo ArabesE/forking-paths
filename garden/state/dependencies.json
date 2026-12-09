@@ -1,0 +1,608 @@
+{
+  "edges": [
+    {
+      "from": "asset:air_lane",
+      "to": "scene:s_lane"
+    },
+    {
+      "from": "asset:air_lane",
+      "to": "task:audio"
+    },
+    {
+      "from": "asset:art_approach",
+      "to": "scene:s_lane"
+    },
+    {
+      "from": "asset:art_approach",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_empty",
+      "to": "scene:s_return"
+    },
+    {
+      "from": "asset:art_empty",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_folio",
+      "to": "scene:s_leaf"
+    },
+    {
+      "from": "asset:art_folio",
+      "to": "scene:s_return"
+    },
+    {
+      "from": "asset:art_folio",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_gate",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "asset:art_gate",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_inventory",
+      "to": "scene:s_room"
+    },
+    {
+      "from": "asset:art_inventory",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_letter",
+      "to": "scene:s_letter"
+    },
+    {
+      "from": "asset:art_letter",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_path",
+      "to": "scene:s_lane"
+    },
+    {
+      "from": "asset:art_path",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_rail",
+      "to": "scene:s_rail"
+    },
+    {
+      "from": "asset:art_rail",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_reading",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "asset:art_reading",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_room",
+      "to": "scene:s_rail"
+    },
+    {
+      "from": "asset:art_room",
+      "to": "scene:s_room"
+    },
+    {
+      "from": "asset:art_room",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_shelves",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "asset:art_shelves",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_study",
+      "to": "scene:s_letter"
+    },
+    {
+      "from": "asset:art_study",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "asset:art_study",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "asset:art_study",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_turn",
+      "to": "scene:s_letter"
+    },
+    {
+      "from": "asset:art_turn",
+      "to": "scene:s_return"
+    },
+    {
+      "from": "asset:art_turn",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:art_window",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "asset:art_window",
+      "to": "task:art"
+    },
+    {
+      "from": "asset:disc_far",
+      "to": "scene:s_lane"
+    },
+    {
+      "from": "asset:disc_far",
+      "to": "task:audio"
+    },
+    {
+      "from": "asset:disc_near",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "asset:disc_near",
+      "to": "task:audio"
+    },
+    {
+      "from": "asset:notosanssc",
+      "to": "task:controls"
+    },
+    {
+      "from": "asset:notoserifsc",
+      "to": "task:controls"
+    },
+    {
+      "from": "asset:room_rail",
+      "to": "scene:s_rail"
+    },
+    {
+      "from": "asset:room_rail",
+      "to": "task:audio"
+    },
+    {
+      "from": "asset:room_study",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "asset:room_study",
+      "to": "task:audio"
+    },
+    {
+      "from": "file:assets/masters/empty.png",
+      "to": "asset:art_empty"
+    },
+    {
+      "from": "file:assets/masters/folio.png",
+      "to": "asset:art_folio"
+    },
+    {
+      "from": "file:assets/masters/gate.png",
+      "to": "asset:art_gate"
+    },
+    {
+      "from": "file:assets/masters/inventory.png",
+      "to": "asset:art_inventory"
+    },
+    {
+      "from": "file:assets/masters/letter.png",
+      "to": "asset:art_letter"
+    },
+    {
+      "from": "file:assets/masters/path-v1.png",
+      "to": "asset:art_approach"
+    },
+    {
+      "from": "file:assets/masters/path.png",
+      "to": "asset:art_path"
+    },
+    {
+      "from": "file:assets/masters/rail.png",
+      "to": "asset:art_rail"
+    },
+    {
+      "from": "file:assets/masters/reading.png",
+      "to": "asset:art_reading"
+    },
+    {
+      "from": "file:assets/masters/room.png",
+      "to": "asset:art_room"
+    },
+    {
+      "from": "file:assets/masters/study.png",
+      "to": "asset:art_shelves"
+    },
+    {
+      "from": "file:assets/masters/study.png",
+      "to": "asset:art_study"
+    },
+    {
+      "from": "file:assets/masters/turn.png",
+      "to": "asset:art_turn"
+    },
+    {
+      "from": "file:assets/masters/window.png",
+      "to": "asset:art_window"
+    },
+    {
+      "from": "file:game/audio_tests.rpy",
+      "to": "task:package"
+    },
+    {
+      "from": "file:game/audio_tests.rpy",
+      "to": "task:review"
+    },
+    {
+      "from": "file:game/distribution.rpy",
+      "to": "task:package"
+    },
+    {
+      "from": "file:game/distribution.rpy",
+      "to": "task:review"
+    },
+    {
+      "from": "file:game/folio.rpy",
+      "to": "task:controls"
+    },
+    {
+      "from": "file:game/folio.rpy",
+      "to": "task:package"
+    },
+    {
+      "from": "file:game/folio.rpy",
+      "to": "task:review"
+    },
+    {
+      "from": "file:game/reading_tests.rpy",
+      "to": "task:package"
+    },
+    {
+      "from": "file:game/reading_tests.rpy",
+      "to": "task:review"
+    },
+    {
+      "from": "file:game/story.rpy",
+      "to": "task:package"
+    },
+    {
+      "from": "file:game/story.rpy",
+      "to": "task:review"
+    },
+    {
+      "from": "file:tools/build_audio.py",
+      "to": "asset:air_lane"
+    },
+    {
+      "from": "file:tools/build_audio.py",
+      "to": "asset:disc_far"
+    },
+    {
+      "from": "file:tools/build_audio.py",
+      "to": "asset:disc_near"
+    },
+    {
+      "from": "file:tools/build_audio.py",
+      "to": "asset:room_rail"
+    },
+    {
+      "from": "file:tools/build_audio.py",
+      "to": "asset:room_study"
+    },
+    {
+      "from": "scene:s_gate",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_gate",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_gate",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_lane",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_lane",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_lane",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_leaf",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_leaf",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_leaf",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_letter",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_letter",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_letter",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_rail",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_rail",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_rail",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_return",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_return",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_return",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_room",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_room",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_room",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_study",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_study",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_study",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_times",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_times",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_times",
+      "to": "task:text"
+    },
+    {
+      "from": "scene:s_versions",
+      "to": "task:package"
+    },
+    {
+      "from": "scene:s_versions",
+      "to": "task:review"
+    },
+    {
+      "from": "scene:s_versions",
+      "to": "task:text"
+    },
+    {
+      "from": "source:u000001",
+      "to": "scene:s_leaf"
+    },
+    {
+      "from": "source:u000002",
+      "to": "scene:s_leaf"
+    },
+    {
+      "from": "source:u000003",
+      "to": "scene:s_leaf"
+    },
+    {
+      "from": "source:u000004",
+      "to": "scene:s_room"
+    },
+    {
+      "from": "source:u000005",
+      "to": "scene:s_rail"
+    },
+    {
+      "from": "source:u000006",
+      "to": "scene:s_rail"
+    },
+    {
+      "from": "source:u000007",
+      "to": "scene:s_lane"
+    },
+    {
+      "from": "source:u000008",
+      "to": "scene:s_lane"
+    },
+    {
+      "from": "source:u000009",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000010",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000011",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000012",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000013",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000014",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000015",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000016",
+      "to": "scene:s_gate"
+    },
+    {
+      "from": "source:u000017",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000018",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000019",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000020",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000021",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000022",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000023",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000024",
+      "to": "scene:s_study"
+    },
+    {
+      "from": "source:u000025",
+      "to": "scene:s_letter"
+    },
+    {
+      "from": "source:u000026",
+      "to": "scene:s_letter"
+    },
+    {
+      "from": "source:u000027",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "source:u000028",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "source:u000029",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "source:u000030",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "source:u000031",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "source:u000032",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "source:u000033",
+      "to": "scene:s_versions"
+    },
+    {
+      "from": "source:u000034",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "source:u000035",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "source:u000036",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "source:u000037",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "source:u000038",
+      "to": "scene:s_times"
+    },
+    {
+      "from": "source:u000039",
+      "to": "scene:s_return"
+    },
+    {
+      "from": "source:u000040",
+      "to": "scene:s_return"
+    },
+    {
+      "from": "source:u000041",
+      "to": "scene:s_leaf"
+    },
+    {
+      "from": "source:u000042",
+      "to": "scene:s_room"
+    },
+    {
+      "from": "task:art",
+      "to": "task:package"
+    },
+    {
+      "from": "task:audio",
+      "to": "task:package"
+    },
+    {
+      "from": "task:controls",
+      "to": "task:package"
+    },
+    {
+      "from": "task:engine",
+      "to": "task:package"
+    }
+  ]
+}

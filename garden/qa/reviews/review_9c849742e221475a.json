@@ -1,0 +1,51 @@
+{
+  "id": "review_9c849742e221475a",
+  "kind": "release",
+  "scope": "full",
+  "result": "pass",
+  "reviewer": {
+    "type": "agent",
+    "name": "linux-distribution-reviewer"
+  },
+  "snapshot_id": "snap_0d8a5c1ce664dc9f114b",
+  "evidence_paths": [
+    "qa/package/release-inspection.md",
+    "qa/package/package-test.json",
+    "qa/package/first-launch.log",
+    "qa/package/package-tests.log",
+    "qa/package/reopened-bookmarks.log",
+    "qa/package/restored-collation.png",
+    "qa/package-desktop/README.md",
+    "qa/package-desktop/package-sha256.txt",
+    "qa/package-desktop/auto-after-3s.png",
+    "qa/package-desktop/auto-after-6s.png",
+    "qa/package-desktop/exit-confirm.png",
+    "qa/tool-runs/run_71a056218e5e4c4a.json"
+  ],
+  "evidence_sha256": {
+    "qa/package/release-inspection.md": "0b4e35e9bb97048678b26a527720d4bf49f19beed8cc73c1b1789193dda5fdb7",
+    "qa/package/package-test.json": "d33be5e1915eb022f06af77b622cceb27dc303df2ec22790ae7ff661ecc56f06",
+    "qa/package/first-launch.log": "dcd806651ce3c803351f678331ace681eb291d528a7af99cc3fb787e603264be",
+    "qa/package/package-tests.log": "d8f631df5e6b89065dbbc1c8fb60bf7ab98514705add99b5d947847393be53cc",
+    "qa/package/reopened-bookmarks.log": "084f4bac234373093d6f50292bc02abe647fea1350c29a3c094f63b23ec60784",
+    "qa/package/restored-collation.png": "5d33547ffbf8b0ad854b64159f39b00bf0527242233dae09e3ac9fc3fe22f3ef",
+    "qa/package-desktop/README.md": "0fc80306ee4cea45e27a2723304b0184b320eae28f9899904f7c5cd716d2146b",
+    "qa/package-desktop/package-sha256.txt": "e1ef54609302fd883d88e9596898f564265fb0c22704ffec71993908171cf82f",
+    "qa/package-desktop/auto-after-3s.png": "b0323a97eaef37bcfb6ccdd0f6810e65c269d0fcd56ae86f1e4aa616e85bff71",
+    "qa/package-desktop/auto-after-6s.png": "9bef9a8080335ea767a178b89cbeab5efa5ba4401b1bea58153d4790140bc714",
+    "qa/package-desktop/exit-confirm.png": "9d764f0deef106c1060ea3b2c094a700abd3082fe49728fd3ff5c9a03916da64",
+    "qa/tool-runs/run_71a056218e5e4c4a.json": "7c7f83d742047b78272d7e6d8ed1e8fc7c2fb6f5838d1bec0ffddc5845ca324d"
+  },
+  "methods": [
+    "release_inspection",
+    "runtime_interaction",
+    "automated_check",
+    "core_interaction_testing"
+  ],
+  "observations": [
+    "Launched ForkingPaths.sh normally in a 1280 by 720 X11 window; the title leaf advanced to the dedication and then the historical citation with automatic reading enabled and no dismissal input, and confirming exit closed the process.",
+    "Compared the 29 editable game files with a clean extraction and exercised its own runtime in three fresh processes. The final restart loaded the dedication note and the side-by-side manuscript from their respective saved positions."
+  ],
+  "findings": "# Linux distribution inspection\n\nThe reviewed artifact is the 64,947,720-byte tarball identified in package-test.json. The SDK-bound lint, engine test, and distribution receipts use the same project snapshot. The package includes its own x86_64 Linux runtime, the Ren'Py license under renpy/, and the Noto font license beside the fonts. Inspection found no original EPUB, private project records, prior saved games, persistent reader state, test traces or security tokens in the tarball. Runtime bytecode and build information are present as expected.\n\nUnpacked into a fresh directory, the package reproduced all 29 editable game files byte for byte. Its own executable ran three times against one new profile. The first session started without Continue and ordinary skip stopped on the first unread telephone line. The second covered reading preferences, large-text layout, the German historian and testimony frames, original notes, the bookshelf encounter, record playback and mute, bookmarks, rollback, both manuscript readings, the last confession, credits and menu return. The third session restored the dedication from the first slot and Yu's reflection after the shared refrain from the second slot. The expected note or comparison became available in each restored context. The separate logs report eight, 47 and eight passing assertions. Intentional per-process filters account for skipped tests in each individual log.\n\nThe reviewer inspected the actual frame of the reopened manuscript comparison: both accounts remain side by side above the shared ending, and its close button is visible. The large-font testimony frame preserves the iron bed above the reading panel and separates the four rendered lines from the navigation strip. The first unread telephone line and final credits are present in their respective frames. A fourth, regular graphical launch confirmed automatic advances with no intervening input, two distinct Chinese confirmations, and a successful exit. See ../package-desktop/README.md and its original frames.\n\nThis is an agent inspection of the self-contained Linux package. Audio transport assertions and the dummy output driver used by the package suite establish no listening judgment. This record does not waive the independent audiovisual, literary, full-playthrough or human-review requirements of the wider project.",
+  "created_at": "2026-12-09T10:41:48+00:00"
+}

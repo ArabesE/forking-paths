@@ -1,0 +1,21 @@
+init python:
+    import json as qa_json
+    import os as qa_os
+    def inspect_leaf(mode, index, expected):
+        screen = renpy.get_screen("say")
+        text = screen.scope["what"].replace("[[", "[")
+        if text != expected.replace("[[", "["):
+            raise Exception("Wrong passage at " + index + ": " + text)
+        widget = renpy.get_widget("say", "what")
+        window = renpy.get_widget("say", "window")
+        width_limit = widget.style.xmaximum or 1280
+        rendered = renpy.render(widget, width_limit, 720, 1.0, 1.0)
+        width, height = rendered.get_size()
+        wy = window.get_placement()[1] or 0
+        _, y, _, anchor, _, offset, _ = widget.get_placement()
+        top = wy + (y or 0) + (offset or 0) - height * (anchor or 0)
+        row = dict(leaf=index, text=text, width=width, height=height,
+                   top=top, bottom=top+height, note=folio_note, compare=folio_compare)
+        path = qa_os.path.join(config.basedir, "leaf-" + mode + ".jsonl")
+        with open(path, "a", encoding="utf-8") as stream:
+            stream.write(qa_json.dumps(row, ensure_ascii=False) + "\n")

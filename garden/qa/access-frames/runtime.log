@@ -1,0 +1,58 @@
+2026-12-09 10:31:37 UTC
+Linux-6.18.64-x86_64-with-glibc2.41
+Ren'Py 8.6.2.26112614
+
+Early init took 137 ms
+Loading error handling took 85 ms
+Loading script took 1873 ms
+Loading save slot metadata took 20 ms
+Loading persistent took 13 ms
+Running init code took 131 ms
+Loading analysis data took 0 ms
+Analyze and compile ATL took 24 ms
+Reloading save slot metadata took 1 ms
+Backing up script files to '/tmp/garden-access-check/profile/backups/project':
+Dump and make backups took 3 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 109 ms
+Creating interface object took 1 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+While loading screen cache bytecode.
+Traceback (most recent call last):
+  File "/tmp/renpy-8.6.2-sdk/renpy/sl2/slast.py", line 2789, in load_cache
+    with renpy.loader.load(CACHE_FILENAME) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/renpy-8.6.2-sdk/renpy/loader.py", line 759, in load
+    raise FileNotFoundError("Couldn't find file '%s'." % name)
+FileNotFoundError: Couldn't find file 'cache/screens.rpyb'.
+Load screen analysis took 2 ms
+Analyze screens took 42 ms
+Save screen analysis took 41 ms
+Save pyanalysis took 6 ms
+Save bytecode took 34 ms
+Running _start took 1 ms
+Interface start took 559 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1440, 900)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'Mesa'
+Renderer: 'llvmpipe (LLVM 19.1.7, 256 bits)'
+Version: '4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1'
+Shading language version: '4.50'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1440, 'current_h': 900, 'refresh_rate': 0.0, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1280, 720) physical=(1280, 720) drawable=(1280, 720)
+Maximum texture size: 4096x4096
+Could not open 'cache/shaders.txt':
+Screen sizes: virtual=(1280, 720) physical=(960, 540) drawable=(960, 540)
+Maximum texture size: 4096x4096
+Resize event: <Event(518-WINDOWRESIZED data1=960, data2=540, mod=0, window=<renpy.pygame.display.Window object at 0x7fa6ebbbb010>, x=960, y=540)>
+Cleaning stores took 0 ms
+Load screen analysis took 56 ms
+Analyze screens took 0 ms
+Running _start took 6 ms

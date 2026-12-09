@@ -1,0 +1,133 @@
+{
+  "masters": [
+    {
+      "id": "gate",
+      "method": "ImageGen",
+      "operation": "exec-1fd3bdd0-a76f-4217-876f-1c31fa7176af",
+      "path": "assets/masters/gate.png",
+      "reference": null,
+      "sha256": "6af0de935a4adf5791665bec32e38a0ddefbf582b4b7c94d916479b2cccaf1bb"
+    },
+    {
+      "id": "folio",
+      "method": "ImageGen",
+      "operation": "exec-eacc77e9-9cb9-403a-87c9-c693226def6c",
+      "path": "assets/masters/folio.png",
+      "reference": "gate",
+      "sha256": "c025aa4a0b3f72578ae01aa792430cf80c881ba5c65e992603eddb5e719a54d4"
+    },
+    {
+      "id": "room-v1",
+      "method": "ImageGen",
+      "operation": "exec-e09b816e-22b8-4e8e-83bf-d1e39a5c9c70",
+      "path": "assets/masters/room-v1.png",
+      "reference": "gate",
+      "sha256": "1e298fbd7b8a09b235f5e8835ad8d9a99f46f5b239821a17a091f81afefd5128"
+    },
+    {
+      "id": "room",
+      "method": "ImageGen",
+      "operation": "exec-38c504e9-0426-4861-8dd6-5f262f1766bc",
+      "path": "assets/masters/room.png",
+      "reference": "room-v1",
+      "sha256": "f263ae16fb8d2e7c9275e64ce1472347459de88b410a95f05ad446c94f9e8da4"
+    },
+    {
+      "id": "rail",
+      "method": "ImageGen",
+      "operation": "exec-d97f2eb8-cda1-45a4-a481-67917cffc243",
+      "path": "assets/masters/rail.png",
+      "reference": "gate",
+      "sha256": "42b572bfc4932d3aa1116dd3daafcc85a3668b4c7da3fc53a80c4ff504ad74f8"
+    },
+    {
+      "id": "path-v1",
+      "method": "ImageGen",
+      "operation": "exec-272d1c75-d942-4916-9d50-7b06f1257f6f",
+      "path": "assets/masters/path-v1.png",
+      "reference": "gate",
+      "sha256": "57d5f08301e257574228f6f8a0d3e4fc7fa05190f08ff1340eb3e8fd7fb80f2b"
+    },
+    {
+      "id": "path",
+      "method": "ImageGen",
+      "operation": "exec-721a57eb-acb3-47ce-b704-3e5cd7740ded",
+      "path": "assets/masters/path.png",
+      "reference": "path-v1",
+      "sha256": "709b5d1394c14cde27ceeb890f63f535cdd4d3f261244e9f7cb65179a4fab7bc"
+    },
+    {
+      "id": "study",
+      "method": "ImageGen",
+      "operation": "exec-c7f46732-58f6-4479-9c77-9b4e241644d0",
+      "path": "assets/masters/study.png",
+      "reference": "gate",
+      "sha256": "f8438d6b67ce1cbe636da5814625ed38ab196ab9b22dfe7118b1016e44f64584"
+    },
+    {
+      "id": "reading",
+      "method": "ImageGen",
+      "operation": "exec-b9877886-68ed-4d63-9389-d9143e721c29",
+      "path": "assets/masters/reading.png",
+      "reference": "study",
+      "sha256": "8202b6ad9920732aa5f42d480a25b4acebc2869a465586d90ba54c41cb048377"
+    },
+    {
+      "id": "turn",
+      "method": "ImageGen",
+      "operation": "exec-7ee80854-4038-4680-9781-373b8f664c49",
+      "path": "assets/masters/turn.png",
+      "reference": "study",
+      "sha256": "8f8f5150fa3653b5bb69fcf65dc608e2de13304232f71d936b891fd40bb38e9e"
+    },
+    {
+      "id": "letter",
+      "method": "ImageGen",
+      "operation": "exec-dac36a1f-e1a5-4cbb-9041-147ca50010ce",
+      "path": "assets/masters/letter.png",
+      "reference": "study",
+      "sha256": "aa11b6058452c9b49c9dd5e9e681015b23c2bd4e42fad0e2fa63783472914049"
+    },
+    {
+      "id": "window",
+      "method": "ImageGen",
+      "operation": "exec-00abb0a4-2055-49b2-9fdb-d06414e0bc1c",
+      "path": "assets/masters/window.png",
+      "reference": "study",
+      "sha256": "95c395fb73ebce3a200a1c03eab74caf7f5423819cd2514f90eb69284f7ef943"
+    },
+    {
+      "id": "empty",
+      "method": "ImageGen",
+      "operation": "exec-fbedae39-00f5-472a-9ae4-3c71317686d8",
+      "path": "assets/masters/empty.png",
+      "reference": "study",
+      "sha256": "815dc82541572ec3a769a4f63cc1f9dae62b9d86097a3d93f0ff4dfaf574c910"
+    },
+    {
+      "id": "inventory",
+      "method": "ImageGen",
+      "operation": "exec-4d663285-3415-4c3c-88d5-81bb9bcab656",
+      "path": "assets/masters/inventory.png",
+      "reference": "room-v1",
+      "sha256": "3898565e2edc80fbd50a777840aa3e23f0b8858b370b12280d38e9c94fd00f26"
+    }
+  ],
+  "exports": {
+    "folio": "folio",
+    "room": "room",
+    "inventory": "inventory",
+    "rail": "rail",
+    "approach": "path-v1",
+    "path": "path",
+    "gate": "gate",
+    "shelves": "study",
+    "study": "study",
+    "turn": "turn",
+    "letter": "letter",
+    "reading": "reading",
+    "window": "window",
+    "empty": "empty"
+  },
+  "exporter": "tools/export_art.py"
+}

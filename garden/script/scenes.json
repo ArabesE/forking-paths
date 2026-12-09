@@ -1,0 +1,298 @@
+{
+  "characters": [],
+  "variables": {},
+  "scenes": [
+    {
+      "id": "s_leaf",
+      "source_units": [
+        "u000001",
+        "u000002",
+        "u000003",
+        "u000041"
+      ],
+      "purpose": "A dedication opens onto a military citation; a missing beginning interrupts the promise of evidence.",
+      "knowledge": {
+        "world": [
+          "The printed historian blames the rain."
+        ],
+        "characters": {
+          "yu": [
+            "The contradiction with the deposition has not been resolved."
+          ]
+        },
+        "player": [
+          "The contradiction with the deposition has not been resolved."
+        ],
+        "presentation": [
+          "Do not show the city, newspaper headline or prisoner."
+        ]
+      },
+      "beats": [],
+      "next": "s_room",
+      "ending": false
+    },
+    {
+      "id": "s_room",
+      "source_units": [
+        "u000004",
+        "u000042"
+      ],
+      "purpose": "Hold the first-person correction, the insulting imagined face and the long inventory before a plan takes shape.",
+      "knowledge": {
+        "world": [
+          "Madden answered a telephone at Runeberg’s address."
+        ],
+        "characters": {
+          "yu": [
+            "Yu guesses what happened; a purported editor disputes him."
+          ]
+        },
+        "player": [
+          "Yu guesses what happened; a purported editor disputes him."
+        ],
+        "presentation": [
+          "Keep the plan and contact unnamed."
+        ]
+      },
+      "beats": [],
+      "next": "s_rail",
+      "ending": false
+    },
+    {
+      "id": "s_rail",
+      "source_units": [
+        "u000005",
+        "u000006"
+      ],
+      "purpose": "An escape changes tense and morality. Forty minutes become proof of an extravagant private theory of courage.",
+      "knowledge": {
+        "world": [
+          "Madden misses the train."
+        ],
+        "characters": {
+          "yu": [
+            "Yu imagines his action as already complete."
+          ]
+        },
+        "player": [
+          "Yu imagines his action as already complete."
+        ],
+        "presentation": [
+          "No map to his ultimate objective."
+        ]
+      },
+      "beats": [],
+      "next": "s_lane",
+      "ending": false
+    },
+    {
+      "id": "s_lane",
+      "source_units": [
+        "u000007",
+        "u000008"
+      ],
+      "purpose": "The child’s directions turn pursuit into an expansive, suspensive walk and the distant music becomes familiar.",
+      "knowledge": {
+        "world": [
+          "The road descends and divides."
+        ],
+        "characters": {
+          "yu": [
+            "Yu recognizes Chinese music late."
+          ]
+        },
+        "player": [
+          "Yu recognizes Chinese music late."
+        ],
+        "presentation": [
+          "Hold the source of the music beyond the iron gate."
+        ]
+      },
+      "beats": [],
+      "next": "s_gate",
+      "ending": false
+    },
+    {
+      "id": "s_gate",
+      "source_units": [
+        "u000009",
+        "u000010",
+        "u000011",
+        "u000012",
+        "u000013",
+        "u000014",
+        "u000015",
+        "u000016"
+      ],
+      "purpose": "A lantern and two people talking past each other convert an intrusion into an invitation.",
+      "knowledge": {
+        "world": [
+          "A tall host speaks Chinese."
+        ],
+        "characters": {
+          "yu": [
+            "The host mistakes the intention behind the visit."
+          ]
+        },
+        "player": [
+          "The host mistakes the intention behind the visit."
+        ],
+        "presentation": [
+          "Let the lamp arrive before describing the host."
+        ]
+      },
+      "beats": [],
+      "next": "s_study",
+      "ending": false
+    },
+    {
+      "id": "s_study",
+      "source_units": [
+        "u000017",
+        "u000018",
+        "u000019",
+        "u000020",
+        "u000021",
+        "u000022",
+        "u000023",
+        "u000024"
+      ],
+      "purpose": "A real conversation can now delay an irreversible decision. A cupboard refuses to yield the expected model.",
+      "knowledge": {
+        "world": [
+          "Albert owns Chinese manuscripts and has studied Yu’s ancestor."
+        ],
+        "characters": {
+          "yu": [
+            "Yu expects a carved maze and Albert proposes an invisible one."
+          ]
+        },
+        "player": [
+          "Yu expects a carved maze and Albert proposes an invisible one."
+        ],
+        "presentation": [
+          "No overhead maze diagram or ammunition close-up."
+        ]
+      },
+      "beats": [],
+      "next": "s_letter",
+      "ending": false
+    },
+    {
+      "id": "s_letter",
+      "source_units": [
+        "u000025",
+        "u000026"
+      ],
+      "purpose": "A piece of faded grid paper turns two projects into one. Repetition lets Yu and the reader attend to the qualification.",
+      "knowledge": {
+        "world": [
+          "The letter says some futures."
+        ],
+        "characters": {
+          "yu": [
+            "Albert proposes a temporal interpretation after testing other answers."
+          ]
+        },
+        "player": [
+          "Albert proposes a temporal interpretation after testing other answers."
+        ],
+        "presentation": [
+          "Let the reader see his earlier false starts."
+        ]
+      },
+      "beats": [],
+      "next": "s_versions",
+      "ending": false
+    },
+    {
+      "id": "s_versions",
+      "source_units": [
+        "u000027",
+        "u000028",
+        "u000029",
+        "u000030",
+        "u000031",
+        "u000032",
+        "u000033"
+      ],
+      "purpose": "The two accounts converge in one victory, and an absent word becomes a riddle about chess.",
+      "knowledge": {
+        "world": [
+          "The two army accounts are read in the room."
+        ],
+        "characters": {
+          "yu": [
+            "Yu feels his ancestor returned to him by a foreigner."
+          ]
+        },
+        "player": [
+          "Yu feels his ancestor returned to him by a foreigner."
+        ],
+        "presentation": [
+          "Offer comparison after the second account; keep the riddle answer concealed."
+        ]
+      },
+      "beats": [],
+      "next": "s_times",
+      "ending": false
+    },
+    {
+      "id": "s_times",
+      "source_units": [
+        "u000034",
+        "u000035",
+        "u000036",
+        "u000037",
+        "u000038"
+      ],
+      "purpose": "An embrace of all possibilities gives way to a single man on the path and Yu’s misleading request.",
+      "knowledge": {
+        "world": [
+          "Madden is approaching the house."
+        ],
+        "characters": {
+          "yu": [
+            "Yu experiences many invisible versions of himself and Albert."
+          ]
+        },
+        "player": [
+          "Yu experiences many invisible versions of himself and Albert."
+        ],
+        "presentation": [
+          "Do not turn a subjective multitude into factual strangers."
+        ]
+      },
+      "beats": [],
+      "next": "s_return",
+      "ending": false
+    },
+    {
+      "id": "s_return",
+      "source_units": [
+        "u000039",
+        "u000040"
+      ],
+      "purpose": "Repeat the physical turn to the drawer. Let a name explain the dispatch while regret exceeds the explanation.",
+      "knowledge": {
+        "world": [
+          "Yu kills Albert and the newspaper reaches Berlin."
+        ],
+        "characters": {
+          "yu": [
+            "Yu claims no one can know his remorse."
+          ]
+        },
+        "player": [
+          "Yu claims no one can know his remorse."
+        ],
+        "presentation": [
+          "No alternative ending or moral score."
+        ]
+      },
+      "beats": [],
+      "next": null,
+      "ending": true
+    }
+  ]
+}

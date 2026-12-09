@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "forking-paths",
+  "title": "小径分岔的花园",
+  "language": "zh-Hans",
+  "scope": "full",
+  "authoring_mode": "renpy-native",
+  "engine": "renpy",
+  "engine_version": "8.6.2.26112614",
+  "targets": [
+    "Linux x86_64"
+  ],
+  "entry_scene": "s_leaf",
+  "required_audio": true,
+  "audio_mode": "sound",
+  "public_release": false,
+  "ui_status": "designed",
+  "font_asset": "notoserifsc",
+  "native_scene_map": {
+    "s_leaf": "game/story.rpy",
+    "s_room": "game/story.rpy",
+    "s_rail": "game/story.rpy",
+    "s_lane": "game/story.rpy",
+    "s_gate": "game/story.rpy",
+    "s_study": "game/story.rpy",
+    "s_letter": "game/story.rpy",
+    "s_versions": "game/story.rpy",
+    "s_times": "game/story.rpy",
+    "s_return": "game/story.rpy"
+  },
+  "additional_inputs": [
+    "tools",
+    "design/research.md",
+    "design/recensions/game/study.rpy",
+    "design/recensions/game/leaf.otf"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "engine": "renpy",
+  "source": "https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdk.tar.bz2",
+  "verification": "Downloaded over HTTPS from the SDK link on the official release page. Compared the full archive SHA-256 to the SHA-256 entry in checksums.txt served by the same origin. The archive matched. No independent PGP signature verification was performed. The unpacked launcher returned 8.6.2.26112614.",
+  "sha256": "7a687929dc1db3672c92f2f2d950629ea0651dd72677d2e2fd1b59bfdbec7406",
+  "checksum_url": "https://www.renpy.org/dl/8.6.2/checksums.txt",
+  "tested_engine_binary": "lib/py3-linux-x86_64/renpy",
+  "platform": "Debian GNU/Linux 13 x86_64"
+}

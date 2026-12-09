@@ -1,0 +1,10 @@
+init 100 python:
+    import os, json
+    def access_probe():
+        live = renpy.get_screen("say")
+        screens = [name for name in ("main_menu","preferences","history","folio_compare_sheet","folio_note_sheet","colophon","save","load","confirm") if renpy.get_screen(name)]
+        record = dict(screens=screens, what=live.scope.get("what","") if live else "", note=folio_note, compare=folio_compare, large=persistent.folio_large, virtual=(config.screen_width,config.screen_height), physical=renpy.get_physical_size())
+        with open("/tmp/garden-access-check/state.tmp","w",encoding="utf-8") as stream:
+            json.dump(record,stream,ensure_ascii=False)
+        os.replace("/tmp/garden-access-check/state.tmp","/tmp/garden-access-check/state.json")
+    config.periodic_callbacks.append(access_probe)

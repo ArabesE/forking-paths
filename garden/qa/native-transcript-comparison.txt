@@ -1,0 +1,2 @@
+Matched 42 XHTML blocks to 136 reading beats and two marginal notes.
+Punctuation, repeated quotations, embedded ideographs and emphasis spans match.

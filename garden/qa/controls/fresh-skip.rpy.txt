@@ -1,0 +1,21 @@
+# Run in a disposable copy without local or user saves or persistent seen data.
+testcase fresh_skip:
+    assert "开始阅读"
+    assert not "接续前读"
+    click "开始阅读"
+    advance until "证言记录缺了前两页"
+    assert eval not preferences.skip_unseen
+    assert eval not Skip().get_sensitive()
+    keysym "rollback"
+    assert "青岛大学前英语教师"
+    assert eval Skip().get_sensitive()
+    click "快进"
+    pause until eval not renpy.is_skipping()
+    assert "我挂上电话听筒"
+    assert eval not Skip().get_sensitive()
+    click "自动"
+    assert eval preferences.afm_enable
+    click "自动"
+    assert eval not preferences.afm_enable
+    click "下一段"
+    assert "马登在维克多"

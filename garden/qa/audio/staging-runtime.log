@@ -1,0 +1,70 @@
+2026-12-09 10:27:00 UTC
+Linux-6.18.64-x86_64-with-glibc2.41
+Ren'Py 8.6.2.26112614
+
+Early init took 110 ms
+Loading error handling took 28 ms
+Loading script took 91 ms
+Loading save slot metadata took 18 ms
+Loading persistent took 0 ms
+Running init code took 39 ms
+Loading analysis data took 5 ms
+Analyze and compile ATL took 1 ms
+Reloading save slot metadata took 2 ms
+Backing up script files to '/tmp/garden-sound-saves/backups/garden-sound-stage':
+Dump and make backups took 1 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 51 ms
+Creating interface object took 0 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 0 ms
+Analyze screens took 9 ms
+Save screen analysis took 34 ms
+Save pyanalysis took 0 ms
+Save bytecode took 46 ms
+
+[rpytest] Starting test run
+[rpytest] Platform:      Linux-6.18.64-x86_64-with-glibc2.41
+[rpytest] Python:        3.12.8
+[rpytest] Ren'Py:        Ren'Py 8.6.2.26112614
+[rpytest] Game Version:  1.0
+
+[rpytest] [exc] + global
+Running _start took 4 ms
+Interface start took 562 ms
+
+Initializing gl2 renderer:
+primary display bounds: (0, 0, 1280, 800)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'Mesa'
+Renderer: 'llvmpipe (LLVM 19.1.7, 256 bits)'
+Version: '4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1'
+Shading language version: '4.50'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1280, 'current_h': 800, 'refresh_rate': 0.0, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1280, 720) physical=(1280, 720) drawable=(1280, 720)
+Maximum texture size: 4096x4096
+Screen sizes: virtual=(1280, 720) physical=(1280, 720) drawable=(1280, 720)
+Maximum texture size: 4096x4096
+[rpytest] [exc]   - audio_sequence
+[rpytest] [exc]   - audio_sequence (27.241 s)
+
+[rpytest] Test outcomes (Detailed)
+[rpytest] PASSED  global               - (30.145 s)
+[rpytest]   PASSED  audio_sequence       - (27.241 s)
+
+====================
+
+[rpytest] Test outcomes (Summary)
+[rpytest] Test suites:     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Test cases :     4 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     3 skipped |     0 not run
+[rpytest] Test hooks :     1 |     1 passed |     0 xfailed |     0 failed |     0 xpassed |     0 skipped |     0 not run
+[rpytest] Assertions :     9 |     9 passed |     0 xfailed |     0 failed |     0 xpassed | 
+
+[rpytest] Time: 30.146 s
+[rpytest] Status: PASSED 
+

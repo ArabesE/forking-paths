@@ -1,0 +1,18 @@
+{
+  "art/shelves.webp": "dce32f92298e90cd0afcc38f03ecfcf5d4ddd67e6c7ed32326ee2a0576d5062c",
+  "art/gate.webp": "66fce03192f8e788a91ef436d13158c14b1fd76bff0f5a6950e4e33605e44b94",
+  "art/approach.webp": "ec621cd575e6f688699e9e08e7053ff0c345ad19e9bede72fbd137821a8d18ca",
+  "art/rail.webp": "28e7e3aca9a5fe5fe73e57baf701dc31fde0bc4e2d9fefe34c86bdd21578b78c",
+  "art/window.webp": "6d3b1e5a5a2af0f156d25f869f18457fc374dbb59ab51ea0e06d24ef4d7dd420",
+  "art/turn.webp": "9b355a774c69402a217685216f79dc522885bdde3e3ef225487d8ef25cf18add",
+  "art/room.webp": "690f2d98723fde45318e9d0cb06855269720433f48ce178d28f6a98afafdfe89",
+  "art/reading.webp": "37814ec2347dca87f9c46ef24e6756ce9606cd14524f49fd5675c0004730d1e0",
+  "art/letter.webp": "1b1764a3f948c38828609c8f0fde98ce2551eccdf039cdb0dcd2791b1c364d96",
+  "art/empty.webp": "bbfc068de839ce8b02d243d3379f09d2efc0b611a9617934cf981ed15776e146",
+  "art/folio.webp": "50587ea6126263bcc1feef92163e50f7b2b588346dd15df5034af3bbb84e6efa",
+  "art/study.webp": "d2ff69c047676ca691ffe989a792323aa6781ec5765e45558057c345a81c3382",
+  "art/path.webp": "437c4e532eb98791664e811326b22143d784731f21e99b99d4c84dbe0a65ef5d",
+  "art/inventory.webp": "63d41db800de33347a5c6d2e8ef345721de4e51805f1171adc908c76c1be9bba",
+  "story.rpy": "2371f0a62059e71b27e6a6fd3554bb1e93b099668bd0b4b07b80783cb053364d",
+  "folio.rpy": "685436d58f005edd580918373f3b6878807f1a1133f2c0fc9b3c8262dc5ffb5d"
+}

@@ -1,0 +1,86 @@
+{
+  "ok": false,
+  "errors": [
+    "Gate production: current audio review with appropriate scope is missing."
+  ],
+  "warnings": [
+    "Native mode: Python checks do not prove native control flow, text coverage or runtime behavior. Inspect and run the actual engine."
+  ],
+  "metrics": {
+    "source_units": 42,
+    "read_units": 42,
+    "reviewed_coverage_units": 42,
+    "scenes": 10,
+    "reachable_scenes": 10,
+    "assets": 21,
+    "approved_assets": 16,
+    "tasks": 8,
+    "state_exploration": "not_run"
+  },
+  "invalid_runs": [
+    {
+      "file": "run_75e06bcf78ca4529.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_2e8e41d1d4d5432d.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_71a056218e5e4c4a.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_e5873608cf9a4ddf.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_b7b2102c7c534a10.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    },
+    {
+      "file": "run_63de8caf6dce4206.json",
+      "reason": "execution did not complete successfully"
+    },
+    {
+      "file": "run_d058db49aa294c6b.json",
+      "reason": "execution does not concern the unchanged current inputs"
+    }
+  ],
+  "stage": "production",
+  "invalid_reviews": [
+    {
+      "file": "review_0df6da44d8ce4804.json",
+      "reason": "evidence changed or was never hashed: direction/creative-direction.md"
+    },
+    {
+      "file": "review_37824254aae348cf.json",
+      "reason": "evidence changed or was never hashed: qa/package/release-inspection.md"
+    },
+    {
+      "file": "review_6a4fa04c25a54048.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
+      "file": "review_9c849742e221475a.json",
+      "reason": "evidence changed or was never hashed: qa/package/release-inspection.md"
+    },
+    {
+      "file": "review_a0e942526c244a76.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    },
+    {
+      "file": "review_c510d16116404fa5.json",
+      "reason": "evidence changed or was never hashed: qa/script-editorial-review.md"
+    },
+    {
+      "file": "review_c7051fd335144c29.json",
+      "reason": "not a current pass"
+    },
+    {
+      "file": "review_eb6f924e98a74de6.json",
+      "reason": "reviewed inputs changed after the snapshot"
+    }
+  ],
+  "human_playtest_verified": false
+}

@@ -1,0 +1,74 @@
+{
+  "package": "ForkingPaths-1.0-linux-x86_64.tar.bz2",
+  "sha256": "0f6cde28f17562ca800b41dd501166f6467d8fa87bd0b4611e8be5fb3e66f834",
+  "entry": "ForkingPaths-1.0-linux-x86_64/ForkingPaths.sh",
+  "matched_game_files": [
+    "art/approach.webp",
+    "art/empty.webp",
+    "art/folio.webp",
+    "art/gate.webp",
+    "art/inventory.webp",
+    "art/letter.webp",
+    "art/path.webp",
+    "art/rail.webp",
+    "art/reading.webp",
+    "art/room.webp",
+    "art/shelves.webp",
+    "art/study.webp",
+    "art/turn.webp",
+    "art/window.webp",
+    "audio/air_lane.ogg",
+    "audio/disc_far.ogg",
+    "audio/disc_near.ogg",
+    "audio/room_rail.ogg",
+    "audio/room_study.ogg",
+    "audio_tests.rpy",
+    "distribution.rpy",
+    "folio.rpy",
+    "folio_tests.rpy",
+    "fonts/LICENSE-Noto.txt",
+    "fonts/NotoSansSC.otf",
+    "fonts/NotoSerifSC.otf",
+    "reading_tests.rpy",
+    "story.rpy",
+    "tl/schinese/common.rpy"
+  ],
+  "exit_code": 0,
+  "display_driver": "offscreen",
+  "audio_driver": "dummy",
+  "process_runs": [
+    {
+      "arguments": [
+        "<extracted package directory>",
+        "test",
+        "fresh_reader_controls",
+        "--overwrite-screenshots"
+      ],
+      "flags": {
+        "FORKING_PATHS_FRESH_PROFILE": "1"
+      },
+      "log": "first-launch.log"
+    },
+    {
+      "arguments": [
+        "<extracted package directory>",
+        "test",
+        "--overwrite-screenshots"
+      ],
+      "flags": {},
+      "log": "package-tests.log"
+    },
+    {
+      "arguments": [
+        "<extracted package directory>",
+        "test",
+        "reopened_bookmarks",
+        "--overwrite-screenshots"
+      ],
+      "flags": {
+        "FORKING_PATHS_REOPEN_PROFILE": "1"
+      },
+      "log": "reopened-bookmarks.log"
+    }
+  ]
+}

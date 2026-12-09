@@ -1,0 +1,1 @@
+game/tl/schinese/common.rpy is the Simplified Chinese common-interface translation shipped in launcher/game/tl/schinese/common.rpy in the official Ren'Py 8.6.2 SDK. RenPy.txt is the upstream SDK license notice. The font notice is included in game/fonts/LICENSE-Noto.txt. Provenance for independently created imagery and sound is in assets/registry.json and assets/art-lineage.json.

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.rpyc
+*.rpyb
+**/game/saves/
+**/game/cache/
+**/.desktop-build.lock
+/garden/log.txt
+/garden/errors.txt
+/garden/traceback.txt

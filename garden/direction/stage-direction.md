@@ -1,0 +1,7 @@
+# Performing a deposition
+
+Begin with the printed leaf. Keep the field dark across the ellipsis and the first disputed attribution, then admit the iron bed and window when Yu enters the room. The train window appears for the platform inventory. Rail motion starts at the departure sentence and falls away as the train stops. A lane opens at the descent; the distant record enters only with the first heard notes. At the gate the bearer stays in the tree shadows.
+
+The study is the stable place to which the image can return. Keep the same bearings for the window, cabinet and the speaking man. His face may be seen in the light after the encounter outside, where Yu could not see it. Let an independent reading pose carry the two accounts, and let the same cabinet gesture carry two different intentions. Show the pink grid when Albert brings the letter out; do not furnish an imagined Chinese maze. Move the record closer on the turntable line. Leave the scholar's speech unvoiced. On Yu’s second sensation of a crowd, quiet the room without displaying people the witness says were invisible. The person in the yellow-black garden is permitted only on the recognition beat.
+
+The ordinary advance determines each cue boundary. There is no countdown. Neither the reader's speed nor a simulated bullet determines the time of the death. Give the final sentence to the reader for as long as it takes. Finish on the colophon, then return to the opening.
