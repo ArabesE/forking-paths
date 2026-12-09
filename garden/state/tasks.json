@@ -60,7 +60,7 @@
       "outputs": [
         "direction/engine-provenance.json"
       ],
-      "evidence": "Official SDK receipts, final browser opening and deployed version 3 are in qa/sites-browser/published-candidate and qa/sites-release.json."
+      "evidence": "The official SDK receipts, browser opening and export hash are in qa/sites-browser/published-candidate."
     },
     {
       "id": "review",
@@ -82,7 +82,7 @@
         "release/ForkingPaths-1.0-web.zip",
         "release/README.md"
       ],
-      "evidence": "Official SDK receipts, final browser opening and deployed version 3 are in qa/sites-browser/published-candidate and qa/sites-release.json."
+      "evidence": "The official SDK receipts, browser opening and export hash are in qa/sites-browser/published-candidate."
     },
     {
       "id": "public_reader",

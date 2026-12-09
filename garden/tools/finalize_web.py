@@ -1,4 +1,4 @@
-"""Finalize the official SDK export for Sites without changing narrative or media."""
+"""Finalize the official SDK export for static hosting without changing narrative or media."""
 import argparse
 import hashlib
 import io
@@ -135,7 +135,7 @@ def main():
     hashes = {p.relative_to(root).as_posix(): file_digest(p) for p in files}
     identity = hashlib.sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest()
     (root / "pwa_catalog.json").write_text(json.dumps({"files": list(hashes), "version": int(identity[:12], 16)}))
-    archive = args.output / "ForkingPaths-Sites-qa.zip"
+    archive = args.output / "ForkingPaths-Web-qa.zip"
     with ZipFile(archive, "w", compression=ZIP_DEFLATED, compresslevel=6) as bundle:
         for path in sorted(root.rglob("*")):
             if path.is_file():

@@ -1,8 +1,8 @@
 # 小径分岔的花园
 
-[在 Sites 阅读完整中文版](https://forking-paths-reading.psalm46.chatgpt.site/)
+[GitHub Pages 网页版](https://arabese.github.io/forking-paths/)
 
-The public edition is a genuine Ren’Py WebAssembly export. Sites is the sole player distribution. The same link serves desktop, tablet and phone browsers with WebGL 2 and WebAssembly. Keyboard, pointer and touch are supported. Bookmarks are local to the browser and can be transferred through its web save tools. This private repository holds the editable adaptation of the title story by Jorge Luis Borges, translated by Wang Yongnian. The original supplied volume stays with the source files. New readers see progressive text at 45 characters per second.
+The public edition is a genuine Ren’Py WebAssembly export. GitHub Pages serves the static browser edition from the root of the `gh-pages` branch. The same link serves desktop, tablet and phone browsers with WebGL 2 and WebAssembly. Keyboard, pointer and touch are supported. Bookmarks are local to the browser and can be transferred through its web save tools. This private repository holds the editable adaptation of the title story by Jorge Luis Borges, translated by Wang Yongnian. The original supplied volume stays with the source files. New readers see progressive text at 45 characters per second.
 
 ## Open or build
 

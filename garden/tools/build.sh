@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the private Sites deployment from the authoritative Ren'Py project.
+# Build the static web deployment from the authoritative Ren'Py project.
 set -euo pipefail
 project=$(cd "$(dirname "$0")/.." && pwd)
 sdk=${RENPY_SDK:?Set RENPY_SDK to RenPy 8.6.2 with the matching web support installed}
@@ -64,7 +64,7 @@ record() {
     local kind="$1"
     shift
     python3 "$work/project/tools/studio/vn_project.py" record-run --project "$work/project" \
-        --kind "$kind" --label "sites-web-$kind" --timeout 900 --renpy-sdk "$sdk" \
+        --kind "$kind" --label "web-$kind" --timeout 900 --renpy-sdk "$sdk" \
         --engine-provenance direction/engine-provenance.json -- "$sdk/renpy.sh" "$@"
 }
 record lint "$work/project" lint --error-code
